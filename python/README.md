@@ -8,7 +8,6 @@ All the notes are taken in obsidian using Excalidraw plugin. To view my handwrit
 6. Install and enable it. 
 ## Topics that is covered : 
 
-
 ## The playlist I followed : 
 ![[Pasted image 20261022193116.png]]
 ![[Pasted image 20261022194228.png]]
