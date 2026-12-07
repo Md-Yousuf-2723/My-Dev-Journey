@@ -37,8 +37,8 @@ flag2 = False # boolean - 0 is decimal value of False
 
 # some conditions 
 con1 = 1 == 2 # check value, False - 0
-con2 = 2 > 1 # geaterthan, True - 1
-con3 = 3 < 4 # lessthan, True - 1
+con2 = 2 > 1 # geater than, True - 1
+con3 = 3 < 4 # less than, True - 1
 con4 = 2 != 4 # not equal, True - 1
 con5 = 4 >= 4 # greater equal, True - 1
 con6 = 6 <= 5 # less equal, False - 0

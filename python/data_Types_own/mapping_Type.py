@@ -18,3 +18,4 @@ print(Student["age"])
 print(Student["dept"])
 
 print(type(Student))
+
