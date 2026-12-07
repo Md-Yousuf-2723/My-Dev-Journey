@@ -16,7 +16,7 @@ All the notes are taken in obsidian using Excalidraw plugin. To view my handwrit
 Click the links to go to the lectures
 [Video - 01](https://youtu.be/v9bOWjwdTlg)
 [Video - 02](https://youtu.be/Cri8__uGk-g) 
-The lectures are given in ==Hindi==. But the note is done in English.
+The lectures are given in ==Hindi==. But the notes are done in English.
 ## My  Handwritten Note
 Click -> [[Handwritten Note]] <- Click
 # This is not sponsored
