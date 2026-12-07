@@ -13,8 +13,9 @@ All the notes are taken in obsidian using Excalidraw plugin. To view my handwrit
 ![[Pasted image 20261022194228.png]]
 ![[Pasted image 20261022194246.png]]
 ### Lectures 
-[Video - 01](https://youtu.be/v9bOWjwdTlg) --  : 10 : 22 : 06
-[Video - 02](https://youtu.be/Cri8__uGk-g) -- Time : 3 : 58 : 23
+Click the links to go to the lectures
+[Video - 01](https://youtu.be/v9bOWjwdTlg)
+[Video - 02](https://youtu.be/Cri8__uGk-g) 
 The lectures are given in ==Hindi==. But the note is done in English.
 ## My  Handwritten Note
 Click -> [[Handwritten Note]] <- Click
