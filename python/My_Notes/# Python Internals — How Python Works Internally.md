@@ -108,7 +108,6 @@ Before understanding PVM, we need to understand three important concepts:
 2. Parsing
     
 3. Abstract Syntax Tree (AST)
-    
 
 Let's understand them using an example.
 
