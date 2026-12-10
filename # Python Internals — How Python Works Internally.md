@@ -82,6 +82,12 @@ Different computers can have different CPU architectures:
 Python bytecode is not directly written for any of these CPUs.
 
 The Python runtime understands the bytecode and executes its instructions.
+> **Python bytecode is platform-independent**, meaning it can generally run on different operating systems (macOS, Windows, and Linux), provided a compatible Python implementation and version are available.
+> 
+> For example, bytecode generated using CPython 3.12 on macOS can generally be executed by CPython 3.12 on Windows or Linux.
+> 
+
+However, bytecode compatibility is not guaranteed across different Python versions or implementations.
 
 ### Is Bytecode Version Specific?
 
