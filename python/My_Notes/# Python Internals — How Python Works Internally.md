@@ -31,7 +31,6 @@ It is:
 - Generally specific to a Python implementation and version.
     
 - Designed to be executed by a compatible Python runtime.
-    
 
 ### Why Is Bytecode Machine Independent?
 
