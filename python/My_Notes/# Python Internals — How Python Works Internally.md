@@ -41,7 +41,6 @@ Different computers can have different CPU architectures:
 - AMD x86-64
     
 - Apple Silicon ARM64
-    
 
 Each CPU architecture understands its own machine instructions.
 
@@ -58,7 +57,6 @@ Python bytecode is generally platform-independent, meaning it can run on differe
 - Windows
     
 - Linux
-    
 
 Provided that a compatible Python implementation and version are available.
 
