@@ -206,12 +206,12 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Python's Internal working.md",
+                    "file": "# Python Internals — How Python Works Internally.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "Python's Internal working"
+                  "title": "# Python Internals — How Python Works Internally"
                 }
               }
             ]
@@ -230,7 +230,7 @@
   "active": "6b3ef828a7819969",
   "lastOpenFiles": [
     "Python/Handwritten Note.md",
-    "Python's Internal working.md",
+    "# Python Internals — How Python Works Internally.md",
     "Python/README.md",
     "Python/code_with_Notes/numbers.py",
     "Python/code_with_Notes/__pycache__/hello_python.cpython-315.pyc",
