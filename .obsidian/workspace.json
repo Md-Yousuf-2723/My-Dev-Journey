@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "f44b290864024122",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Python/Handwritten Note.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Handwritten Note"
-            }
-          },
-          {
             "id": "05926b367bce728e",
             "type": "leaf",
             "state": {
@@ -33,8 +21,7 @@
               "title": "Python Data Types overveiw, Collections, Slicing & Basic Modules"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,6 +192,13 @@
   },
   "active": "c5b71ead6758797e",
   "lastOpenFiles": [
+    "Python/img/Pasted image 20261211105250.png",
+    "Python/img/Pasted image 20261211110522.png",
+    "Python/img/Pasted image 20261211114701.png",
+    "Python/img/Pasted image 20261211163202.png",
+    "Python/img/Pasted image 20261211164605.png",
+    "Python/img/Pasted image 20261211164702.png",
+    "Python/img/Pasted image 20261211164821.png",
     "Python/README.md",
     "Python/My_Notes/Python Data Types overveiw, Collections, Slicing & Basic Modules.md",
     "Python/Handwritten Note.md",
@@ -216,9 +210,6 @@
     "Pasted image 20261211164702.png",
     "Pasted image 20261211164605.png",
     "Pasted image 20261211163202.png",
-    "Pasted image 20261211114701.png",
-    "Pasted image 20261211110522.png",
-    "Pasted image 20261211105250.png",
     "Python/My_Notes",
     "Python/code_with_Notes/numbers.py",
     "Python/code_with_Notes/__pycache__/hello_python.cpython-315.pyc",
@@ -229,9 +220,6 @@
     "Python/code_with_Notes/chai.py",
     "Python/code_with_Notes/__pycache__",
     "Python/code_with_Notes",
-    "Pasted image 20261121220216.png",
-    "Python/img/Pasted image 20261121190057.png",
-    "Python/img/Pasted image 20261121190117.png",
     "Python/notes.md",
     "IOS dev - Swift/README.md",
     "README.md",
