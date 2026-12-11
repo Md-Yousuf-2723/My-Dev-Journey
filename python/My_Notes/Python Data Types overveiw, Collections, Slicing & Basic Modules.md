@@ -628,7 +628,6 @@ The original list was modified.
 Every element in a list has an index.
 Python uses zero-based indexing.
 Example:
-
 ```
 numbers = [10, 20, 30, 40, 50]
 
@@ -637,16 +636,13 @@ print(numbers[1])
 print(numbers[2])
 print(numbers[3])
 ```
-
 Output:
-
 ```
 10
 20
 30
 40
 ```
-
 Index positions:
 
 |Element|Index|
@@ -658,15 +654,10 @@ Index positions:
 |50|4|
 
 The first element starts at index `0`, not `1`.
-
 ### What Happens with `list[-1]`?
-
 Python supports negative indexing.
-
 Negative indexing starts from the end of a sequence.
-
 Example:
-
 ```
 numbers = [10, 20, 30, 40, 50]
 
@@ -674,15 +665,12 @@ print(numbers[-1])
 print(numbers[-2])
 print(numbers[-3])
 ```
-
 Output:
-
 ```
 50
 40
 30
 ```
-
 Index positions:
 
 |Positive Index|Negative Index|Value|
@@ -694,32 +682,23 @@ Index positions:
 |4|-1|50|
 
 Why does `list[-1]` return the last element?
-
 Because Python interprets `-1` as the position one step from the end.
-
 Similarly:
-
 - `-1` means last element.
     
 - `-2` means second-last element.
     
 - `-3` means third-last element.
-    
 
 **Important:** `numbers[-1]` does not mean subtracting one from the list. It means accessing an element using a negative index.
-
 If the index is outside the valid range, Python raises an `IndexError`.
 
 ---
 
 ## 8.3 Important List Functions and Methods
-
 Python provides several built-in functions and list methods.
-
 ### 1. `append()`
-
 Adds one element at the end of the list.
-
 ```
 numbers = [10, 20, 30]
 
@@ -727,17 +706,12 @@ numbers.append(40)
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [10, 20, 30, 40]
 ```
-
 ### 2. `extend()`
-
 Adds multiple elements from another iterable.
-
 ```
 numbers = [10, 20]
 
@@ -745,54 +719,38 @@ numbers.extend([30, 40, 50])
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [10, 20, 30, 40, 50]
 ```
-
 Difference:
-
 - `append()` adds its argument as one element.
     
 - `extend()` adds the elements from the iterable individually.
-    
-
 Example:
-
 ```
 a = [1, 2]
 a.append([3, 4])
 
 print(a)
 ```
-
 Output:
-
 ```
 [1, 2, [3, 4]]
 ```
-
 But:
-
 ```
 a = [1, 2]
 a.extend([3, 4])
 
 print(a)
 ```
-
 Output:
-
 ```
 [1, 2, 3, 4]
 ```
-
 ### 3. `insert()`
-
 Adds an element at a specific index.
-
 ```
 numbers = [10, 20, 40]
 
@@ -800,17 +758,12 @@ numbers.insert(2, 30)
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [10, 20, 30, 40]
 ```
-
 ### 4. `remove()`
-
 Removes the first matching value.
-
 ```
 numbers = [10, 20, 30, 20]
 
@@ -818,13 +771,10 @@ numbers.remove(20)
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [10, 30, 20]
 ```
-
 ### 5. `pop()`
 
 Removes and returns an element.
