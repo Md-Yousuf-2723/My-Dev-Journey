@@ -1514,70 +1514,48 @@ Output:
 8.0
 ```
 We can also use the `**` operator.
-
 ```
 print(2 ** 3)
 ```
-
 Output:
-
 ```
 8
 ```
-
 **3.** `**math.ceil()**`
-
 Rounds a number upward to the nearest integer.
-
 ```
 import math
 
 print(math.ceil(4.2))
 ```
-
 Output:
-
 ```
 5
 ```
-
 **4.** `**math.floor()**`
-
 Rounds a number downward to the nearest integer.
-
 ```
 import math
 
 print(math.floor(4.8))
 ```
-
 Output:
-
 ```
 4
 ```
-
 **5.** `**math.factorial()**`
-
 Calculates factorial.
-
 ```
 import math
 
 print(math.factorial(5))
 ```
-
 Output:
-
 ```
 120
 ```
-
-Because:
-
-[  
-5! = 5 \times 4 \times 3 \times 2 \times 1  
-]
+Because :
+5! = 5 x 4 x 3 x 2 x 1  
 
 **6.** `**math.gcd()**`
 
