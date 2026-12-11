@@ -2829,53 +2829,31 @@ Possible output:
 ```
 Mathematical notation:
 ## 35.3 Difference (`-`)
-
 Difference returns elements that exist in the first set but not in the second set.
-
 ```
 diff_set = numbers - numbers2
 
 print(diff_set)
 ```
-
 Output:
-
 ```
 set()
 ```
-
 Why?
-
 Because all elements of `numbers` are already present in `numbers2`.
-
 Mathematical notation:
-
-[  
-A-B  
-]
-
 ### 35.4 Symmetric Difference (`^`)
-
 Returns elements that exist in either set, but not in both.
-
 ```
 symmetric_diff = numbers ^ numbers2
 
 print(symmetric_diff)
 ```
-
 Possible output:
-
 ```
 {3, 4, 'chai', 3.15, 7}
 ```
-
 Mathematical notation:
-
-[  
-A\triangle B  
-]
-
 ### Set Operations Summary
 
 |Operator|Operation|Meaning|
@@ -2886,35 +2864,34 @@ A\triangle B
 |`^`|Symmetric difference|Elements not common to both|
 
 ---
-
 # 36. Final Quick Revision: New Concepts
 
-|Concept|Example|Purpose|
-|---|---|---|
-|Addition|`a + b`|Adds values|
-|Modulus|`a % b`|Returns remainder|
-|Floor division|`a // b`|Rounds quotient down|
-|Power|`2 ** 100`|Calculates exponentiation|
-|Complex number|`5 + 7j`|Real + imaginary|
-|Floor|`math.floor()`|Rounds downward|
-|Truncation|`math.trunc()`|Moves toward zero|
-|Ceiling|`math.ceil()`|Rounds upward|
-|Comparison|`a == b`|Checks equality|
-|Binary|`0b1010`|Base 2|
-|Octal|`0o20`|Base 8|
-|Hexadecimal|`0xFF`|Base 16|
-|Conversion|`int("FF", 16)`|Converts base to decimal integer|
-|Left shift|`a << 1`|Shifts bits left|
-|Right shift|`a >> 1`|Shifts bits right|
-|Decimal|`Decimal("0.1")`|Controlled decimal arithmetic|
-|Fraction|`Fraction(2, 7)`|Rational number|
-|Random choice|`random.choice()`|Selects random element|
-|Shuffle|`random.shuffle()`|Shuffles a list|
-|Set|`{1, 2, 3}`|Unique elements|
-|Frozenset|`frozenset([1, 2])`|Immutable set|
-|Intersection|`A & B`|Common elements|
-|Union|`A \| B`|Combined unique elements|
-|Difference|`A - B`|Elements in A but not B|
+| Concept        | Example             | Purpose                          |
+| -------------- | ------------------- | -------------------------------- |
+| Addition       | `a + b`             | Adds values                      |
+| Modulus        | `a % b`             | Returns remainder                |
+| Floor division | `a // b`            | Rounds quotient down             |
+| Power          | `2 ** 100`          | Calculates exponentiation        |
+| Complex number | `5 + 7j`            | Real + imaginary                 |
+| Floor          | `math.floor()`      | Rounds downward                  |
+| Truncation     | `math.trunc()`      | Moves toward zero                |
+| Ceiling        | `math.ceil()`       | Rounds upward                    |
+| Comparison     | `a == b`            | Checks equality                  |
+| Binary         | `0b1010`            | Base 2                           |
+| Octal          | `0o20`              | Base 8                           |
+| Hexadecimal    | `0xFF`              | Base 16                          |
+| Conversion     | `int("FF", 16)`     | Converts base to decimal integer |
+| Left shift     | `a << 1`            | Shifts bits left                 |
+| Right shift    | `a >> 1`            | Shifts bits right                |
+| Decimal        | `Decimal("0.1")`    | Controlled decimal arithmetic    |
+| Fraction       | `Fraction(2, 7)`    | Rational number                  |
+| Random choice  | `random.choice()`   | Selects random element           |
+| Shuffle        | `random.shuffle()`  | Shuffles a list                  |
+| Set            | `{1, 2, 3}`         | Unique elements                  |
+| Frozenset      | `frozenset([1, 2])` | Immutable set                    |
+| Intersection   | `A & B`             | Common elements                  |
+| Union          | `A \| B`            | Combined unique elements         |
+| Difference     | `A - B`             | Elements in A but not B          |
 
 ---
 
