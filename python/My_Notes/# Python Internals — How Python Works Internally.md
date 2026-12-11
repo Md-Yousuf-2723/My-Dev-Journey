@@ -1007,7 +1007,7 @@ print(calculator.add(10, 20))
 When we execute:
 
 ```
-python main.py
+python3 main.py
 ```
 
 Python performs the following operations:
