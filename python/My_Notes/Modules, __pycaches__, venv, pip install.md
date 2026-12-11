@@ -473,7 +473,7 @@ deactivate
 
 This returns your terminal to the previous Python environment.
 
-### 7.9 How Does pip Install NumPy and Where Does Its `__pycache__` Go?
+###  How Does pip Install NumPy and Where Does Its `__pycache__` Go?
 
 Now let's connect everything.
 
@@ -575,7 +575,7 @@ For example:
 
 Also, pip generally installs the package files; Python generates bytecode caches when modules are imported, rather than pip creating every `__pycache__` directory during installation.
 
-### 7.10 How Can We Verify Where a Package Is Installed?
+### How Can We Verify Where a Package Is Installed?
 
 Let's verify everything ourselves.
 
@@ -629,7 +629,7 @@ You should see:
 
 This confirms that the active virtual environment is being used.
 
-### 7.11 Overall Relationship: Python, Modules, pip, venv, and `__pycache__`
+### Overall Relationship: Python, Modules, pip, venv, and `__pycache__`
 
 Let's summarize how everything fits together.
 
@@ -675,7 +675,7 @@ Let's summarize how everything fits together.
              .pyc
 ```
 
-### 7.12 Important Differences to Remember
+### Important Differences to Remember
 
 |Component|Purpose|
 |---|---|
