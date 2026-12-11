@@ -187,57 +187,39 @@ A complex number contains two parts:
 1. Real part
     
 2. Imaginary part
-Mathematically:
-
-[  
-z = a + bj  
-]
-
+Mathematically:  z = a + bj  
 Where:
-
 - `a` is the real part.
     
 - `b` is the imaginary part.
     
 - `j` represents the imaginary unit.
-    
-
 In Python, we use `j` instead of the mathematical symbol `i`.
-
 Example:
-
 ```
 a = 3 + 5j
 
 print(a)
 print(type(a))
 ```
-
 Output:
-
 ```
 (3+5j)
 <class 'complex'>
 ```
-
 ### Accessing Real and Imaginary Parts
-
 ```
 a = 3 + 5j
 
 print(a.real)
 print(a.imag)
 ```
-
 Output:
-
 ```
 3.0
 5.0
 ```
-
 Complex numbers are commonly used in:
-
 - Electrical engineering
     
 - Signal processing
@@ -245,18 +227,11 @@ Complex numbers are commonly used in:
 - Physics
     
 - Mathematics
-    
-
 ---
-
 # 3. String (`str`)
-
 A string is a sequence of characters.
-
 It is used to store text.
-
 Examples:
-
 ```
 name = "Yousuf"
 country = 'Bangladesh'
@@ -266,34 +241,23 @@ print(name)
 print(country)
 print(type(name))
 ```
-
 Output:
-
 ```
 Yousuf
 Bangladesh
 <class 'str'>
 ```
-
 We can create strings using:
-
 - Single quotes: `'Hello'`
     
 - Double quotes: `"Hello"`
     
 - Triple quotes: `'''Hello'''` or `"""Hello"""`
-    
-
 ### 3.1 Does Python Have a Character (`char`) Data Type?
-
 No!
-
 Python does not have a separate `char` data type.
-
 A single character is simply a string with a length of one.
-
 Example:
-
 ```
 a = "A"
 b = "B"
@@ -301,20 +265,14 @@ b = "B"
 print(type(a))
 print(len(a))
 ```
-
 Output:
-
 ```
 <class 'str'>
 1
 ```
-
 Even a single character is considered a string.
-
 ### 3.2 Multiple-Line Strings
-
 Sometimes we need to write text across multiple lines.
-
 For that, we can use triple quotes.
 
 Example:
