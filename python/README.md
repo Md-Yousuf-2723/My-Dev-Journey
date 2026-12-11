@@ -6,7 +6,8 @@ All the notes are taken in obsidian.
 ## Topics that is covered : 
 1) [[Python/My_Notes/# Python Internals — How Python Works Internally|# Python Internals — How Python Works Internally]]
 2) [[Modules, __pycaches__, venv, pip install]]
-3) [[Python Shell]] 
+3) [[Python Shell]]
+4) [[Python Variables, Objects, References, Mutability & Garbage Collection]] 
 ## The playlist I followed : 
 ![[Pasted image 20261022193116.png]]
 ![[Pasted image 20261022194228.png]]

@@ -1,4 +1,3 @@
-
 > [!abstract] What will we learn?
 > 
 > 1. How Python variables work
