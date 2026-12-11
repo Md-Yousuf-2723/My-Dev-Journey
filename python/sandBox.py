@@ -1,6 +1,6 @@
 import dis
 
-def fun(n)
+def fun(n):
     print(n)
 
 n = "Let's see the bytecode"
