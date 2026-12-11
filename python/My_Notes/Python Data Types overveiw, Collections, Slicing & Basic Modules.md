@@ -2799,58 +2799,35 @@ This raises an `AttributeError` because frozensets do not support `add()`.
 ---
 # 35. Set Operations
 Sets support mathematical operations such as intersection, union, and difference.
-
 Consider:
-
 ```
 numbers = {1, 1, 2}
 numbers2 = {1, 2, 3, 4, "chai", 3.15, 7}
 ```
-
 ## 35.1 Intersection (`&`)
-
 Intersection returns the elements that exist in both sets.
-
 ```
 int_sec = numbers & numbers2
 
 print(int_sec)
 ```
-
 Output:
-
 ```
 {1, 2}
 ```
-
 Mathematical notation:
-
-[  
-A\cap B  
-]
-
 ## 35.2 Union (`|`)
-
 Union combines all unique elements from both sets.
-
 ```
 union_set = numbers | numbers2
 
 print(union_set)
 ```
-
 Possible output:
-
 ```
 {1, 2, 3, 4, 'chai', 3.15, 7}
 ```
-
 Mathematical notation:
-
-[  
-A\cup B  
-]
-
 ## 35.3 Difference (`-`)
 
 Difference returns elements that exist in the first set but not in the second set.
