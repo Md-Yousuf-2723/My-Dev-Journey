@@ -8,6 +8,7 @@ def chai(n): # chai() is the funtion name
 
 chai("Leamon Tea") # int, float, string any type of values can be passed to funtion
 
+#
 chai_one = "Lemon tea"
 chai_two = "Ginger tea"
 chai_three = "Masala chai"

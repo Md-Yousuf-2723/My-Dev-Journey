@@ -34,4 +34,6 @@ _sys_ is a built in module in python some of it's functionalities :
 ![[Pasted image 20261211164605.png]]
 ### chai.py
 ![[Pasted image 20261211163202.png]]Importing in shell : 
+![[Pasted image 20261211164702.png]]
+Now in _hello_python.py_ we are adding three variables and want them to show
 ![[Pasted image 20261019161623.png]]
