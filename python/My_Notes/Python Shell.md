@@ -1,3 +1,6 @@
+## Abstract
+
+This note explains how to work with the **Python Interactive Shell (REPL)** in the terminal on macOS, Linux, and Windows. It covers opening, terminating, and clearing the shell, working with variables, and importing built-in modules such as `os` and `sys` to access system information. It also demonstrates how to import custom Python modules and reload them using `importlib.reload()` to reflect changes made to the source files without restarting the shell.
 To open python shell 
 macOS or Linax 
 ```

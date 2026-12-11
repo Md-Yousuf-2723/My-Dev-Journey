@@ -20,20 +20,6 @@
             }
           },
           {
-            "id": "b3b174829b964861",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Python Variables, Objects, References, Mutability & Garbage Collection"
-            }
-          },
-          {
             "id": "4b314d24cdc0b630",
             "type": "leaf",
             "state": {
@@ -48,6 +34,20 @@
             }
           },
           {
+            "id": "b3b174829b964861",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Python Variables, Objects, References, Mutability & Garbage Collection"
+            }
+          },
+          {
             "id": "9fad0fab049df47a",
             "type": "leaf",
             "state": {
@@ -59,6 +59,20 @@
               },
               "icon": "lucide-file",
               "title": "Python Shell"
+            }
+          },
+          {
+            "id": "1d23b4327579180a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Modules, __pycaches__, venv, pip install"
             }
           }
         ],
@@ -233,12 +247,12 @@
   },
   "active": "9fad0fab049df47a",
   "lastOpenFiles": [
-    "Python/README.md",
     "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
-    "Python/Handwritten Note.md",
-    "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
-    "Python/My_Notes/Python Internals — How Python Works Internally.md",
     "Python/My_Notes/Python Shell.md",
+    "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
+    "Python/README.md",
+    "Python/Handwritten Note.md",
+    "Python/My_Notes/Python Internals — How Python Works Internally.md",
     "Pasted image 20261211164821.png",
     "Pasted image 20261211164702.png",
     "Pasted image 20261211164605.png",
