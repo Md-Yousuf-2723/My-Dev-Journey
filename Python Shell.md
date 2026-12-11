@@ -22,4 +22,4 @@ Variables can be declared and when it is called it will be printed
 # Importing modules in shell
 In python many ==modules== can be imported
 ## Using _os_ module 
-_os_ i
+_os_ is a buil
