@@ -2062,17 +2062,10 @@ Output:
 -4
 ```
 Why does `-3.5` become `-4`?
-Because:
-[  
--4 < -3.5 < -3  
-]
-
+Because: -4 < -3.5 < -3  
 The greatest integer that is less than or equal to -3.5 is -4.
-
 ## 22.2 Truncation (`math.trunc()`)
-
 Truncation removes the decimal portion and moves toward zero.
-
 ```
 import math
 
@@ -2082,18 +2075,13 @@ neg_trunc_val = math.trunc(-3.5)
 print(trunc_val)
 print(neg_trunc_val)
 ```
-
 Output:
-
 ```
 3
 -3
 ```
-
 ## 22.3 Ceiling (`math.ceil()`)
-
 Ceiling returns the smallest integer greater than or equal to the given number.
-
 ```
 import math
 
@@ -2103,77 +2091,55 @@ neg_ceil_val = math.ceil(-3.4)
 print(ceil_val)
 print(neg_ceil_val)
 ```
-
 Output:
-
 ```
 4
 -3
 ```
-
 ## 22.4 Difference Between Floor, Truncation and Ceiling
 
-|Number|Floor|Truncation|Ceiling|
-|---|---|---|---|
-|3.5|3|3|4|
-|-3.5|-4|-3|-3|
-|4.8|4|4|5|
-|-4.8|-5|-4|-4|
+| Number | Floor | Truncation | Ceiling |
+| ------ | ----- | ---------- | ------- |
+| 3.5    | 3     | 3          | 4       |
+| -3.5   | -4    | -3         | -3      |
+| 4.8    | 4     | 4          | 5       |
+| -4.8   | -5    | -4         | -4      |
 
 ### Important: `//` vs `math.floor()`
-
 Floor division (`//`) performs division and rounds the result down toward negative infinity.
-
 ```
 print(5 // 2)
 print(-5 // 2)
 ```
-
 Output:
-
 ```
 2
 -3
 ```
-
 Compare this with truncation:
-
 ```
 import math
 
 print(math.trunc(-5 / 2))
 ```
-
 Output:
-
 ```
 -2
 ```
-
 So, floor division and truncation are not the same.
 
 ---
-
 # 23. Boolean Values and Comparison Operators
-
 Boolean values represent logical conditions.
-
 Python has two Boolean values:
-
 - `True`
     
 - `False`
-    
-
 They are represented numerically as:
-
 - `True` = 1
     
 - `False` = 0
-    
-
 Example:
-
 ```
 flag1 = True
 flag2 = False
@@ -2181,9 +2147,7 @@ flag2 = False
 print(int(flag1))
 print(int(flag2))
 ```
-
 Output:
-
 ```
 1
 0
