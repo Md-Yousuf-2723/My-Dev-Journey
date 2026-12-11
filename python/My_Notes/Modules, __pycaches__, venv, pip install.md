@@ -1,22 +1,19 @@
-## How Do Modules, `__pycache__`, pip, and Virtual Environments Fit Into This Process?
 
 > [!abstract] ## What will we learn?
-
-1. What Python modules and packages are
-2. Types of Python modules
-3. How Python imports modules
-4. How Python compiles source code into bytecode
-5. What `__pycache__` and `.pyc` files are
-6. Why Python creates bytecode cache
-7. Where Python stores module bytecode
-8. What `pip` is and how to install third-party packages
-9. What PyPI is
-10. What virtual environments (`venv`) are and why we need them
-11. How to create, activate, and deactivate a virtual environment
-12. How `pip`, `venv`, `site-packages`, and `__pycache__` work together
-13. How to find the location of installed packages using `__file__`
-14. How to identify the active Python environment using `sys.executable`
-
+>1. What Python modules and packages are
+>2. Types of Python modules
+>3. How Python imports modules
+>4. How Python compiles source code into bytecode
+>5. What `__pycache__` and `.pyc` files are
+>6. Why Python creates bytecode cache
+>7. Where Python stores module bytecode
+>8. What `pip` is and how to install third-party packages
+>9. What PyPI is
+>10. What virtual environments (`venv`) are and why we need them
+>11. How to create, activate, and deactivate a virtual environment
+>12. How `pip`, `venv`, `site-packages`, and `__pycache__` work together
+>13. How to find the location of installed packages using `__file__`
+>14. How to identify the active Python environment using `sys.executable`
 
 To understand how Python manages external libraries and modules, we first need to understand what a **module** is.
 
