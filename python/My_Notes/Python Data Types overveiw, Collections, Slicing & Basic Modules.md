@@ -2152,13 +2152,9 @@ Output:
 1
 0
 ```
-
 ### 23.1 Comparison Operators
-
 Comparison operators compare two values and return a Boolean result.
-
 Example:
-
 ```
 con1 = 1 == 2
 con2 = 2 > 1
@@ -2174,9 +2170,7 @@ print(con4)
 print(con5)
 print(con6)
 ```
-
 Output:
-
 ```
 False
 True
@@ -2185,7 +2179,6 @@ True
 True
 False
 ```
-
 ### Comparison Operator Table
 
 |Operator|Meaning|Example|Result|
@@ -2200,13 +2193,9 @@ False
 **Remember:** `=` assigns a value, whereas `==` compares two values.
 
 ---
-
 # 24. Multiple Values in a Print Statement and Tuples
-
 Python allows us to print multiple values in one `print()` statement.
-
 Example:
-
 ```
 x = 2
 y = 3
@@ -2215,56 +2204,39 @@ z = 4
 print(x, y, z)
 print(x * 2, y + 4, z / 2)
 ```
-
 Output:
-
 ```
 2 3 4
 4 7 2.0
 ```
-
 **Important correction:** Python does not automatically treat these values as a tuple.
-
 The commas separate multiple arguments passed to `print()`.
-
 If we want to create a tuple, we explicitly use parentheses and commas:
-
 ```
 values = (x, y, z)
 
 print(values)
 ```
-
 Output:
-
 ```
 (2, 3, 4)
 ```
-
 We can also create a tuple without parentheses:
-
 ```
 values = x, y, z
 
 print(values)
 ```
-
 Output:
-
 ```
 (2, 3, 4)
 ```
-
 This is called tuple packing.
 
 ---
-
 # 25. Operator Precedence and Code Readability
-
 Python follows operator precedence when evaluating expressions.
-
 For example:
-
 ```
 x = 2
 y = 3
@@ -2274,13 +2246,10 @@ var1 = x + y * z
 
 print(var1)
 ```
-
 Output:
-
 ```
 14
 ```
-
 Why?
 
 Multiplication has higher precedence than addition.
