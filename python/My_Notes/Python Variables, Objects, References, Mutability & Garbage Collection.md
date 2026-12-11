@@ -507,17 +507,13 @@ x = [10, 20, 30]
 
 print(type(x))
 ```
-
 Output:
-
 ```
 <class 'int'>
 <class 'str'>
 <class 'list'>
 ```
-
 How does Python know?
-
 The Python parser and compiler recognize the syntax of literals.
 
 |Syntax|Object type|
@@ -532,11 +528,8 @@ The Python parser and compiler recognize the syntax of literals.
 |`{"a": 1}`|dict|
 
 When Python creates an object, its type information is associated with it.
-
 In CPython, this information is accessed through the object's type information, such as `ob_type`.
-
 ### Check the type
-
 ```
 x = 10
 
@@ -544,23 +537,16 @@ print(type(x))
 print(type(x) == int)
 print(isinstance(x, int))
 ```
-
 Output:
-
 ```
 <class 'int'>
 True
 True
 ```
-
 `isinstance()` is generally preferable for checking whether an object belongs to a type or its subclasses.
-
 # 9. What Is Reference Counting?
-
 Now let's understand memory management.
-
 CPython primarily uses reference counting to manage the lifetime of objects.
-
 A reference count represents the number of strong references keeping an object alive.
 
 Consider:
