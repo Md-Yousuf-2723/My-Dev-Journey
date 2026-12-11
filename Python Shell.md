@@ -22,4 +22,5 @@ Variables can be declared and when it is called it will be printed
 # Importing modules in shell
 In python many ==modules== can be imported
 ## Using _os_ module 
-_os_ is a buil
+_os_ is a built in module in python some of it's functionalities : 
+![[Pasted image 20261019154956.png]]by using _getcwd()_ we can know the current di
