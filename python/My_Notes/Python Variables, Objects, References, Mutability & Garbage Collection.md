@@ -94,11 +94,8 @@ Conceptual representation:
 ```
 
 # 2. What Is an Object in Python?
-
 Everything in Python is an object.
-
 Examples:
-
 ```
 x = 10
 name = "Yousuf"
@@ -108,7 +105,6 @@ numbers = [10, 20, 30]
 def greet():
     print("Hello")
 ```
-
 All of these are objects.
 
 |Value|Object type|
@@ -120,7 +116,6 @@ All of these are objects.
 |`greet`|Function|
 
 Every Python object has three important characteristics:
-
 ### 1. Identity
 Identity distinguishes one object from another.
 ### 2. Type
@@ -448,31 +443,21 @@ Output:
 [55, 2, 3]
 [1, 2, 3]
 ```
-
 Why?
-
 Let's execute it step by step.
-
 ### Step 1
-
 ```
 p1 = [1, 2, 3]
 ```
-
 Create List A.
-
 ```
 p1 ─────► List A [1, 2, 3]
 ```
-
 ### Step 2
-
 ```
 p2 = p1
 ```
-
 Both names refer to List A.
-
 ```
 p1 ─────┐
         |
@@ -482,17 +467,12 @@ p1 ─────┐
         |
 p2 ─────┘
 ```
-
 ### Step 3
-
 ```
 p2 = [1, 2, 3]
 ```
-
 This is the important part.
-
 Python creates another list object, List B.
-
 Then `p2` is rebound to List B.
 
 ```
@@ -501,26 +481,19 @@ p1 ─────────► List A [1, 2, 3]
 
 p2 ─────────► List B [1, 2, 3]
 ```
-
 Now they are two different list objects.
-
 ### Step 4
-
 ```
 p1[0] = 55
 ```
-
 Only List A changes.
-
 ```
 p1 ─────────► List A [55, 2, 3]
 
 
 p2 ─────────► List B [1, 2, 3]
 ```
-
 Therefore:
-
 ```
 print(p1)
 # [55, 2, 3]
