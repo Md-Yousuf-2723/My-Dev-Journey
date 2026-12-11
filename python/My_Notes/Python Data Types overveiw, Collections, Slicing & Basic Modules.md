@@ -2626,17 +2626,12 @@ sum_y = Decimal("0.1") + Decimal("0.1") + Decimal("0.1")
 print(sum_y)
 ```
 Output:
-
 ```
 0.3
 ```
-
 Why use strings?
-
 Because `Decimal("0.1")` represents the decimal value exactly, whereas converting an already-created float can preserve its binary approximation.
-
 Example:
-
 ```
 from decimal import Decimal
 
@@ -2645,31 +2640,19 @@ b = Decimal("0.2")
 
 print(a + b)
 ```
-
 Output:
-
 ```
 0.3
 ```
-
 Use `Decimal` when exact decimal arithmetic is important, such as financial calculations.
 
 ---
 
 # 32. Fractions Module
-
 Python also provides a `fractions` module for working with rational numbers.
-
 A rational number can be represented as:
-
-[  
-\frac{a}{b}  
-]
-
 Where `a` and `b` are integers and `b` is not zero.
-
 ### 32.1 Using `fractions.Fraction`
-
 ```
 import fractions
 
@@ -2677,17 +2660,12 @@ frac1 = fractions.Fraction(2, 7)
 
 print(frac1)
 ```
-
 Output:
-
 ```
 2/7
 ```
-
 ### 32.2 Importing Fraction Directly
-
 Instead of importing the entire module, we can import only the `Fraction` class.
-
 ```
 from fractions import Fraction
 
@@ -2695,15 +2673,11 @@ frac1 = Fraction(3, 7)
 
 print(frac1)
 ```
-
 Output:
-
 ```
 3/7
 ```
-
 ### 32.3 Fraction Arithmetic
-
 ```
 from fractions import Fraction
 
@@ -2713,9 +2687,7 @@ b = Fraction(1, 3)
 print(a + b)
 print(a * b)
 ```
-
 Output:
-
 ```
 5/6
 1/6
