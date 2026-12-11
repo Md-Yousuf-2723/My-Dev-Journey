@@ -1605,22 +1605,18 @@ Possible output:
 ```
 ### 3. `random.random()`
 Generates a random floating-point number from 0.0 up to, but not including, 1.0.
-
 ```
 import random
 
 print(random.random())
 ```
-
-Possible output:
-
+output:
 ```
 0.735281
 ```
-
 ### 4. `random.shuffle()`
 
-Shuffles a list in place.
+Shufles a list in place.
 
 ```
 import random
