@@ -287,7 +287,7 @@ The `sys` module is built into the interpreter, so its `__file__` attribute is g
 
 **Important:** Python may use an existing bytecode cache without creating a new one. Also, some modules are built-in or compiled extensions and do not have a corresponding `.pyc` file.
 
-### 7.6 What Is pip?
+### What Is pip?
 
 `pip` stands for **Pip Installs Packages** (a recursive name).
 
@@ -310,7 +310,6 @@ This tells pip to:
 3. Install the package into the selected Python environment.
     
 4. Make the installed package available for importing.
-    
 
 After installation:
 
@@ -340,7 +339,7 @@ pip show numpy
 
 **Important:** `pip` installs packages; it does not execute Python programs or directly compile Python source code into bytecode.
 
-### 7.7 What Is a Virtual Environment (`venv`)?
+### What Is a Virtual Environment (`venv`)?
 
 A **virtual environment** is an isolated Python environment created for a particular project.
 
@@ -403,7 +402,7 @@ Each project can have its own packages and package versions.
 5. Helps maintain reproducible development environments.
     
 
-### 7.8 How to Create a Virtual Environment?
+### How to Create a Virtual Environment?
 
 Let's create one on macOS.
 
@@ -415,11 +414,14 @@ cd My_Project
 ```
 
 **Step 2: Create a virtual environment**
-
+For macOS and Linax :
 ```
 python3 -m venv .venv
 ```
-
+For windows : 
+```
+python -m venv .venv
+```
 Here:
 
 |Part|Meaning|
