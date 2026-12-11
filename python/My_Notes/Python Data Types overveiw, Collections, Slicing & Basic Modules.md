@@ -2508,15 +2508,11 @@ right = 14 >> 2
 
 print(right)
 ```
-
 Output:
-
 ```
 3
 ```
-
 Explanation:
-
 ```
 14 = 00001110
 
@@ -2524,26 +2520,19 @@ Explanation:
 
      00000011 = 3
 ```
-
 For non-negative integers:
-
-[  
-a >> n = \left\lfloor\frac{a}{2^n}\right\rfloor  
-]
-
 ### 29.4 Other Bitwise Operators
 
-|Operator|Meaning|Example|
-|---|---|---|
-|`&`|Bitwise AND|`5 & 3`|
-|`\|`|Bitwise OR|`5 \| 3`|
-|`^`|Bitwise XOR|`5 ^ 3`|
-|`~`|Bitwise NOT|`~5`|
-|`<<`|Left shift|`5 << 1`|
-|`>>`|Right shift|`5 >> 1`|
+| Operator | Meaning     | Example  |
+| -------- | ----------- | -------- |
+| `&`      | Bitwise AND | `5 & 3`  |
+| `\|`     | Bitwise OR  | `5 \| 3` |
+| `^`      | Bitwise XOR | `5 ^ 3`  |
+| `~`      | Bitwise NOT | `~5`     |
+| `<<`     | Left shift  | `5 << 1` |
+| `>>`     | Right shift | `5 >> 1` |
 
 Example:
-
 ```
 a = 5
 b = 3
@@ -2553,40 +2542,25 @@ print(a | b)
 print(a ^ b)
 print(~a)
 ```
-
 Output:
-
 ```
 1
 7
 6
 -6
 ```
-
 **Note:** Python uses arbitrary-precision signed integers. Its bitwise NOT operation follows the identity `~x == -x - 1`.
 
 ---
-
 # 30. Random Module: Additional Functions
-
 The `random` module provides pseudorandom values.
-
 Import:
-
 ```
 import random
 ```
-
 ### 30.1 `random.random()`
-
 Generates a random floating-point value:
-
-[  
-0.0 \leq x < 1.0  
-]
-
 Example:
-
 ```
 print(random.random())
 ```
