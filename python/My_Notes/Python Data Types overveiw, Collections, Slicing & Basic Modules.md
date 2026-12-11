@@ -2410,22 +2410,18 @@ Output:
 0b1100
 ```
 
-|Function|Conversion|
-|---|---|
-|`bin()`|Decimal to binary representation|
-|`oct()`|Decimal to octal representation|
-|`hex()`|Decimal to hexadecimal representation|
+| Function | Conversion                            |
+| -------- | ------------------------------------- |
+| `bin()`  | Decimal to binary representation      |
+| `oct()`  | Decimal to octal representation       |
+| `hex()`  | Decimal to hexadecimal representation |
 
 These functions return strings containing the appropriate prefixes.
 
 ---
-
 # 29. Bitwise Operators
-
 Bitwise operators perform operations directly on the binary representation of integers.
-
 They are especially useful in:
-
 - Computer architecture
     
 - Embedded systems
@@ -2435,22 +2431,15 @@ They are especially useful in:
 - Networking
     
 - Low-level programming
-    
-
 ### 29.1 Binary Representation
-
 For example:
-
 ```
 Decimal 4 = Binary 0100
 Decimal 8 = Binary 1000
 Decimal 12 = Binary 1100
 ```
-
 ### 29.2 Left Shift (`<<`)
-
 Left shift moves the binary bits toward the left.
-
 Example:
 
 ```
@@ -2460,15 +2449,11 @@ result = num << 1
 
 print(result)
 ```
-
 Output:
-
 ```
 24
 ```
-
 Explanation:
-
 ```
 12 = 00001100
 
@@ -2476,23 +2461,17 @@ Explanation:
 
      00011000 = 24
 ```
-
 Another example:
-
 ```
 left = 14 << 2
 
 print(left)
 ```
-
 Output:
-
 ```
 56
 ```
-
 Explanation:
-
 ```
 14 = 00001110
 
@@ -2500,19 +2479,10 @@ Explanation:
 
      00111000 = 56
 ```
-
 For non-negative integers:
-
-[  
-a << n = a\times2^n  
-]
-
 ### 29.3 Right Shift (`>>`)
-
 Right shift moves the binary bits toward the right.
-
 Example:
-
 ```
 num = 12
 
@@ -2520,15 +2490,11 @@ result = num >> 1
 
 print(result)
 ```
-
 Output:
-
 ```
 6
 ```
-
 Explanation:
-
 ```
 12 = 00001100
 
@@ -2536,9 +2502,7 @@ Explanation:
 
      00000110 = 6
 ```
-
 Another example:
-
 ```
 right = 14 >> 2
 
