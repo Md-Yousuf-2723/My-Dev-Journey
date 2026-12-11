@@ -154,11 +154,11 @@ Output:
 ```
 
 Here:
-- `1.5e10` means (1.5 \times 10^{10}).
+- `1.5e10` means (1.5 x 10^{10}).
     
-- `2.5e100` means (2.5 \times 10^{100}).
+- `2.5e100` means (2.5 x 10^{100}).
     
-- `3.2e-5` means (3.2 \times 10^{-5}).
+- `3.2e-5` means (3.2 x 10^{-5}).
 ### What if I need more decimal precision?
 For calculations requiring more decimal places, Python provides the `decimal` module.
 ```
