@@ -99,7 +99,7 @@ For example:
 
 ### About PVM
 
-Yes! **The PVM is platform-specific because it is part of the Python implementation that must run on the host OS and CPU architecture.**
+**The PVM is platform-specific because it is part of the Python implementation that must run on the host OS and CPU architecture.**
 
 However, its main responsibility remains the same: executing Python bytecode.
 
@@ -145,10 +145,8 @@ Each system has a compatible native Python runtime.
 - **PVM:** Part of the Python runtime, which must be compatible with the OS and CPU architecture.
     
 - **Machine code:** Specific to the CPU architecture and execution environment.
-    
 
 **In simple words:** The same compatible Python bytecode can run on different operating systems and CPU architectures because each system has its own compatible Python runtime to execute it.
-
 
 ---
 
