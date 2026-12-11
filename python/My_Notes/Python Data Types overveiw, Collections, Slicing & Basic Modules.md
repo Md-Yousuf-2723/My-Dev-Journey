@@ -1177,20 +1177,14 @@ Output:
 range(0, 5)
 <class 'range'>
 ```
-
 Notice that Python does not directly print all the numbers.
-
 A range object represents the sequence rather than storing a normal list of all its elements.
-
 ### 12.1 Using Range with a Loop
-
 ```
 for i in range(5):
     print(i)
 ```
-
 Output:
-
 ```
 0
 1
@@ -1198,28 +1192,19 @@ Output:
 3
 4
 ```
-
 `range(5)` generates values from 0 up to 4.
-
 The ending value is excluded.
-
 ### 12.2 Range with Start and Stop
-
 Syntax:
-
 ```
 range(start, stop)
 ```
-
 Example:
-
 ```
 for i in range(1, 6):
     print(i)
 ```
-
 Output:
-
 ```
 1
 2
@@ -1227,24 +1212,17 @@ Output:
 4
 5
 ```
-
 ### 12.3 Range with Step
-
 Syntax:
-
 ```
 range(start, stop, step)
 ```
-
 Example:
-
 ```
 for i in range(0, 11, 2):
     print(i)
 ```
-
 Output:
-
 ```
 0
 2
@@ -1253,15 +1231,10 @@ Output:
 8
 10
 ```
-
 Here, Python increases the value by 2 each time.
-
 ### 12.4 Converting Range into a List
-
 If we want to display or store all the numbers as a list, we can use `list()`.
-
 Example:
-
 ```
 a = range(5)
 
@@ -1269,36 +1242,26 @@ numbers = list(a)
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [0, 1, 2, 3, 4]
 ```
-
 Another example:
-
 ```
 numbers = list(range(1, 11))
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 ```
-
 ### 12.5 Reverse Range
-
 ```
 for i in range(5, 0, -1):
     print(i)
 ```
-
 Output:
-
 ```
 5
 4
@@ -1306,18 +1269,17 @@ Output:
 2
 1
 ```
-
 ### Range vs List
 
-|Feature|Range|List|
-|---|---|---|
-|Ordered|Yes|Yes|
-|Mutable|No|Yes|
-|Indexing|Yes|Yes|
-|Slicing|Yes|Yes|
-|Stores elements as a normal collection|No|Yes|
-|Memory efficient for large integer sequences|Yes|Depends on size|
-|Can use in loops|Yes|Yes|
+| Feature                                      | Range | List            |
+| -------------------------------------------- | ----- | --------------- |
+| Ordered                                      | Yes   | Yes             |
+| Mutable                                      | No    | Yes             |
+| Indexing                                     | Yes   | Yes             |
+| Slicing                                      | Yes   | Yes             |
+| Stores elements as a normal collection       | No    | Yes             |
+| Memory efficient for large integer sequences | Yes   | Depends on size |
+| Can use in loops                             | Yes   | Yes             |
 
 ---
 
