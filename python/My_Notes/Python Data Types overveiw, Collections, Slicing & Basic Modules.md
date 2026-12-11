@@ -14,9 +14,7 @@ We can divide the commonly used types into these categories:
 |Set|`set`, `frozenset`|
 |None|`NoneType`|
 
-Let's understand them one by one.
-
----
+# Let's understand them one by one.
 
 # 2. Numeric Data Types
 
@@ -82,13 +80,9 @@ Python can calculate extremely large integer values without manually changing th
 **Important:** Python integers are not unlimited in practice. Their maximum size depends on available memory and implementation limits.
 
 ---
-
 ## 2.2 Float (`float`)
-
 A float represents a number containing a decimal point.
-
 Examples:
-
 ```
 a = 10.5
 b = 3.14159
