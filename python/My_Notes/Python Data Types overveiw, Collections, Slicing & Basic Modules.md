@@ -1891,7 +1891,6 @@ print(deep)
 # Large integer
 print(2 ** 100)
 ```
-
 ---
 # 20. Arithmetic Operations in Python
 Python supports the standard arithmetic operations.
@@ -1913,67 +1912,50 @@ print(mult)
 print(div)
 print(remainder)
 ```
-
 ### Arithmetic Operators
 
-|Operator|Meaning|Example|Result|
-|---|---|---|---|
-|`+`|Addition|`5 + 2`|7|
-|`-`|Subtraction|`5 - 2`|3|
-|`*`|Multiplication|`5 * 2`|10|
-|`/`|Division|`5 / 2`|2.5|
-|`//`|Floor division|`5 // 2`|2|
-|`%`|Modulus (remainder)|`5 % 2`|1|
-|`**`|Power|`2 ** 3`|8|
+| Operator | Meaning             | Example  | Result |
+| -------- | ------------------- | -------- | ------ |
+| `+`      | Addition            | `5 + 2`  | 7      |
+| `-`      | Subtraction         | `5 - 2`  | 3      |
+| `*`      | Multiplication      | `5 * 2`  | 10     |
+| `/`      | Division            | `5 / 2`  | 2.5    |
+| `//`     | Floor division      | `5 // 2` | 2      |
+| `%`      | Modulus (remainder) | `5 % 2`  | 1      |
+| `**`     | Power               | `2 ** 3` | 8      |
 
 **Important:** `sum` is also the name of Python's built-in `sum()` function. Prefer variable names such as `total` instead of `sum` to avoid shadowing built-in functions.
-
 ### Type Conversion in Arithmetic
-
 Python automatically handles arithmetic between integers and floats.
-
 ```
 x = 4.23 + 5
 
 print(x)
 print(type(x))
 ```
-
 Output:
-
 ```
 9.23
 <class 'float'>
 ```
-
 This is valid Python. There is no rule that this is rejected in professional code reviews.
-
 If we explicitly want an integer conversion:
-
 ```
 x = int(4.23) + 5
 
 print(x)
 ```
-
 Output:
-
 ```
 9
 ```
-
 Here, `int()` converts the float to an integer by removing the decimal portion (truncating toward zero).
-
 **Remember:** Python does not use C-style casting syntax such as `(int)4.23`. Use `int(4.23)`.
 
 ---
-
 # 21. Complex Number Operations
-
 Python supports complex numbers using `j` to represent the imaginary part.
-
 Example:
-
 ```
 complex_num1 = 5 + 7j
 complex_num2 = 6 - 9j
@@ -1988,39 +1970,26 @@ print(sub_complex)
 print(mult_complex)
 print(div_complex)
 ```
-
 ### Complex Numbers: Division and Operator Precedence
-
 In Python, `j` represents the imaginary unit when written as `1j`.
-
 **Example:**
-
 ```
 print(5 + 3/2j)
 ```
-
 Output:
-
 ```
 (5-1.5j)
 ```
-
 **Why does this happen?**
-
 Python interprets `3/2j` as:
-
 ```
 3 / (2j)
 ```
-
 We know:
-
 ```
 1 / j = -j
 ```
-
 Therefore:
-
 ```
 5 + 3/(2j)
 = 5 - 1.5j
