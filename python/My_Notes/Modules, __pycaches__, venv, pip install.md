@@ -1,8 +1,8 @@
-## 7. How Do Modules, `__pycache__`, pip, and Virtual Environments Fit Into This Process?
+## How Do Modules, `__pycache__`, pip, and Virtual Environments Fit Into This Process?
 
 To understand how Python manages external libraries and modules, we first need to understand what a **module** is.
 
-### 7.1 What Is a Module?
+### What Is a Module?
 
 A **module** is simply a Python file (`.py`) containing Python code that can be reused in another Python program.
 
@@ -52,7 +52,7 @@ Instead of writing the same functions repeatedly, we can organize code into sepa
 
 **Important:** A module is a single Python file, whereas a package is a collection of related modules organized together. A package can also contain subpackages.
 
-### 7.2 Types of Python Modules
+### Types of Python Modules
 
 Python modules can be divided into three common categories:
 
@@ -104,7 +104,7 @@ import requests
 
 You generally need to install these packages before using them.
 
-### 7.3 What Happens When We Import a Module?
+### What Happens When We Import a Module?
 
 Let's understand what happens when we import a module.
 
@@ -163,7 +163,7 @@ my_project/
     └── calculator.cpython-312.pyc
 ```
 
-### 7.4 What Is `__pycache__`?
+### What Is `__pycache__`?
 
 `__pycache__` is a directory where Python stores cached bytecode files.
 
@@ -201,7 +201,7 @@ With `__pycache__`:
 
 **Important:** `__pycache__` is a performance optimization. It does not replace the original `.py` source file in normal Python development.
 
-### 7.5 Why Doesn't Importing `os`, `math`, or Other Standard Modules Create `__pycache__` in Our Project?
+### Why Doesn't Importing `os`, `math`, or Other Standard Modules Create `__pycache__` in Our Project?
 
 Consider:
 
