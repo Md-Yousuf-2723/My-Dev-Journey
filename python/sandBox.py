@@ -1,4 +1,2 @@
-x = 10
-print(id(x))
-x = 20
-print(id(x))
+x = ['yousuf',23, 3.5]
+print(dir(x))

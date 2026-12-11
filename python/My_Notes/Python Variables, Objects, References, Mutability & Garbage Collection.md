@@ -1220,7 +1220,6 @@ The full output is longer.
 help(list)
 ```
 Output (abridged):
-
 ```
 Help on class list in module builtins:
 
@@ -1238,38 +1237,27 @@ class list(object)
  |  pop(self, index=-1, /)
  |      Remove and return item at index.
 ```
-
 Explanation:
-
 This tells us how list methods work.
-
 ## 15.3 help(str.upper)
-
 ```
 help(str.upper)
 ```
-
 Output:
-
 ```
 Help on method_descriptor:
 
 upper(self, /)
     Return a copy of the string converted to uppercase.
 ```
-
 This provides documentation for one particular method.
-
 ## 15.4 help() with a module
-
 ```
 import math
 
 help(math)
 ```
-
 This displays documentation about the `math` module and its available functions.
-
 ### Difference Between dir() and help()
 
 |Function|Purpose|
