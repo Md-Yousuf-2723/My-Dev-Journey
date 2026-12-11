@@ -29,4 +29,7 @@ by using _getcwd()_ we can know the current directory we are in
 ## Using _sys_ module
 _sys_ is a built in module in python some of it's functionalities : 
 ![[Pasted image 20261019160230.png]]_platform_ is variable written in sys module. By using this we can know the current platfrom that we are working
-# Impor
+# Importing a module written by myself in shell
+### hello_python.py : 
+![[Pasted image 20261019160903.png]]
+### 
