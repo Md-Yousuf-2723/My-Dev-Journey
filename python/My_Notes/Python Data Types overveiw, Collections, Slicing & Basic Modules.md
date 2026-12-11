@@ -1434,15 +1434,12 @@ print(student.keys())
 print(student.values())
 print(student.items())
 ```
-
 Output:
-
 ```
 dict_keys(['name', 'age', 'department'])
 dict_values(['Yousuf', 23, 'ECE'])
 dict_items([('name', 'Yousuf'), ('age', 23), ('department', 'ECE')])
 ```
-
 Some important methods:
 
 |Method|Purpose|
@@ -1457,7 +1454,6 @@ Some important methods:
 |`copy()`|Creates a shallow copy|
 
 ### Important Dictionary Properties
-
 - Dictionaries are mutable.
     
 - Keys must be hashable.
@@ -1467,82 +1463,56 @@ Some important methods:
 - Keys are unique.
     
 - Dictionaries preserve insertion order in modern Python.
-    
 
 ---
 
 # 15. Basic Python Modules
-
 A module is a Python file containing reusable code such as functions, classes, and variables.
-
 Python provides many built-in modules.
-
 We can import them and use their functionality instead of writing everything ourselves.
-
 Let's explore some useful modules.
 
 ---
-
 ## 15.1 Math Module
-
 The `math` module provides mathematical functions and constants.
-
 First, import it:
-
 ```
 import math
 ```
-
 ### Using `math.pi`
-
 `math.pi` provides the value of π (pi).
-
 ```
 import math
 
 print(math.pi)
 ```
-
 Output:
-
 ```
 3.141592653589793
 ```
-
 ### Other Useful Math Functions
-
 **1.** `**math.sqrt()**`
-
 Calculates the square root.
-
 ```
 import math
 
 print(math.sqrt(25))
 ```
-
 Output:
-
 ```
 5.0
 ```
-
 **2.** `**math.pow()**`
-
 Calculates a number raised to a power and returns a float.
-
 ```
 import math
 
 print(math.pow(2, 3))
 ```
-
 Output:
-
 ```
 8.0
 ```
-
 We can also use the `**` operator.
 
 ```
