@@ -2251,87 +2251,57 @@ Output:
 14
 ```
 Why?
-
 Multiplication has higher precedence than addition.
-
-So Python evaluates:
-
-[  
-2+(3\times4)=14  
-]
-
+So Python evaluates: 2+(3\times4)=14  
 If we want addition to happen first:
-
 ```
 var1 = (x + y) * z
 
 print(var1)
 ```
-
 Output:
-
 ```
 20
 ```
-
 ### Important Best Practice
-
 Parentheses should be used when they make the intended order of operations clearer.
-
 However, parentheses are not mandatory around every operation.
-
 For example, both expressions below are valid:
-
 ```
 result = x + y * z
 
 result = x + (y * z)
 ```
-
 The second version makes the intended grouping explicit.
-
 **Industry practice:** Prioritize correctness, clarity, consistency, and maintainability rather than adding unnecessary parentheses everywhere.
 
 ---
-
 # 26. Operator Overloading in Python
-
 Python operators can behave differently depending on the types of their operands.
-
 This behavior is called operator overloading.
-
 For example, the `+` operator performs addition with numbers but concatenation with strings.
-
 Example:
-
 ```
 num1 = 10
 num2 = 20
 
 print(num1 + num2)
 ```
-
 Output:
-
 ```
 30
 ```
-
 Now consider:
-
 ```
 str1 = "chai"
 str2 = "code"
 
 print(str1 + str2)
 ```
-
 Output:
-
 ```
 chaicode
 ```
-
 Why?
 
 Because Python understands that both operands are strings, so `+` performs string concatenation instead of numerical addition.
