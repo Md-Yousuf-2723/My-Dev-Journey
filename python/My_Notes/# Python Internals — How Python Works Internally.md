@@ -983,7 +983,7 @@ Remember: Python is the programming language. CPython, PyPy and the others are d
 
 ---
 
-## 8. Why Is Python Called an Interpreted Language?
+## 7. Why Is Python Called an Interpreted Language?
 
 Now that we understand the internal process, we can answer this question.
 
