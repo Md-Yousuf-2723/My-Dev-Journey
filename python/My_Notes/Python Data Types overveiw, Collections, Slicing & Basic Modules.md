@@ -2353,61 +2353,34 @@ Output:
 16
 ```
 ### Hexadecimal
-
 Prefix: `0x`
-
 ```
 hex_dig = 0xFF
 
 print(hex_dig)
 ```
-
 Output:
-
 ```
 255
 ```
-
-Because:
-
-[  
-FF_{16}=15\times16+15=255_{10}  
-]
-
 ### Binary
-
 Prefix: `0b`
-
 ```
 bin_dig = 0b0110
 
 print(bin_dig)
 ```
-
 Output:
-
 ```
 6
 ```
-
-Because:
-
-[  
-0110_2=6_{10}  
-]
-
 ## 28.2 Converting Strings into Decimal Integers
-
 We can use `int()` with a base argument.
-
 Syntax:
-
 ```
 int(string, base)
 ```
-
 Example:
-
 ```
 oct_dig = int("20", 8)
 hex_dig = int("FF", 16)
@@ -2417,27 +2390,20 @@ print(oct_dig)
 print(hex_dig)
 print(bin_dig)
 ```
-
 Output:
-
 ```
 16
 255
 6
 ```
-
 ## 28.3 Converting Decimal into Other Bases
-
 Python provides three useful built-in functions.
-
 ```
 print(oct(20))
 print(hex(64))
 print(bin(12))
 ```
-
 Output:
-
 ```
 0o24
 0x40
