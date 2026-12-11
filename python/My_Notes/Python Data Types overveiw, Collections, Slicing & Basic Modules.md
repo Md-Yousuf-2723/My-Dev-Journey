@@ -401,97 +401,63 @@ print(a > b)
 print(a < b)
 print(a == b)
 ```
-
 Output:
-
 ```
 False
 True
 False
 ```
-
 ---
-
 # 5. Double (`double`) in Python
-
 Some programming languages have separate data types called:
-
 - `float`
     
 - `double`
-    
-
 For example, C and C++ distinguish between them.
-
 But Python does not have a separate built-in `double` type.
-
 In standard CPython, Python's `float` is normally implemented using C's `double`.
-
 Example:
-
 ```
 a = 10.5
 
 print(type(a))
 ```
-
 Output:
-
 ```
 <class 'float'>
 ```
-
 So, in ordinary Python programming:
-
 **Python** `**float**` **≈ C** `**double**` **(usually 64-bit IEEE 754).**
 
 ---
-
 # 6. Binary Data Types
-
 Binary data types are used to store raw binary data (bytes).
-
 Python has three important binary-related types:
-
 1. `bytes`
     
 2. `bytearray`
     
 3. `memoryview`
-    
-
 ## 6.1 Bytes (`bytes`)
-
 A `bytes` object stores a sequence of bytes.
-
 Example:
-
 ```
 data = b"Hello"
 
 print(data)
 print(type(data))
 ```
-
 Output:
-
 ```
 b'Hello'
 <class 'bytes'>
 ```
-
 The `b` before the string indicates a bytes literal.
-
 Unlike a normal string, bytes represent binary data.
-
 Bytes are immutable.
-
 ## 6.2 Bytearray (`bytearray`)
-
 A `bytearray` is similar to `bytes`, but it is mutable.
-
 Example:
-
 ```
 data = bytearray(b"Hello")
 
@@ -499,21 +465,14 @@ data[0] = 74
 
 print(data)
 ```
-
 Output:
-
 ```
 bytearray(b'Jello')
 ```
-
 Here, we changed the first byte.
-
 ## 6.3 Memoryview (`memoryview`)
-
 A `memoryview` allows us to access the underlying data of an object that supports the buffer protocol without making a separate copy of that data.
-
 Example:
-
 ```
 data = bytearray(b"Hello")
 
@@ -521,36 +480,25 @@ view = memoryview(data)
 
 print(view[0])
 ```
-
 Output:
-
 ```
 72
 ```
-
 Why `72`?
-
 Because the ASCII value of `H` is 72.
 
 ---
-
 # 7. None Type (`NoneType`)
-
 `None` represents the absence of a value.
-
 It is commonly used when a variable does not currently contain a meaningful value.
-
 Example:
-
 ```
 a = None
 
 print(a)
 print(type(a))
 ```
-
 Output:
-
 ```
 None
 <class 'NoneType'>
