@@ -119,36 +119,24 @@ Output:
 ```
 1.2345678901234567
 ```
-
 Some digits are lost because a float has limited precision.
-
 ### Important: Floating-Point Calculation
-
 Look at this example:
-
 ```
 a = 0.1
 b = 0.2
 
 print(a + b)
 ```
-
 Output:
-
 ```
 0.30000000000000004
 ```
-
 Why?
-
 Because many decimal fractions cannot be represented exactly in binary floating-point.
-
 Python stores the closest representable value.
-
 ### Handling Very Large Numbers
-
 Python supports scientific notation.
-
 ```
 a = 1.5e10
 b = 2.5e100
@@ -158,9 +146,7 @@ print(a)
 print(b)
 print(c)
 ```
-
 Output:
-
 ```
 15000000000.0
 2.5e+100
@@ -168,18 +154,13 @@ Output:
 ```
 
 Here:
-
 - `1.5e10` means (1.5 \times 10^{10}).
     
 - `2.5e100` means (2.5 \times 10^{100}).
     
 - `3.2e-5` means (3.2 \times 10^{-5}).
-    
-
 ### What if I need more decimal precision?
-
 For calculations requiring more decimal places, Python provides the `decimal` module.
-
 ```
 from decimal import Decimal, getcontext
 
@@ -189,35 +170,23 @@ a = Decimal("1") / Decimal("7")
 
 print(a)
 ```
-
 Output:
-
 ```
 0.14285714285714285714285714285714285714285714285714
 ```
-
 Here:
-
 - `Decimal` supports decimal arithmetic.
     
 - `getcontext().prec = 50` sets the precision to 50 significant digits.
     
 - Passing strings to `Decimal` helps avoid importing existing float approximation errors.
-    
-
 **Remember:** Use `int` for whole numbers, `float` for general decimal calculations, and `Decimal` when controlled decimal precision is important.
-
 ---
-
 ## 2.3 Complex (`complex`)
-
 A complex number contains two parts:
-
 1. Real part
     
 2. Imaginary part
-    
-
 Mathematically:
 
 [  
