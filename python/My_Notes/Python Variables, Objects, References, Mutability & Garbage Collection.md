@@ -888,11 +888,8 @@ It does not return every object in memory.
 |`gc.get_objects()`|Returns GC-tracked objects|
 
 # 13. Understanding type(), id(), and isinstance()
-
 These are important Python built-in functions.
-
 ## 13.1 type()
-
 Returns an object's type.
 
 ```
@@ -900,33 +897,23 @@ x = 10
 
 print(type(x))
 ```
-
 Output:
-
 ```
 <class 'int'>
 ```
-
 ## 13.2 id()
-
 Returns an object's identity.
-
 ```
 x = 10
 
 print(id(x))
 ```
-
 Example output:
-
 ```
 1407...
 ```
-
 The actual number depends on the execution.
-
 ## 13.3 isinstance()
-
 Checks whether an object belongs to a particular type or its subclasses.
 
 ```
