@@ -1,5 +1,6 @@
-x = 10
+x = 23
+y = x
 
-print(x)
-print(type(x))
 print(id(x))
+print(id(y))
+print()

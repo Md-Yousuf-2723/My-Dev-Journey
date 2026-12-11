@@ -187,23 +187,17 @@ The object has type `str`.
 This is a simplified object header. Different Python objects have additional fields and may use specialized layouts.
 For example, an integer object contains additional information to represent its integer value.
 **Remember:**
-
 - `ob_refcnt` → Reference count.
     
 - `ob_type` → Type information.
 # 4. What Is a Reference?
-
 A reference is a way of accessing an object.
-
 Consider:
-
 ```
 x = 10
 y = x
 ```
-
 Both `x` and `y` refer to the same integer object.
-
 ```
        x ─────────┐
                   |
@@ -217,9 +211,7 @@ Both `x` and `y` refer to the same integer object.
                   |
        y ─────────┘
 ```
-
 Let's prove it:
-
 ```
 x = 10
 y = x
