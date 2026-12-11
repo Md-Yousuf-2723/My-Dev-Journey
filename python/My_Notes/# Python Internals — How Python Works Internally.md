@@ -767,32 +767,7 @@ In simple words:
 **C Compiler builds CPython → Python Compiler builds Bytecode → PVM processes Bytecode → CPU executes CPython's native machine code.**
 
 ## **4. Understand the complete picture**
-
-## **Two different compilation processes**
-
-**A. Building CPython**
-
-CPython source code (C)
-
-C Compiler
-
-**Native Machine Code**
-
-CPython interpreter executable
-
-**B. Running your Python program**
-
-Your Python code (.py)
-
-Python Compiler
-
-**Python Bytecode**
-
-CPython's interpreter / PVM
-
-**Executes bytecode using CPython's native machine-code routines**
-
-**CPU performs the operations**
+![[Pasted image 20261211114701.png]]
 
 ## **5. Then what is PyPy? Does it work differently?**
 
@@ -801,7 +776,6 @@ Yes! This is an interesting distinction.
 - **CPython:** Primarily executes bytecode using its interpreter loop.
     
 - **PyPy:** Uses a JIT (Just-In-Time) compiler to compile frequently executed code into native machine code at runtime.
-    
 
 So, unlike the normal CPython execution model, PyPy can actually generate native machine code from Python code while the program is running.
 
