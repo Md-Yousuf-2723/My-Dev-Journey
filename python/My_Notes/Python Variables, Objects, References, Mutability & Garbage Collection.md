@@ -557,9 +557,7 @@ Now:
 ```
 y = x
 ```
-
 Both names refer to the same list.
-
 ```
 x ─────┐
        |
@@ -569,35 +567,23 @@ x ─────┐
        |
 y ─────┘
 ```
-
 The number of strong references increases.
-
 Now:
-
 ```
 del x
 ```
-
 The name `x` is removed.
-
 But the list still exists because `y` refers to it.
-
 ```
 y ─────► [10, 20, 30]
 ```
-
 Now:
-
 ```
 del y
 ```
-
 If there are no other strong references, the object's reference count reaches zero.
-
 CPython can deallocate the object.
-
 ## Check Reference Count
-
 Python provides the `sys` module.
 
 ```
