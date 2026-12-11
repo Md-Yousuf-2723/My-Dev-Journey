@@ -704,6 +704,5 @@ Let's summarize how everything fits together.
 - `venv` isolates packages for individual projects.
     
 - When we install and import packages inside a virtual environment, their Python source files and applicable bytecode caches are generally located inside that environment's `site-packages` directory.
-    
 
 **Remember:** `pip install` and `import` are two different operations. Installing a package makes it available in an environment; importing it loads it into a running Python process.

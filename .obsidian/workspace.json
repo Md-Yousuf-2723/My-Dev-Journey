@@ -20,20 +20,6 @@
             }
           },
           {
-            "id": "dc6677ba0369938b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Modules, __pycaches__, venv, pip install"
-            }
-          },
-          {
             "id": "4b314d24cdc0b630",
             "type": "leaf",
             "state": {
@@ -47,8 +33,7 @@
               "title": "README"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -217,13 +202,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "dc6677ba0369938b",
+  "active": "f44b290864024122",
   "lastOpenFiles": [
     "Python/README.md",
-    "Python/My_Notes/Python Internals — How Python Works Internally.md",
     "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
+    "Python/My_Notes/Python Internals — How Python Works Internally.md",
     "Python/Handwritten Note.md",
-    "Python Shell.md",
+    "Python/My_Notes/Python Shell.md",
     "Pasted image 20261211164821.png",
     "Pasted image 20261211164702.png",
     "Pasted image 20261211164605.png",

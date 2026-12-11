@@ -4,9 +4,9 @@ All the notes are taken in obsidian.
 2. Clone the repo. 
 3. Open the folder with obsidian
 ## Topics that is covered : 
-### Click to view my notes
 1) [[Python/My_Notes/# Python Internals — How Python Works Internally|# Python Internals — How Python Works Internally]]
 2) [[Modules, __pycaches__, venv, pip install]]
+3) [[Python Shell]] 
 ## The playlist I followed : 
 ![[Pasted image 20261022193116.png]]
 ![[Pasted image 20261022194228.png]]
