@@ -31,7 +31,7 @@ _sys_ is a built in module in python some of it's functionalities :
 ![[Pasted image 20261019160230.png]]_platform_ is variable written in sys module. By using this we can know the current platfrom that we are working
 # Importing a module written by myself in shell
 ### hello_python.py : 
-
+![[Pasted image 20261211164605.png]]
 ### chai.py
 ![[Pasted image 20261211163202.png]]Importing in shell : 
 ![[Pasted image 20261019161623.png]]
