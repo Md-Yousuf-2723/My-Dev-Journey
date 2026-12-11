@@ -1,7 +1,4 @@
-# Python Data Types, Collections, Slicing & Basic Modules
-
 ## 1. Introduction to Python Data Types
-
 A data type tells Python what kind of value an object represents and what operations can be performed on it.
 
 Python has several built-in data types.

@@ -220,12 +220,12 @@
           }
         ],
         "direction": "vertical",
-        "x": 2919,
-        "y": 59,
+        "x": 835,
+        "y": 301,
         "width": 1226,
         "height": 883,
         "maximize": false,
-        "zoom": 0
+        "zoom": 3
       }
     ]
   },
