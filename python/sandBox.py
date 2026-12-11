@@ -1,13 +1,9 @@
 import sys
 
-x = []
+a = []
+b = []
 
-print(sys.getrefcount(x))
+a.append(b)
+b.append(a)
 
-y = x
-
-print(sys.getrefcount(x))
-
-del y
-
-print(sys.getrefcount(x))
+print(sys.getrefcount(a))
