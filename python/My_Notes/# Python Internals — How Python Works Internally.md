@@ -509,7 +509,6 @@ Instead:
 3. The CPU executes this native machine code.
     
 4. The CPython interpreter processes Python bytecode and performs the corresponding operations.
-    
 
 So, the CPU executes the native machine code of CPython, while CPython executes the Python bytecode.
 
