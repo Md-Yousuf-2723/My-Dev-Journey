@@ -1363,36 +1363,24 @@ The following concepts are involved:
 6. **Reference count:** The reference contributes to the object's strong reference count.
     
 7. **Memory management:** CPython manages the object's lifetime through reference counting and cyclic garbage collection.
-    
-
 When Python executes:
-
 ```
 y = x
 ```
-
 The name `y` refers to the same object.
-
 When Python executes:
-
 ```
 x = 15
 ```
-
 The name `x` is rebound to an object representing `15`.
-
 The original integer object is not modified.
-
 When Python executes:
-
 ```
 numbers = [10, 20, 30]
 
 numbers.append(40)
 ```
-
 The existing mutable list object is modified.
-
 ## Important Concepts at a Glance
 
 |Concept|Meaning|
@@ -1417,7 +1405,6 @@ The existing mutable list object is modified.
 |`help()`|Displays documentation|
 
 ## 18. Official Documentation
-
 For deeper understanding:
 
 1. [Python Data Model](https://docs.python.org/3/reference/datamodel.html)
@@ -1431,31 +1418,3 @@ For deeper understanding:
 5. [CPython Object Structures](https://docs.python.org/3/c-api/structures.html)
     
 6. [CPython Garbage Collection](https://docs.python.org/3/c-api/gcsupport.html)
-    
-
----
-
-> [!success] Recommended Learning Order
-> 
-> 1. Variables and Names
->     
-> 2. Objects and References
->     
-> 3. PyObject
->     
-> 4. Object Identity and Type
->     
-> 5. Mutable vs Immutable
->     
-> 6. Reassignment vs Mutation
->     
-> 7. Reference Counting
->     
-> 8. Circular References
->     
-> 9. Garbage Collection
->     
-> 10. Memory Allocation and Object Reuse
->     
-> 11. `type()`, `id()`, `dir()` and `help()`
->
