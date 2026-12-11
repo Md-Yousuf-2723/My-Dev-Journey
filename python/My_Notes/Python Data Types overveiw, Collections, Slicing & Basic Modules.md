@@ -2303,59 +2303,33 @@ Output:
 chaicode
 ```
 Why?
-
 Because Python understands that both operands are strings, so `+` performs string concatenation instead of numerical addition.
-
 Operator overloading is also supported in user-defined classes through special methods such as:
-
 - `__add__()`
     
 - `__sub__()`
     
 - `__mul__()`
-    
-
 ---
-
 # 27. Large Integer Calculations
-
 Python supports arbitrary-precision integers.
-
 This means we can calculate extremely large integer values without manually choosing a larger integer type.
-
 The `**` operator represents exponentiation.
-
 Example:
-
 ```
 print(2 ** 100)
 print(2 ** 1000)
 ```
-
-The first expression calculates:
-
-[  
-2^{100}  
-]
-
-The second calculates:
-
-[  
-2^{1000}  
-]
-
+The first expression calculates: 2^{100} 
+The second calculates: 2^{1000}  
 Python can print the complete integer value.
-
 Unlike ordinary floating-point calculations, Python integers do not lose precision just because the number has many digits.
-
 Their practical limit depends on available memory and resources.
 
 ---
 
 # 28. Number Systems and Base Conversion
-
 Computers represent information using binary numbers, but Python also supports decimal, octal, and hexadecimal representations.
-
 The four common number systems are:
 
 |Number System|Base|Digits|
@@ -2366,11 +2340,8 @@ The four common number systems are:
 |Hexadecimal|16|0–9, A–F|
 
 ## 28.1 Writing Numbers in Different Bases
-
 Python uses prefixes to identify different number bases.
-
 ### Octal
-
 Prefix: `0o`
 
 ```
