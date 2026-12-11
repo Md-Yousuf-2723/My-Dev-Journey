@@ -1,8 +1,6 @@
 ## 1. Introduction to Python Data Types
 A data type tells Python what kind of value an object represents and what operations can be performed on it.
-
 Python has several built-in data types.
-
 We can divide the commonly used types into these categories:
 
 |Category|Data Types|
@@ -31,7 +29,6 @@ Python has three main numeric types:
 2. `float`
     
 3. `complex`
-    
 
 ## 2.1 Integer (`int`)
 
