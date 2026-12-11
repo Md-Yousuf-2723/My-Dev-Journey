@@ -61,39 +61,24 @@ a = 2 ** 100
 print(a)
 print(type(a))
 ```
-
 Output:
-
 ```
 1267650600228229401496703205376
 <class 'int'>
 ```
-
 ### What does `2 ** 100` mean?
-
 In Python:
-
 ```
 2 ** 100
 ```
-
-Means:
-
-[  
-2^{100}  
-]
-
+Means: 2^{100}  
 Here:
-
 - `**` means exponentiation (power).
     
 - `2 ** 3` means (2^3 = 8).
     
 - `2 ** 10` means (2^{10} = 1024).
-    
-
 Python can calculate extremely large integer values without manually changing the data type.
-
 **Important:** Python integers are not unlimited in practice. Their maximum size depends on available memory and implementation limits.
 
 ---
