@@ -793,6 +793,15 @@ The CPU executes CPython's native machine code, and CPython's interpreter proces
 
 _That is the fundamental difference between compiling the interpreter and executing the program it interprets._
 
+# Python implementations and their implementation languages
+
+| Python implementation | Mainly written in                       | Execution platform                        |
+| --------------------- | --------------------------------------- | ----------------------------------------- |
+| **CPython**           | C                                       | Native machine code                       |
+| **Jython**            | Java                                    | JVM (Java Virtual Machine)                |
+| **PyPy**              | RPython (a restricted subset of Python) | Its own runtime, with interpreter and JIT |
+| **IronPython**        | C#                                      | .NET Common Language Runtime (CLR)        |
+| **MicroPython**       | C                                       | Native machine code on supported devices  |
 ## 5. What Is PVM (Python Virtual Machine)?
 
 PVM stands for **Python Virtual Machine**.
