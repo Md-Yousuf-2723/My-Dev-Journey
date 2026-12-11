@@ -1555,7 +1555,7 @@ Output:
 120
 ```
 Because : 5! = 5 x 4 x 3 x 2 x 1  
-**6.** `**math.gcd()`
+**6.** `math.gcd()`
 Calculates the greatest common divisor.
 ```
 import math
