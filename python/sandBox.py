@@ -3,4 +3,4 @@ y = x
 
 print(id(x))
 print(id(y))
-print()
+print(x is y)

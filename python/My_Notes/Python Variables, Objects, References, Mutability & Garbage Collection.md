@@ -221,43 +221,29 @@ print(id(y))
 
 print(x is y)
 ```
-
-Possible output:
-
+output:
 ```
-1407...
-1407...
+4326716136
+4326716136
 True
 ```
-
 `is` checks whether two names refer to the same object.
-
 **Important:** CPython commonly reuses small integer objects. Therefore, this example does not necessarily create a new integer object.
-
 # 5. Understanding x = 10, y = x, x = 15
-
 This is one of the most important examples.
-
 ```
 x = 10
 y = x
 x = 15
 ```
-
 Let's understand it step by step.
-
 ### Step 1: x = 10
-
 Python creates or obtains an integer object representing `10`.
-
 ```
 x ───────► [ Integer Object: 10 ]
 ```
-
 ### Step 2: y = x
-
 The name `y` now refers to the same object.
-
 ```
 x ───────┐
          |
@@ -267,43 +253,30 @@ x ───────┐
          |
 y ───────┘
 ```
-
 ### Step 3: x = 15
-
 Python obtains an integer object representing `15` and rebinds `x` to it.
-
 ```
 x ─────────────► [ Integer Object: 15 ]
 
 
 y ─────────────► [ Integer Object: 10 ]
 ```
-
 Now:
-
 ```
 print(x)
 print(y)
 ```
-
 Output:
-
 ```
 15
 10
 ```
-
 Why?
-
 Because `x = 15` changes the object that the name `x` references.
-
 It does not modify the original integer object.
-
 This process is called **rebinding**.
-
 > [!important] Rebinding  
 > Rebinding means changing which object a variable name refers to.
-
 # 6. What Is Mutable and Immutable?
 
 Python objects are classified according to whether their value can be changed after creation.
