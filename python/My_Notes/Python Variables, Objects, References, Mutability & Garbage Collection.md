@@ -646,50 +646,35 @@ Now execute:
 a.append(b)
 ```
 List A now contains a reference to List B.
-
 ```
 a ─────► List A: [List B]
 
 b ─────► List B: []
 ```
-
 Now execute:
-
 ```
 b.append(a)
 ```
-
 List B now contains a reference to List A.
-
 ```
 a ─────► List A: [List B]
                    |
                    ▼
                 List B: [List A]
 ```
-
 Now:
-
 - List A references List B.
     
 - List B references List A.
-    
-
 This is called a **circular reference**.
-
 ### Why is this a problem?
-
 Now execute:
-
 ```
 del a
 del b
 ```
-
 We remove the external variable names.
-
 But the two list objects still reference each other.
-
 Conceptually:
 
 ```
@@ -702,26 +687,16 @@ Conceptually:
 ```
 
 There are no references from the normal program variables, but the objects still hold references to each other.
-
 Their reference counts are not zero.
-
 Therefore, reference counting alone cannot reclaim them.
-
 ## 10.2 How Does Garbage Collection Solve This?
-
 CPython has two main memory-management mechanisms:
-
 1. Reference counting.
     
 2. Cyclic garbage collection.
-    
-
 Reference counting normally handles objects whose reference count reaches zero.
-
 The cyclic garbage collector handles certain groups of objects that reference each other but are no longer reachable from the program.
-
 It can detect that the objects are unreachable and reclaim the cycle.
-
 ### Important distinction
 
 |Mechanism|Purpose|
@@ -731,7 +706,6 @@ It can detect that the objects are unreachable and reclaim the cycle.
 |Memory allocator|Manages allocation and reuse of memory|
 
 ## 10.3 Practical Garbage Collection Example
-
 Let's use Python's `gc` module.
 
 ```
