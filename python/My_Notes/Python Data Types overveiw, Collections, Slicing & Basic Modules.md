@@ -2343,25 +2343,15 @@ The four common number systems are:
 Python uses prefixes to identify different number bases.
 ### Octal
 Prefix: `0o`
-
 ```
 oct_dig = 0o20
 
 print(oct_dig)
 ```
-
 Output:
-
 ```
 16
 ```
-
-Because:
-
-[  
-20_8=2\times8+0=16_{10}  
-]
-
 ### Hexadecimal
 
 Prefix: `0x`
