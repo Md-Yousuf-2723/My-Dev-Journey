@@ -97,6 +97,57 @@ For example:
 
 **Remember:** Bytecode is portable across compatible Python runtimes, but it is not universally compatible across all versions and implementations.
 
+### About PVM
+
+Yes! **The PVM is platform-specific because it is part of the Python implementation that must run on the host OS and CPU architecture.**
+
+However, its main responsibility remains the same: executing Python bytecode.
+
+### **Example**
+
+Suppose you have CPython 3.12 installed on three different systems:
+
+|System|Python Runtime / PVM|
+|---|---|
+|macOS (Apple Silicon ARM64)|ARM64-compatible CPython 3.12|
+|Windows (Intel/AMD x86-64)|x86-64-compatible CPython 3.12|
+|Linux (Intel/AMD x86-64)|x86-64-compatible CPython 3.12|
+
+Each system has a compatible native Python runtime.
+
+### **How does it work?**
+
+```
+          Python Source (.py)
+                  |
+                  v
+            Python Compiler
+                  |
+                  v
+             Bytecode
+                  |
+          +-------+-------+
+          |       |       |
+          v       v       v
+        macOS   Windows  Linux
+          |       |       |
+        PVM     PVM     PVM
+          |       |       |
+          v       v       v
+        ARM64   x86-64   x86-64
+          CPU     CPU     CPU
+```
+
+### **Important distinction**
+
+- **Bytecode:** Generally independent of OS and CPU architecture, within compatible Python implementations and versions.
+    
+- **PVM:** Part of the Python runtime, which must be compatible with the OS and CPU architecture.
+    
+- **Machine code:** Specific to the CPU architecture and execution environment.
+    
+
+**In simple words:** The same compatible Python bytecode can run on different operating systems and CPU architectures because each system has its own compatible Python runtime to execute it.
 
 
 ---
