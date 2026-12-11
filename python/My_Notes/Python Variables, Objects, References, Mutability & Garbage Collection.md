@@ -122,17 +122,11 @@ All of these are objects.
 Every Python object has three important characteristics:
 
 ### 1. Identity
-
 Identity distinguishes one object from another.
-
 ### 2. Type
-
 The type tells Python what kind of object it is and what operations it supports.
-
 ### 3. Value
-
 The value is the data represented by the object.
-
 Example:
 
 ```
@@ -142,25 +136,19 @@ print(x)
 print(type(x))
 print(id(x))
 ```
-
-Possible output:
-
+output:
 ```
 10
 <class 'int'>
-1407...
+4384731464
 ```
 
 The identity number will depend on the execution.
 
 # 3. What Is PyObject?
-
 Now let's understand how Python represents objects internally.
-
 We will focus on CPython, the standard Python implementation.
-
 In CPython, almost every Python object has a basic object header represented by `PyObject`.
-
 A simplified representation looks like this:
 
 ```

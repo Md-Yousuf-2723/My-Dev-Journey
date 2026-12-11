@@ -1,9 +1,5 @@
-import sys
+x = 10
 
-a = []
-b = []
-
-a.append(b)
-b.append(a)
-
-print(sys.getrefcount(a))
+print(x)
+print(type(x))
+print(id(x))
