@@ -1491,7 +1491,7 @@ Output:
 3.141592653589793
 ```
 ### Other Useful Math Functions
-**1.** `**math.sqrt()**`
+**1.** `math.sqrt()`
 Calculates the square root.
 ```
 import math
@@ -1502,7 +1502,7 @@ Output:
 ```
 5.0
 ```
-**2.** `**math.pow()**`
+**2.** `math.pow()`
 Calculates a number raised to a power and returns a float.
 ```
 import math
@@ -1521,7 +1521,7 @@ Output:
 ```
 8
 ```
-**3.** `**math.ceil()**`
+**3.** `math.ceil()`
 Rounds a number upward to the nearest integer.
 ```
 import math
@@ -1532,7 +1532,7 @@ Output:
 ```
 5
 ```
-**4.** `**math.floor()**`
+**4.** `math.floor()`
 Rounds a number downward to the nearest integer.
 ```
 import math
@@ -1543,7 +1543,7 @@ Output:
 ```
 4
 ```
-**5.** `**math.factorial()**`
+**5.** `math.factorial()`
 Calculates factorial.
 ```
 import math
@@ -1555,7 +1555,7 @@ Output:
 120
 ```
 Because : 5! = 5 x 4 x 3 x 2 x 1  
-**6.** `**math.gcd()**`
+**6.** `**math.gcd()`
 Calculates the greatest common divisor.
 ```
 import math
