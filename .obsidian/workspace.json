@@ -76,7 +76,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -245,10 +245,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "9fad0fab049df47a",
+  "active": "1d23b4327579180a",
   "lastOpenFiles": [
-    "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes/Python Shell.md",
+    "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
     "Python/README.md",
     "Python/Handwritten Note.md",

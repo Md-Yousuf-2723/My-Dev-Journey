@@ -1,18 +1,15 @@
 > [!abstract] What will we learn?
-> 
->```
-1. How to open the Python Interactive Shell (REPL) on macOS, Linux, and Windows
-2. How to execute Python commands directly in the shell
-3. How to declare and access variables in the shell
-4. How to terminate and suspend the Python shell
-5. How to clear the shell
-6. How to import built-in modules
-7. How to use the `os` module to access system information
-8. How to use the `sys` module to identify the current platform
-9. How to import custom Python modules
-10. How Python handles changes made to imported modules
-11. How to reload modules using `importlib.reload()
-```
+>1. How to open the Python Interactive Shell (REPL) on macOS, Linux, and Windows
+>2. How to execute Python commands directly in the shell
+>3. How to declare and access variables in the shell
+>4. How to terminate and suspend the Python shell
+>5. How to clear the shell
+>6. How to import built-in modules
+>7. How to use the `os` module to access system information
+>8. How to use the `sys` module to identify the current platform
+>9. How to import custom Python modules
+>10. How Python handles changes made to imported modules
+>11. How to reload modules using `importlib.reload()`
 
 To open python shell 
 macOS or Linax 
