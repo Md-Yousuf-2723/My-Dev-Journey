@@ -159,33 +159,21 @@ typedef struct _object {
 ```
 
 Let's understand both fields.
-
 ### A. ob_refcnt
-
 This represents the object's reference count.
-
 It keeps track of strong references that hold the object alive.
-
 ### B. ob_type
-
 This points to the object's type information.
-
 For example:
-
 ```
 x = 10
 ```
-
 The object has type `int`.
-
 ```
 name = "Python"
 ```
-
 The object has type `str`.
-
 ### Conceptual representation
-
 ```
           PyObject
       ┌──────────────────┐
@@ -196,18 +184,13 @@ The object has type `str`.
       │ Pointer to Type  │
       └──────────────────┘
 ```
-
 This is a simplified object header. Different Python objects have additional fields and may use specialized layouts.
-
 For example, an integer object contains additional information to represent its integer value.
-
 **Remember:**
 
 - `ob_refcnt` → Reference count.
     
 - `ob_type` → Type information.
-    
-
 # 4. What Is a Reference?
 
 A reference is a way of accessing an object.
