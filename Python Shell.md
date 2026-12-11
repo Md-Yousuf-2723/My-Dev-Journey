@@ -41,4 +41,7 @@ Now in _hello_python.py_ we are adding three variables and want them to show
 Cause we need to reload the module. 
 Currently it is using the previous bytecode from the cache memory. Reloading it will generate the new bytecode of the module 
 #### Their is two ways to reload : 
-
+- Again import the module
+- Use _from importlib import reload_
+## Using _importlib_ 
+_importlib_
