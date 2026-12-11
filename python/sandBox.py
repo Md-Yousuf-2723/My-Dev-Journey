@@ -1,4 +1,7 @@
-import os
-print(os.getcwd())
+import dis
 
-# 
+def fun(n)
+    print(n)
+
+n = "Let's see the bytecode"
+fun(n)
