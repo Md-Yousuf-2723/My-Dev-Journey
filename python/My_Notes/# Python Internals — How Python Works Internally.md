@@ -286,7 +286,6 @@ Let's understand it:
 - `Add` represents the addition operation.
     
 - The two `Name` nodes represent variables `a` and `b`.
-    
 
 **Why Do We Need AST?**
 
