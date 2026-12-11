@@ -33,4 +33,5 @@ _sys_ is a built in module in python some of it's functionalities :
 ### hello_python.py : 
 ![[Pasted image 20261019160903.png]]
 ### chai.py
-![[Pasted image 20261211163202.png]]
+![[Pasted image 20261211163202.png]]Importing in shell : 
+![[Pasted image 20261019161623.png]]
