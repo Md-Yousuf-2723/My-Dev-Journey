@@ -1554,43 +1554,28 @@ Output:
 ```
 120
 ```
-Because :
-5! = 5 x 4 x 3 x 2 x 1  
-
+Because : 5! = 5 x 4 x 3 x 2 x 1  
 **6.** `**math.gcd()**`
-
 Calculates the greatest common divisor.
-
 ```
 import math
 
 print(math.gcd(12, 18))
 ```
-
 Output:
-
 ```
 6
 ```
-
 ---
-
 ## 15.2 Random Module
-
 The `random` module provides functions for generating pseudorandom values.
-
 First, import it:
-
 ```
 import random
 ```
-
 ### 1. `random.choice()`
-
 Selects one random element from a non-empty sequence.
-
 Example:
-
 ```
 import random
 
@@ -1600,19 +1585,13 @@ result = random.choice(fruits)
 
 print(result)
 ```
-
 Possible output:
-
 ```
 Mango
 ```
-
 The output may be different each time.
-
 ### 2. `random.randint()`
-
 Generates a random integer between two specified values, including both endpoints.
-
 ```
 import random
 
@@ -1620,15 +1599,11 @@ number = random.randint(1, 10)
 
 print(number)
 ```
-
 Possible output:
-
 ```
 7
 ```
-
 ### 3. `random.random()`
-
 Generates a random floating-point number from 0.0 up to, but not including, 1.0.
 
 ```
