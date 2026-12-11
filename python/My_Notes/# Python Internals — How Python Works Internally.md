@@ -551,11 +551,10 @@ Think of it this way:
 - PVM = The bytecode execution component inside CPython.
     
 - C = The primary programming language used to implement CPython.
-    
 
 ## **3. Does CPython convert bytecode into machine code line by line?**
 
-This is where your understanding needs a small correction.
+This is where the main understanding needs a small correction.
 
 **No, not in the normal sense.**
 
