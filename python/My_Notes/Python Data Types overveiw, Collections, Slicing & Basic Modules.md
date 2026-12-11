@@ -2610,15 +2610,9 @@ print(2 ** 100)
 ```
 
 ---
-
----
-
 # 20. Arithmetic Operations in Python
-
 Python supports the standard arithmetic operations.
-
 Example:
-
 ```
 num1 = 23       # int
 num2 = 23.33    # float
