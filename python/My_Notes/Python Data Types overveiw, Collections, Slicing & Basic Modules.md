@@ -1017,57 +1017,42 @@ numbers = [10, 20, 30, 40, 50]
 
 print(numbers[::-1])
 ```
-
 Output:
-
 ```
 [50, 40, 30, 20, 10]
 ```
-
 Here, `-1` means move backward through the sequence.
-
 **Remember:**
 
-|Slicing|Meaning|
-|---|---|
-|`a[:]`|Entire sequence|
-|`a[1:]`|From index 1 to end|
-|`a[:3]`|Beginning to index 2|
-|`a[1:4]`|Index 1 to 3|
-|`a[::2]`|Every second element|
-|`a[::-1]`|Reverse the sequence|
-|`a[-3:]`|Last three elements|
+| Slicing   | Meaning              |
+| --------- | -------------------- |
+| `a[:]`    | Entire sequence      |
+| `a[1:]`   | From index 1 to end  |
+| `a[:3]`   | Beginning to index 2 |
+| `a[1:4]`  | Index 1 to 3         |
+| `a[::2]`  | Every second element |
+| `a[::-1]` | Reverse the sequence |
+| `a[-3:]`  | Last three elements  |
 
 ---
-
 # 10. Tuple (`tuple`)
-
 A tuple is another ordered collection of elements.
-
 It is similar to a list, but it is immutable.
-
 We create tuples using parentheses `()`.
-
 Example:
-
 ```
 numbers = (10, 20, 30, 40)
 
 print(numbers)
 print(type(numbers))
 ```
-
 Output:
-
 ```
 (10, 20, 30, 40)
 <class 'tuple'>
 ```
-
 ### Accessing Tuple Elements
-
 Tuples support indexing and slicing.
-
 ```
 numbers = (10, 20, 30, 40)
 
@@ -1075,71 +1060,49 @@ print(numbers[0])
 print(numbers[-1])
 print(numbers[1:3])
 ```
-
 Output:
-
 ```
 10
 40
 (20, 30)
 ```
-
 ### Tuples Are Immutable
-
 We cannot directly modify their elements.
-
 Example:
-
 ```
 numbers = (10, 20, 30)
 
 numbers[0] = 100
 ```
-
 Output:
-
 ```
 TypeError: 'tuple' object does not support item assignment
 ```
-
 ### Single-Element Tuple
-
 There is an interesting rule.
-
 ```
 a = (10)
 
 print(type(a))
 ```
-
 Output:
-
 ```
 <class 'int'>
 ```
-
 This is not a tuple.
-
 To create a tuple with one element, we need a comma.
-
 ```
 a = (10,)
 
 print(type(a))
 ```
-
 Output:
-
 ```
 <class 'tuple'>
 ```
-
 ---
-
 # 11. Difference Between List and Tuple
-
 Both lists and tuples are ordered collections.
-
 However, they have some important differences.
 
 |Feature|List|Tuple|
@@ -1156,7 +1119,6 @@ However, they have some important differences.
 |Typical use|Changeable data|Fixed collection|
 
 ### Example: List
-
 ```
 a = [10, 20, 30]
 
@@ -1165,31 +1127,22 @@ a[0] = 100
 
 print(a)
 ```
-
 Output:
-
 ```
 [100, 20, 30, 40]
 ```
-
 ### Example: Tuple
-
 ```
 a = (10, 20, 30)
 
 print(a)
 ```
-
 Output:
-
 ```
 (10, 20, 30)
 ```
-
 We cannot directly add or remove tuple elements.
-
 **When should we use them?**
-
 - Use a list when the collection needs to change.
     
 - Use a tuple when you want an immutable sequence of elements.
