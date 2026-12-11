@@ -1615,9 +1615,7 @@ output:
 0.735281
 ```
 ### 4. `random.shuffle()`
-
-Shufles a list in place.
-
+Shuffles a list in place.
 ```
 import random
 
@@ -1627,37 +1625,24 @@ random.shuffle(numbers)
 
 print(numbers)
 ```
-
 Possible output:
-
 ```
 [3, 1, 5, 2, 4]
 ```
-
 The order can change every time.
-
 **Note:** The `random` module is suitable for simulations and ordinary random selection, not security-sensitive random values.
 
 ---
-
 # 16. Copy Module: Shallow Copy and Deep Copy
-
 Python provides a module called `copy`.
-
 It helps us create copies of objects.
-
 Import it:
-
 ```
 import copy
 ```
-
 Before understanding shallow and deep copying, let's understand a small concept.
-
 ## 16.1 Reference and Assignment
-
 Consider:
-
 ```
 a = [10, 20, 30]
 
@@ -1666,16 +1651,12 @@ b = a
 print(a)
 print(b)
 ```
-
 Output:
-
 ```
 [10, 20, 30]
 [10, 20, 30]
 ```
-
 Now change `b`.
-
 ```
 a = [10, 20, 30]
 
@@ -1686,36 +1667,24 @@ b[0] = 100
 print(a)
 print(b)
 ```
-
 Output:
-
 ```
 [100, 20, 30]
 [100, 20, 30]
 ```
-
 Why did both lists change?
-
 Because `b = a` does not create a new list.
-
 Both variables refer to the same list object.
-
 Conceptually:
-
 ```
 a ─────┐
        ├────> [100, 20, 30]
 b ─────┘
 ```
-
 Now let's understand copying.
-
 ## 16.2 Shallow Copy
-
 A shallow copy creates a new outer object but does not recursively copy the objects inside it.
-
 Example:
-
 ```
 import copy
 
@@ -1728,22 +1697,15 @@ b[0] = 100
 print(a)
 print(b)
 ```
-
 Output:
-
 ```
 [10, 20, 30]
 [100, 20, 30]
 ```
-
 Here, `a` and `b` are separate outer lists.
-
 Changing an element of `b` does not affect `a`.
-
 But what happens with nested lists?
-
 ### Shallow Copy with Nested Lists
-
 ```
 import copy
 
@@ -1756,7 +1718,6 @@ b[0][0] = 100
 print(a)
 print(b)
 ```
-
 Output:
 
 ```
