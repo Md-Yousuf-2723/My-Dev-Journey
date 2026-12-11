@@ -1081,7 +1081,7 @@ With `__pycache__`:
 
 ---
 
-## 9. Why Is Python Called an Interpreted Language?
+## 8. Why Is Python Called an Interpreted Language?
 
 Now that we understand the internal process, we can answer this question.
 
@@ -1094,7 +1094,7 @@ In CPython:
 2. The Python Virtual Machine interprets and executes that bytecode.
     
 3. The CPU executes the native machine instructions of the CPython runtime.
-    
+
 
 This is why Python is commonly classified as an interpreted language, even though it has a compilation stage.
 
