@@ -37,6 +37,8 @@ _sys_ is a built in module in python some of it's functionalities :
 ![[Pasted image 20261211164702.png]]
 Now in _hello_python.py_ we are adding three variables and want them to show
 ![[Pasted image 20261211164821.png]]
-![[Pasted image 20261019161623.png]]But when we called _chai_one_ variable from _hello_python.py_ it is not showing. 
+![[Pasted image 20261019161623.png]]But when we called _chai_one_ variable from _hello_python.py_ it is not showing and error is showing 
 Cause we need to reload the module. 
-Currently it is using the previous bytecode from the cache memory. Relading 
+Currently it is using the previous bytecode from the cache memory. Reloading it will generate the new bytecode of the module 
+#### Their is two ways to reload : 
+
