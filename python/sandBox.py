@@ -1,6 +1,4 @@
-x = 23
-y = x
-
+x = 10
 print(id(x))
-print(id(y))
-print(x is y)
+x = 20
+print(id(x))

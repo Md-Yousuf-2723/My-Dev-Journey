@@ -277,21 +277,16 @@ It does not modify the original integer object.
 This process is called **rebinding**.
 > [!important] Rebinding  
 > Rebinding means changing which object a variable name refers to.
+
 # 6. What Is Mutable and Immutable?
-
 Python objects are classified according to whether their value can be changed after creation.
-
 There are two categories:
-
 1. Mutable objects.
     
 2. Immutable objects.
-    
 
 ## 6.1 Immutable Objects
-
 An immutable object cannot have its value changed after creation.
-
 Common immutable types:
 
 |Type|Example|
@@ -305,7 +300,6 @@ Common immutable types:
 |bytes|`b"Hello"`|
 
 ### Example: Integer
-
 ```
 x = 10
 
@@ -315,7 +309,10 @@ x = 20
 
 print(id(x))
 ```
+output
+```
 
+```
 The identities will generally be different in this example.
 
 Why?
