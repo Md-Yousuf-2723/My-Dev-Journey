@@ -26,3 +26,6 @@ _os_ is a built in module in python some of it's functionalities :
 ![[Pasted image 20261019154956.png]]
 cwd - current working directory
 by using _getcwd()_ we can know the current directory we are in
+## Using _sys_ module
+_sys_ is a built in module in python some of it's functionalities : 
+![[Pasted image 20261019160230.png]]
