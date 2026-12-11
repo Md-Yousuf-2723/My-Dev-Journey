@@ -311,18 +311,14 @@ print(id(x))
 ```
 output
 ```
-
+4314231112
+4314231432
 ```
-The identities will generally be different in this example.
-
+The identities is different in this example.
 Why?
-
 Because an integer object cannot be modified from `10` into `20`.
-
-Instead, Python rebinds `x` to an object representing `20`.
-
+Instead, Python rebinds `x` to an object representing `20`
 ### Example: String
-
 ```
 name = "Python"
 
@@ -330,23 +326,17 @@ name = name + " Programming"
 
 print(name)
 ```
-
 Output:
-
 ```
 Python Programming
 ```
 
 Did Python modify the original string?
-
 No.
-
 A new string object was created, and `name` was rebound to it.
 
 ## 6.2 Mutable Objects
-
 Mutable objects can be modified after creation.
-
 Common mutable types:
 
 |Type|Example|
@@ -357,7 +347,6 @@ Common mutable types:
 |bytearray|`bytearray(b"Hello")`|
 
 ### Example: List
-
 ```
 numbers = [10, 20, 30]
 
@@ -368,17 +357,12 @@ numbers.append(40)
 print(numbers)
 print(id(numbers))
 ```
-
 Output:
-
 ```
 [10, 20, 30, 40]
 ```
-
 The identity remains the same.
-
 Why?
-
 Because Python modified the existing list object.
 
 ```
@@ -391,9 +375,7 @@ After:
 
 numbers ─────► [10, 20, 30, 40]
 ```
-
 The same list object was modified.
-
 # 7. Practical Example: Mutable vs Immutable
 
 Let's reproduce the examples from the lecture picture.
