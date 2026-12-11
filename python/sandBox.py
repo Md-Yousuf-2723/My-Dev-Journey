@@ -1,3 +1,1 @@
-x = ['yousuf',23, 3.5]
-print(dir(x))
-print(x.__len__())
+y = 5 + 3j
