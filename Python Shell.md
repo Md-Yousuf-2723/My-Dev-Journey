@@ -7,8 +7,19 @@ Windows :
 ```
 python
 ```
+## Terminate and suspend the shell
 To terminate the shell : _ctrl + d_
 Suspend shell : _ctrl + z_
+## Opening the python shell
 ![[Pasted image 20261019152939.png]]
 In python shell the code can't be saved. When command is given it immediately runs in next line.
 ![[Pasted image 20261019153225.png]]
+## Variables python shell
+Variables can be declared and when it is called it will be printed 
+![[Pasted image 20261019153333.png]]The variable _Tea_ is defined. So the warning shows
+## Cleaning the shell : 
+![[Pasted image 20261019154440.png]]_clear_ command
+# Importing modules in shell
+In python many ==modules== can be imported
+## Using _os_ module 
+_os_ i
