@@ -2764,54 +2764,40 @@ Difference:
 - `remove()` raises a `KeyError` if the element does not exist.
     
 - `discard()` does not raise an error if the element does not exist.
-
 ---
-
 # 34. Frozenset (`frozenset`)
-
 A frozenset is an immutable version of a set.
-
 It does not allow adding or removing elements after creation.
-
 Example:
-
 ```
 number_froz = frozenset([1, 2, 3, 4])
 
 print(number_froz)
 print(type(number_froz))
 ```
-
 Possible output:
-
 ```
 frozenset({1, 2, 3, 4})
 <class 'frozenset'>
 ```
-
 Unlike a normal set:
-
 ```
 number_froz.add(5)
 ```
-
 This raises an `AttributeError` because frozensets do not support `add()`.
-
 ### Set vs Frozenset
 
-|Feature|Set|Frozenset|
-|---|---|---|
-|Mutable|Yes|No|
-|Unique elements|Yes|Yes|
-|Unordered|Yes|Yes|
-|Add elements|Yes|No|
-|Remove elements|Yes|No|
-|Can be a dictionary key|No|Yes, if its elements are hashable|
+| Feature                 | Set | Frozenset                         |
+| ----------------------- | --- | --------------------------------- |
+| Mutable                 | Yes | No                                |
+| Unique elements         | Yes | Yes                               |
+| Unordered               | Yes | Yes                               |
+| Add elements            | Yes | No                                |
+| Remove elements         | Yes | No                                |
+| Can be a dictionary key | No  | Yes, if its elements are hashable |
 
 ---
-
 # 35. Set Operations
-
 Sets support mathematical operations such as intersection, union, and difference.
 
 Consider:
