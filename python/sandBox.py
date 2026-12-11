@@ -5,3 +5,4 @@ def fun(n):
 
 n = "Let's see the bytecode"
 fun(n)
+dis.dis(fun)
