@@ -1162,42 +1162,29 @@ x = 10
 
 print(x.bit_length())
 ```
-
 Output:
-
 ```
 4
 ```
-
 Why 4?
-
 Because the binary representation of 10 is:
-
 ```
 1010
 ```
-
 It requires four bits.
 
 > [!important] Remember  
 > `dir()` is useful for discovering available attributes and methods. It does not necessarily show every possible internal attribute.
 
 # 15. What Is help()?
-
 Python also provides the built-in `help()` function.
-
 It displays documentation about objects, functions, modules, and classes.
-
 Let's understand it with examples.
-
 ## 15.1 help(str)
-
 ```
 help(str)
 ```
-
 Output (abridged):
-
 ```
 Help on class str in module builtins:
 
@@ -1217,7 +1204,6 @@ class str(object)
  |  upper(self, /)
  |      Return a copy of the string converted to uppercase.
 ```
-
 Explanation:
 
 - `str` is the string class.
@@ -1227,16 +1213,12 @@ Explanation:
 - `lower()` converts a string to lowercase.
     
 - `capitalize()` capitalizes the first character.
-    
 
 The full output is longer.
-
 ## 15.2 help(list)
-
 ```
 help(list)
 ```
-
 Output (abridged):
 
 ```
