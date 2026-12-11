@@ -1265,8 +1265,7 @@ This displays documentation about the `math` module and its available functions.
 |`dir()`|Discovers available attributes and methods|
 |`help()`|Explains what an object, function, class, or module does|
 
-**My recommended workflow:**
-
+**Recommended workflow:**
 ```
 name = "Python"
 
@@ -1281,7 +1280,6 @@ print(name.upper())
 ```
 
 # 16. Complete Practical Example
-
 Let's combine the concepts we have learned.
 
 ```
@@ -1347,15 +1345,11 @@ print(len(gc.get_objects()))
 ```
 
 # 17. Final Summary: How Everything Connects
-
 When Python executes:
-
 ```
 x = 10
 ```
-
 The following concepts are involved:
-
 1. **Object creation:** Python creates or obtains an integer object.
     
 2. **Type:** The object has type `int`.
