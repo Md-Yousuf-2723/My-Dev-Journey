@@ -2611,34 +2611,1451 @@ print(2 ** 100)
 
 ---
 
-## 19. Key Takeaways
+---
 
-1. Python has several built-in data types for numbers, text, collections, and binary data.
+# 20. Arithmetic Operations in Python
+
+Python supports the standard arithmetic operations.
+
+Example:
+
+```
+num1 = 23       # int
+num2 = 23.33    # float
+num3 = 42.567   # float
+
+sum = num1 + num2 + num3
+sub = num3 - num1
+mult = num1 * num2 * num3
+div = num3 / num1
+remainder = 5 % 2
+
+print(sum)
+print(sub)
+print(mult)
+print(div)
+print(remainder)
+```
+
+### Arithmetic Operators
+
+|Operator|Meaning|Example|Result|
+|---|---|---|---|
+|`+`|Addition|`5 + 2`|7|
+|`-`|Subtraction|`5 - 2`|3|
+|`*`|Multiplication|`5 * 2`|10|
+|`/`|Division|`5 / 2`|2.5|
+|`//`|Floor division|`5 // 2`|2|
+|`%`|Modulus (remainder)|`5 % 2`|1|
+|`**`|Power|`2 ** 3`|8|
+
+**Important:** `sum` is also the name of Python's built-in `sum()` function. Prefer variable names such as `total` instead of `sum` to avoid shadowing built-in functions.
+
+### Type Conversion in Arithmetic
+
+Python automatically handles arithmetic between integers and floats.
+
+```
+x = 4.23 + 5
+
+print(x)
+print(type(x))
+```
+
+Output:
+
+```
+9.23
+<class 'float'>
+```
+
+This is valid Python. There is no rule that this is rejected in professional code reviews.
+
+If we explicitly want an integer conversion:
+
+```
+x = int(4.23) + 5
+
+print(x)
+```
+
+Output:
+
+```
+9
+```
+
+Here, `int()` converts the float to an integer by removing the decimal portion (truncating toward zero).
+
+**Remember:** Python does not use C-style casting syntax such as `(int)4.23`. Use `int(4.23)`.
+
+---
+
+# 21. Complex Number Operations
+
+Python supports complex numbers using `j` to represent the imaginary part.
+
+Example:
+
+```
+complex_num1 = 5 + 7j
+complex_num2 = 6 - 9j
+
+sum_complex = complex_num1 + complex_num2
+sub_complex = complex_num1 - complex_num2
+mult_complex = complex_num1 * complex_num2
+div_complex = complex_num1 / complex_num2
+
+print(sum_complex)
+print(sub_complex)
+print(mult_complex)
+print(div_complex)
+```
+
+### Complex Number Syntax: An Important Concept
+
+Consider:
+
+```
+com_num = 5 + 3/2j
+
+print(com_num)
+```
+
+Output:
+
+```
+5-1.5j
+```
+
+Why?
+
+Because Python interprets this expression as:
+
+[  
+5+\frac{3}{2j}  
+]
+
+Since:
+
+[  
+\frac{1}{j}=-j  
+]
+
+Therefore:
+
+[  
+5+\frac{3}{2j}=5-1.5j  
+]
+
+If we want to represent:
+
+[  
+5+\frac{3}{2}j  
+]
+
+We should write:
+
+```
+com_num = 5 + (3/2)*1j
+```
+
+Or:
+
+```
+com_num = 5 + 3j/2
+```
+
+Output:
+
+```
+(5+1.5j)
+```
+
+**Important:** The `1` in `1j` is necessary when writing the first expression in that form. Python does not recognize `j` alone as a variable or imaginary unit.
+
+---
+
+# 22. Floor Division and Rounding Functions
+
+Python provides different ways to handle decimal numbers.
+
+Three important mathematical functions are:
+
+1. `floor()`
     
-2. Python integers support arbitrary precision, subject to available resources.
+2. `trunc()`
     
-3. Python's `float` normally uses 64-bit double precision.
+3. `ceil()`
     
-4. Python does not have a separate `char` or built-in `double` type.
+
+First, import the math module:
+
+```
+import math
+```
+
+## 22.1 Floor (`math.floor()`)
+
+Floor returns the greatest integer less than or equal to the given number.
+
+Example:
+
+```
+import math
+
+floor_val = math.floor(3.5)
+neg_floor_val = math.floor(-3.5)
+
+print(floor_val)
+print(neg_floor_val)
+```
+
+Output:
+
+```
+3
+-4
+```
+
+Why does `-3.5` become `-4`?
+
+Because:
+
+[  
+-4 < -3.5 < -3  
+]
+
+The greatest integer that is less than or equal to -3.5 is -4.
+
+## 22.2 Truncation (`math.trunc()`)
+
+Truncation removes the decimal portion and moves toward zero.
+
+```
+import math
+
+trunc_val = math.trunc(3.5)
+neg_trunc_val = math.trunc(-3.5)
+
+print(trunc_val)
+print(neg_trunc_val)
+```
+
+Output:
+
+```
+3
+-3
+```
+
+## 22.3 Ceiling (`math.ceil()`)
+
+Ceiling returns the smallest integer greater than or equal to the given number.
+
+```
+import math
+
+ceil_val = math.ceil(3.4)
+neg_ceil_val = math.ceil(-3.4)
+
+print(ceil_val)
+print(neg_ceil_val)
+```
+
+Output:
+
+```
+4
+-3
+```
+
+## 22.4 Difference Between Floor, Truncation and Ceiling
+
+|Number|Floor|Truncation|Ceiling|
+|---|---|---|---|
+|3.5|3|3|4|
+|-3.5|-4|-3|-3|
+|4.8|4|4|5|
+|-4.8|-5|-4|-4|
+
+### Important: `//` vs `math.floor()`
+
+Floor division (`//`) performs division and rounds the result down toward negative infinity.
+
+```
+print(5 // 2)
+print(-5 // 2)
+```
+
+Output:
+
+```
+2
+-3
+```
+
+Compare this with truncation:
+
+```
+import math
+
+print(math.trunc(-5 / 2))
+```
+
+Output:
+
+```
+-2
+```
+
+So, floor division and truncation are not the same.
+
+---
+
+# 23. Boolean Values and Comparison Operators
+
+Boolean values represent logical conditions.
+
+Python has two Boolean values:
+
+- `True`
     
-5. Strings are immutable.
+- `False`
     
-6. Lists are mutable and can contain different data types.
+
+They are represented numerically as:
+
+- `True` = 1
     
-7. Tuples are immutable, but can contain mutable objects.
+- `False` = 0
     
-8. Negative indexing allows us to access elements from the end.
+
+Example:
+
+```
+flag1 = True
+flag2 = False
+
+print(int(flag1))
+print(int(flag2))
+```
+
+Output:
+
+```
+1
+0
+```
+
+### 23.1 Comparison Operators
+
+Comparison operators compare two values and return a Boolean result.
+
+Example:
+
+```
+con1 = 1 == 2
+con2 = 2 > 1
+con3 = 3 < 4
+con4 = 2 != 4
+con5 = 4 >= 4
+con6 = 6 <= 5
+
+print(con1)
+print(con2)
+print(con3)
+print(con4)
+print(con5)
+print(con6)
+```
+
+Output:
+
+```
+False
+True
+True
+True
+True
+False
+```
+
+### Comparison Operator Table
+
+|Operator|Meaning|Example|Result|
+|---|---|---|---|
+|`==`|Equal to|`1 == 2`|False|
+|`!=`|Not equal to|`2 != 4`|True|
+|`>`|Greater than|`5 > 3`|True|
+|`<`|Less than|`2 < 4`|True|
+|`>=`|Greater than or equal to|`4 >= 4`|True|
+|`<=`|Less than or equal to|`3 <= 2`|False|
+
+**Remember:** `=` assigns a value, whereas `==` compares two values.
+
+---
+
+# 24. Multiple Values in a Print Statement and Tuples
+
+Python allows us to print multiple values in one `print()` statement.
+
+Example:
+
+```
+x = 2
+y = 3
+z = 4
+
+print(x, y, z)
+print(x * 2, y + 4, z / 2)
+```
+
+Output:
+
+```
+2 3 4
+4 7 2.0
+```
+
+**Important correction:** Python does not automatically treat these values as a tuple.
+
+The commas separate multiple arguments passed to `print()`.
+
+If we want to create a tuple, we explicitly use parentheses and commas:
+
+```
+values = (x, y, z)
+
+print(values)
+```
+
+Output:
+
+```
+(2, 3, 4)
+```
+
+We can also create a tuple without parentheses:
+
+```
+values = x, y, z
+
+print(values)
+```
+
+Output:
+
+```
+(2, 3, 4)
+```
+
+This is called tuple packing.
+
+---
+
+# 25. Operator Precedence and Code Readability
+
+Python follows operator precedence when evaluating expressions.
+
+For example:
+
+```
+x = 2
+y = 3
+z = 4
+
+var1 = x + y * z
+
+print(var1)
+```
+
+Output:
+
+```
+14
+```
+
+Why?
+
+Multiplication has higher precedence than addition.
+
+So Python evaluates:
+
+[  
+2+(3\times4)=14  
+]
+
+If we want addition to happen first:
+
+```
+var1 = (x + y) * z
+
+print(var1)
+```
+
+Output:
+
+```
+20
+```
+
+### Important Best Practice
+
+Parentheses should be used when they make the intended order of operations clearer.
+
+However, parentheses are not mandatory around every operation.
+
+For example, both expressions below are valid:
+
+```
+result = x + y * z
+
+result = x + (y * z)
+```
+
+The second version makes the intended grouping explicit.
+
+**Industry practice:** Prioritize correctness, clarity, consistency, and maintainability rather than adding unnecessary parentheses everywhere.
+
+---
+
+# 26. Operator Overloading in Python
+
+Python operators can behave differently depending on the types of their operands.
+
+This behavior is called operator overloading.
+
+For example, the `+` operator performs addition with numbers but concatenation with strings.
+
+Example:
+
+```
+num1 = 10
+num2 = 20
+
+print(num1 + num2)
+```
+
+Output:
+
+```
+30
+```
+
+Now consider:
+
+```
+str1 = "chai"
+str2 = "code"
+
+print(str1 + str2)
+```
+
+Output:
+
+```
+chaicode
+```
+
+Why?
+
+Because Python understands that both operands are strings, so `+` performs string concatenation instead of numerical addition.
+
+Operator overloading is also supported in user-defined classes through special methods such as:
+
+- `__add__()`
     
-9. Slicing extracts a portion of a sequence.
+- `__sub__()`
     
-10. `range()` generates an integer sequence without creating a normal list.
+- `__mul__()`
     
-11. Dictionaries store information as key-value pairs.
+
+---
+
+# 27. Large Integer Calculations
+
+Python supports arbitrary-precision integers.
+
+This means we can calculate extremely large integer values without manually choosing a larger integer type.
+
+The `**` operator represents exponentiation.
+
+Example:
+
+```
+print(2 ** 100)
+print(2 ** 1000)
+```
+
+The first expression calculates:
+
+[  
+2^{100}  
+]
+
+The second calculates:
+
+[  
+2^{1000}  
+]
+
+Python can print the complete integer value.
+
+Unlike ordinary floating-point calculations, Python integers do not lose precision just because the number has many digits.
+
+Their practical limit depends on available memory and resources.
+
+---
+
+# 28. Number Systems and Base Conversion
+
+Computers represent information using binary numbers, but Python also supports decimal, octal, and hexadecimal representations.
+
+The four common number systems are:
+
+|Number System|Base|Digits|
+|---|---|---|
+|Binary|2|0, 1|
+|Octal|8|0–7|
+|Decimal|10|0–9|
+|Hexadecimal|16|0–9, A–F|
+
+## 28.1 Writing Numbers in Different Bases
+
+Python uses prefixes to identify different number bases.
+
+### Octal
+
+Prefix: `0o`
+
+```
+oct_dig = 0o20
+
+print(oct_dig)
+```
+
+Output:
+
+```
+16
+```
+
+Because:
+
+[  
+20_8=2\times8+0=16_{10}  
+]
+
+### Hexadecimal
+
+Prefix: `0x`
+
+```
+hex_dig = 0xFF
+
+print(hex_dig)
+```
+
+Output:
+
+```
+255
+```
+
+Because:
+
+[  
+FF_{16}=15\times16+15=255_{10}  
+]
+
+### Binary
+
+Prefix: `0b`
+
+```
+bin_dig = 0b0110
+
+print(bin_dig)
+```
+
+Output:
+
+```
+6
+```
+
+Because:
+
+[  
+0110_2=6_{10}  
+]
+
+## 28.2 Converting Strings into Decimal Integers
+
+We can use `int()` with a base argument.
+
+Syntax:
+
+```
+int(string, base)
+```
+
+Example:
+
+```
+oct_dig = int("20", 8)
+hex_dig = int("FF", 16)
+bin_dig = int("0110", 2)
+
+print(oct_dig)
+print(hex_dig)
+print(bin_dig)
+```
+
+Output:
+
+```
+16
+255
+6
+```
+
+## 28.3 Converting Decimal into Other Bases
+
+Python provides three useful built-in functions.
+
+```
+print(oct(20))
+print(hex(64))
+print(bin(12))
+```
+
+Output:
+
+```
+0o24
+0x40
+0b1100
+```
+
+|Function|Conversion|
+|---|---|
+|`bin()`|Decimal to binary representation|
+|`oct()`|Decimal to octal representation|
+|`hex()`|Decimal to hexadecimal representation|
+
+These functions return strings containing the appropriate prefixes.
+
+---
+
+# 29. Bitwise Operators
+
+Bitwise operators perform operations directly on the binary representation of integers.
+
+They are especially useful in:
+
+- Computer architecture
     
-12. Mutable objects can be modified after creation.
+- Embedded systems
     
-13. Assignment does not automatically create a copy of an object.
+- Microprocessors
     
-14. Shallow copy copies the outer object, while deep copy recursively copies nested objects.
+- Networking
     
-15. Python modules provide reusable functionality without requiring us to implement everything ourselves.
+- Low-level programming
+    
+
+### 29.1 Binary Representation
+
+For example:
+
+```
+Decimal 4 = Binary 0100
+Decimal 8 = Binary 1000
+Decimal 12 = Binary 1100
+```
+
+### 29.2 Left Shift (`<<`)
+
+Left shift moves the binary bits toward the left.
+
+Example:
+
+```
+num = 12
+
+result = num << 1
+
+print(result)
+```
+
+Output:
+
+```
+24
+```
+
+Explanation:
+
+```
+12 = 00001100
+
+12 << 1
+
+     00011000 = 24
+```
+
+Another example:
+
+```
+left = 14 << 2
+
+print(left)
+```
+
+Output:
+
+```
+56
+```
+
+Explanation:
+
+```
+14 = 00001110
+
+14 << 2
+
+     00111000 = 56
+```
+
+For non-negative integers:
+
+[  
+a << n = a\times2^n  
+]
+
+### 29.3 Right Shift (`>>`)
+
+Right shift moves the binary bits toward the right.
+
+Example:
+
+```
+num = 12
+
+result = num >> 1
+
+print(result)
+```
+
+Output:
+
+```
+6
+```
+
+Explanation:
+
+```
+12 = 00001100
+
+12 >> 1
+
+     00000110 = 6
+```
+
+Another example:
+
+```
+right = 14 >> 2
+
+print(right)
+```
+
+Output:
+
+```
+3
+```
+
+Explanation:
+
+```
+14 = 00001110
+
+14 >> 2
+
+     00000011 = 3
+```
+
+For non-negative integers:
+
+[  
+a >> n = \left\lfloor\frac{a}{2^n}\right\rfloor  
+]
+
+### 29.4 Other Bitwise Operators
+
+|Operator|Meaning|Example|
+|---|---|---|
+|`&`|Bitwise AND|`5 & 3`|
+|`\|`|Bitwise OR|`5 \| 3`|
+|`^`|Bitwise XOR|`5 ^ 3`|
+|`~`|Bitwise NOT|`~5`|
+|`<<`|Left shift|`5 << 1`|
+|`>>`|Right shift|`5 >> 1`|
+
+Example:
+
+```
+a = 5
+b = 3
+
+print(a & b)
+print(a | b)
+print(a ^ b)
+print(~a)
+```
+
+Output:
+
+```
+1
+7
+6
+-6
+```
+
+**Note:** Python uses arbitrary-precision signed integers. Its bitwise NOT operation follows the identity `~x == -x - 1`.
+
+---
+
+# 30. Random Module: Additional Functions
+
+The `random` module provides pseudorandom values.
+
+Import:
+
+```
+import random
+```
+
+### 30.1 `random.random()`
+
+Generates a random floating-point value:
+
+[  
+0.0 \leq x < 1.0  
+]
+
+Example:
+
+```
+print(random.random())
+```
+
+Possible output:
+
+```
+0.735281
+```
+
+### 30.2 `random.choice()`
+
+Selects one random element from a sequence.
+
+```
+list1 = ["chai", 3.15, "coffee", 4]
+
+print(random.choice(list1))
+```
+
+Possible output:
+
+```
+coffee
+```
+
+The result can change each time.
+
+### 30.3 `random.shuffle()`
+
+Randomly rearranges the elements of a mutable sequence, such as a list.
+
+```
+list1 = ["chai", 3.15, "coffee", 4]
+
+random.shuffle(list1)
+
+print(list1)
+```
+
+Possible output:
+
+```
+['coffee', 3.15, 4, 'chai']
+```
+
+Another possible output:
+
+```
+['chai', 3.15, 4, 'coffee']
+```
+
+**Important:** `random.shuffle()` modifies the original list and returns `None`.
+
+It does not return a newly shuffled list.
+
+---
+
+# 31. Floating-Point Precision and Decimal Module
+
+Python's `float` uses binary floating-point representation.
+
+Because some decimal fractions cannot be represented exactly in binary, calculations can sometimes produce small precision differences.
+
+Example:
+
+```
+sum_x = 0.1 + 0.1 + 0.1
+
+print(sum_x)
+```
+
+Output:
+
+```
+0.30000000000000004
+```
+
+This is not a Python bug. It is a consequence of binary floating-point representation.
+
+## 31.1 Solving Decimal Precision Issues with `Decimal`
+
+Python provides the `decimal` module.
+
+Example:
+
+```
+from decimal import Decimal
+
+sum_y = Decimal("0.1") + Decimal("0.1") + Decimal("0.1")
+
+print(sum_y)
+```
+
+Output:
+
+```
+0.3
+```
+
+Why use strings?
+
+Because `Decimal("0.1")` represents the decimal value exactly, whereas converting an already-created float can preserve its binary approximation.
+
+Example:
+
+```
+from decimal import Decimal
+
+a = Decimal("0.1")
+b = Decimal("0.2")
+
+print(a + b)
+```
+
+Output:
+
+```
+0.3
+```
+
+Use `Decimal` when exact decimal arithmetic is important, such as financial calculations.
+
+---
+
+# 32. Fractions Module
+
+Python also provides a `fractions` module for working with rational numbers.
+
+A rational number can be represented as:
+
+[  
+\frac{a}{b}  
+]
+
+Where `a` and `b` are integers and `b` is not zero.
+
+### 32.1 Using `fractions.Fraction`
+
+```
+import fractions
+
+frac1 = fractions.Fraction(2, 7)
+
+print(frac1)
+```
+
+Output:
+
+```
+2/7
+```
+
+### 32.2 Importing Fraction Directly
+
+Instead of importing the entire module, we can import only the `Fraction` class.
+
+```
+from fractions import Fraction
+
+frac1 = Fraction(3, 7)
+
+print(frac1)
+```
+
+Output:
+
+```
+3/7
+```
+
+### 32.3 Fraction Arithmetic
+
+```
+from fractions import Fraction
+
+a = Fraction(1, 2)
+b = Fraction(1, 3)
+
+print(a + b)
+print(a * b)
+```
+
+Output:
+
+```
+5/6
+1/6
+```
+
+Python automatically simplifies fractions.
+
+For example:
+
+```
+print(Fraction(2, 4))
+```
+
+Output:
+
+```
+1/2
+```
+
+---
+
+# 33. Set (`set`)
+
+A set is a collection of unique elements.
+
+Sets are:
+
+- Mutable
+    
+- Unordered
+    
+- Do not allow duplicate elements
+    
+- Do not support indexing
+    
+
+We create sets using curly braces `{}`.
+
+Example:
+
+```
+numbers = {1, 1, 2}
+
+print(numbers)
+```
+
+Output:
+
+```
+{1, 2}
+```
+
+Duplicate values are automatically removed.
+
+### 33.1 Set with Different Data Types
+
+```
+numbers2 = {1, 2, 3, 4, "chai", 3.15}
+
+print(numbers2)
+```
+
+A set can contain elements of different hashable data types.
+
+Note: Sets do not guarantee an element's display position. Do not depend on the order of printed elements.
+
+### 33.2 Adding Elements
+
+We use `add()` to insert one element.
+
+```
+numbers2 = {1, 2, 3, 4, "chai", 3.15}
+
+numbers2.add(7)
+
+print(numbers2)
+```
+
+The element `7` is added to the set.
+
+It is not necessarily added at the end because sets are unordered.
+
+### 33.3 Removing Elements
+
+```
+numbers = {1, 2, 3, 4}
+
+numbers.remove(3)
+
+print(numbers)
+```
+
+Output:
+
+```
+{1, 2, 4}
+```
+
+We can also use `discard()`.
+
+```
+numbers.discard(10)
+```
+
+Difference:
+
+- `remove()` raises a `KeyError` if the element does not exist.
+    
+- `discard()` does not raise an error if the element does not exist.
+    
+
+---
+
+# 34. Frozenset (`frozenset`)
+
+A frozenset is an immutable version of a set.
+
+It does not allow adding or removing elements after creation.
+
+Example:
+
+```
+number_froz = frozenset([1, 2, 3, 4])
+
+print(number_froz)
+print(type(number_froz))
+```
+
+Possible output:
+
+```
+frozenset({1, 2, 3, 4})
+<class 'frozenset'>
+```
+
+Unlike a normal set:
+
+```
+number_froz.add(5)
+```
+
+This raises an `AttributeError` because frozensets do not support `add()`.
+
+### Set vs Frozenset
+
+|Feature|Set|Frozenset|
+|---|---|---|
+|Mutable|Yes|No|
+|Unique elements|Yes|Yes|
+|Unordered|Yes|Yes|
+|Add elements|Yes|No|
+|Remove elements|Yes|No|
+|Can be a dictionary key|No|Yes, if its elements are hashable|
+
+---
+
+# 35. Set Operations
+
+Sets support mathematical operations such as intersection, union, and difference.
+
+Consider:
+
+```
+numbers = {1, 1, 2}
+numbers2 = {1, 2, 3, 4, "chai", 3.15, 7}
+```
+
+## 35.1 Intersection (`&`)
+
+Intersection returns the elements that exist in both sets.
+
+```
+int_sec = numbers & numbers2
+
+print(int_sec)
+```
+
+Output:
+
+```
+{1, 2}
+```
+
+Mathematical notation:
+
+[  
+A\cap B  
+]
+
+## 35.2 Union (`|`)
+
+Union combines all unique elements from both sets.
+
+```
+union_set = numbers | numbers2
+
+print(union_set)
+```
+
+Possible output:
+
+```
+{1, 2, 3, 4, 'chai', 3.15, 7}
+```
+
+Mathematical notation:
+
+[  
+A\cup B  
+]
+
+## 35.3 Difference (`-`)
+
+Difference returns elements that exist in the first set but not in the second set.
+
+```
+diff_set = numbers - numbers2
+
+print(diff_set)
+```
+
+Output:
+
+```
+set()
+```
+
+Why?
+
+Because all elements of `numbers` are already present in `numbers2`.
+
+Mathematical notation:
+
+[  
+A-B  
+]
+
+### 35.4 Symmetric Difference (`^`)
+
+Returns elements that exist in either set, but not in both.
+
+```
+symmetric_diff = numbers ^ numbers2
+
+print(symmetric_diff)
+```
+
+Possible output:
+
+```
+{3, 4, 'chai', 3.15, 7}
+```
+
+Mathematical notation:
+
+[  
+A\triangle B  
+]
+
+### Set Operations Summary
+
+|Operator|Operation|Meaning|
+|---|---|---|
+|`&`|Intersection|Common elements|
+|`\|`|Union|All unique elements|
+|`-`|Difference|Elements in first set only|
+|`^`|Symmetric difference|Elements not common to both|
+
+---
+
+# 36. Final Quick Revision: New Concepts
+
+|Concept|Example|Purpose|
+|---|---|---|
+|Addition|`a + b`|Adds values|
+|Modulus|`a % b`|Returns remainder|
+|Floor division|`a // b`|Rounds quotient down|
+|Power|`2 ** 100`|Calculates exponentiation|
+|Complex number|`5 + 7j`|Real + imaginary|
+|Floor|`math.floor()`|Rounds downward|
+|Truncation|`math.trunc()`|Moves toward zero|
+|Ceiling|`math.ceil()`|Rounds upward|
+|Comparison|`a == b`|Checks equality|
+|Binary|`0b1010`|Base 2|
+|Octal|`0o20`|Base 8|
+|Hexadecimal|`0xFF`|Base 16|
+|Conversion|`int("FF", 16)`|Converts base to decimal integer|
+|Left shift|`a << 1`|Shifts bits left|
+|Right shift|`a >> 1`|Shifts bits right|
+|Decimal|`Decimal("0.1")`|Controlled decimal arithmetic|
+|Fraction|`Fraction(2, 7)`|Rational number|
+|Random choice|`random.choice()`|Selects random element|
+|Shuffle|`random.shuffle()`|Shuffles a list|
+|Set|`{1, 2, 3}`|Unique elements|
+|Frozenset|`frozenset([1, 2])`|Immutable set|
+|Intersection|`A & B`|Common elements|
+|Union|`A \| B`|Combined unique elements|
+|Difference|`A - B`|Elements in A but not B|
+
+---
+
+## Important Corrections to Remember
+
+1. `4.23 + 5` is perfectly valid Python. It is not inherently bad practice.
+    
+2. Python uses `int(4.23)`, not `(int)4.23`.
+    
+3. `math.floor(-3.5)` returns `-4`, not `4`.
+    
+4. `math.trunc(-3.5)` returns `-3`.
+    
+5. `print(x, y, z)` does not create a tuple. It prints multiple arguments separated by spaces.
+    
+6. `5 + 3/2j` is interpreted as `5 + 3/(2j)`.
+    
+7. `random.shuffle()` modifies the original list and returns `None`.
+    
+8. Set elements do not have a guaranteed insertion/display position.
+    
+9. `2 ** 1000` is an exact integer calculation, not an approximation.
+    
+10. Parentheses are useful for readability, but unnecessary parentheses are not a professional coding requirement.
