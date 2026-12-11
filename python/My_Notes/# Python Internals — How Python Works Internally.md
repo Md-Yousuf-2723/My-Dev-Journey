@@ -791,8 +791,7 @@ The CPU executes CPython's native machine code, and CPython's interpreter proces
 
 > CPython is already compiled into native machine code, and its built-in PVM uses that machine code to execute our Python bytecode.
 
-That is the fundamental difference between compiling the interpreter and executing the program it interprets.
----
+_That is the fundamental difference between compiling the interpreter and executing the program it interprets._
 
 ## 5. What Is PVM (Python Virtual Machine)?
 
