@@ -2564,35 +2564,24 @@ Example:
 ```
 print(random.random())
 ```
-
 Possible output:
-
 ```
 0.735281
 ```
-
 ### 30.2 `random.choice()`
-
 Selects one random element from a sequence.
-
 ```
 list1 = ["chai", 3.15, "coffee", 4]
 
 print(random.choice(list1))
 ```
-
 Possible output:
-
 ```
 coffee
 ```
-
 The result can change each time.
-
 ### 30.3 `random.shuffle()`
-
 Randomly rearranges the elements of a mutable sequence, such as a list.
-
 ```
 list1 = ["chai", 3.15, "coffee", 4]
 
@@ -2600,53 +2589,35 @@ random.shuffle(list1)
 
 print(list1)
 ```
-
 Possible output:
-
 ```
 ['coffee', 3.15, 4, 'chai']
 ```
-
 Another possible output:
-
 ```
 ['chai', 3.15, 4, 'coffee']
 ```
-
 **Important:** `random.shuffle()` modifies the original list and returns `None`.
-
 It does not return a newly shuffled list.
 
 ---
-
 # 31. Floating-Point Precision and Decimal Module
-
 Python's `float` uses binary floating-point representation.
-
 Because some decimal fractions cannot be represented exactly in binary, calculations can sometimes produce small precision differences.
-
 Example:
-
 ```
 sum_x = 0.1 + 0.1 + 0.1
 
 print(sum_x)
 ```
-
 Output:
-
 ```
 0.30000000000000004
 ```
-
 This is not a Python bug. It is a consequence of binary floating-point representation.
-
-## 31.1 Solving Decimal Precision Issues with `Decimal`
-
+## 31.1 Solving Decimal Precision Issues with `Decimal`=
 Python provides the `decimal` module.
-
 Example:
-
 ```
 from decimal import Decimal
 
@@ -2654,7 +2625,6 @@ sum_y = Decimal("0.1") + Decimal("0.1") + Decimal("0.1")
 
 print(sum_y)
 ```
-
 Output:
 
 ```
