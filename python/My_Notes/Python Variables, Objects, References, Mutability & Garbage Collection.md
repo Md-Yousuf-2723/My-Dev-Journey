@@ -921,12 +921,12 @@ x = 10
 
 print(id(x))
 ```
-Possible output:
+ output:
 ```
 4301234568
 ```
 This number uniquely identifies the object during its lifetime.
-## **2. Is it a memory address?**
+## **Is it a memory address?**
 It depends on the Python implementation.
 
 |Python implementation|Meaning of `id()`|
@@ -959,7 +959,7 @@ True
 why are the IDs identical?
 Because `x` and `y` reference the same list object.
 Both names point to one object, so their `id()` values are equal.
-## **4. What happens when we create another object?**
+## **What happens when we create another object?**
 
 ```
 x = [10, 20, 30]
@@ -1010,7 +1010,6 @@ print(id(a) == id(b))  # False
 - `is` → Identity comparison.
     
 - `==` → Value equality.
-
 One more important point: an object's ID is guaranteed to be unique only during its lifetime. After the object is destroyed, Python may reuse that ID for another object.
 ## 13.3 isinstance()
 Checks whether an object belongs to a particular type or its subclasses.
@@ -1038,11 +1037,8 @@ False
 |`isinstance(x, int)`|Checks whether it is an instance of int or a subclass|
 
 # 14. What Is dir()?
-
 Python provides a built-in function called `dir()`.
-
 It helps us discover the attributes and methods available on an object.
-
 ### Example 1: String
 
 ```
