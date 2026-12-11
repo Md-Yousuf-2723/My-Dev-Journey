@@ -516,6 +516,172 @@ So, the CPU executes the native machine code of CPython, while CPython executes 
 
 Bytecode → Executed by PVM → Native CPython runtime performs the operations → CPU executes native machine instructions.
 
+Let's understand it step by step.
+
+## **1. What does "CPython is already compiled into machine code" mean?**
+
+CPython is software written primarily in the C programming language.
+
+For example, imagine the developers of CPython write its interpreter using C:
+
+```
+// Simplified example
+int add(int a, int b) {
+    return a + b;
+}
+```
+
+This is C source code, not Python code.
+
+Before you download the official CPython installer from python.org, the CPython software has already been built for the target operating system and CPU architecture.
+
+The process looks like this:
+
+**How CPython itself is built**
+
+**CPython source code (C)**
+
+Interpreter implementation
+
+C Compiler
+
+**Native Machine Code**
+
+Built for the target OS and CPU
+
+**Python Installation**
+
+CPython interpreter + standard library + supporting files
+
+So, when you download CPython, you are generally downloading an already-built Python interpreter, not its C source code that you must compile yourself.
+
+## **2. Does CPython come with PVM?**
+
+**Yes!**
+
+The Python Virtual Machine is part of the CPython interpreter.
+
+You don't need to download or install PVM separately.
+
+Think of it this way:
+
+- CPython = The complete Python implementation.
+    
+- PVM = The bytecode execution component inside CPython.
+    
+- C = The primary programming language used to implement CPython.
+    
+
+## **3. Does CPython convert bytecode into machine code line by line?**
+
+This is where your understanding needs a small correction.
+
+**No, not in the normal sense.**
+
+CPython does not normally translate every Python bytecode instruction into a new machine-code instruction.
+
+Instead, consider your code:
+
+```
+a = 5
+b = 3
+result = a + b
+print(result)
+```
+
+### **What actually happens?**
+
+**Step 1: Your Python code gets compiled into bytecode.**
+
+For example, simplified bytecode instructions might look like:
+
+```
+LOAD_CONST
+STORE_NAME
+LOAD_CONST
+STORE_NAME
+LOAD_NAME
+LOAD_NAME
+BINARY_OP
+STORE_NAME
+LOAD_NAME
+...
+CALL
+```
+
+**Step 2: CPython's interpreter executes these instructions.**
+
+CPython already contains native machine-code routines that know how to process these bytecode instructions.
+
+For example:
+
+- `LOAD_CONST` → Load a constant.
+    
+- `STORE_NAME` → Store a value in a variable namespace.
+    
+- `BINARY_OP` → Perform an operation such as addition.
+    
+- `CALL` → Call a function.
+    
+
+**Step 3: The CPU executes CPython's native machine instructions.**
+
+The CPU does not directly understand Python bytecode.
+
+It executes the native machine instructions belonging to CPython, which process the Python bytecode.
+
+## **4. Understand the complete picture**
+
+## **Two different compilation processes**
+
+**A. Building CPython**
+
+CPython source code (C)
+
+C Compiler
+
+**Native Machine Code**
+
+CPython interpreter executable
+
+**B. Running your Python program**
+
+Your Python code (.py)
+
+Python Compiler
+
+**Python Bytecode**
+
+CPython's interpreter / PVM
+
+**Executes bytecode using CPython's native machine-code routines**
+
+**CPU performs the operations**
+
+## **5. Then what is PyPy? Does it work differently?**
+
+Yes! This is an interesting distinction.
+
+- **CPython:** Primarily executes bytecode using its interpreter loop.
+    
+- **PyPy:** Uses a JIT (Just-In-Time) compiler to compile frequently executed code into native machine code at runtime.
+    
+
+So, unlike the normal CPython execution model, PyPy can actually generate native machine code from Python code while the program is running.
+
+## **6. The final concept to remember**
+
+Think of CPython as a software program that already knows how to execute Python bytecode.
+
+You don't need to convert your Python code into native machine code yourself.
+
+The CPU executes CPython's native machine code, and CPython's interpreter processes your Python bytecode.
+
+**One-line summary:**
+
+> CPython is already compiled into native machine code, and its built-in PVM uses that machine code to execute our Python bytecode.
+
+That is the fundamental difference between compiling the interpreter and executing the program it interprets.
 ---
 
 ## 5. What Is PVM (Python Virtual Machine)?
