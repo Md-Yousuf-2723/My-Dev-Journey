@@ -917,7 +917,6 @@ Suppose:
 - Computer B uses Windows.
     
 - Both use CPython 3.12.
-    
 
 A compatible `.pyc` file may work on both computers.
 
@@ -949,42 +948,6 @@ Even if they use the same Python language version, their bytecode implementation
 **Conclusion:** Sharing Python source code (`.py`) is generally much more reliable than sharing compiled bytecode (`.pyc`).
 
 ---
-
-## 7. What Is CPython?
-
-CPython is the standard and most widely used implementation of Python.
-
-It is called CPython because its interpreter/runtime is implemented primarily in the C programming language.
-
-When we download Python from the official Python website, we generally get CPython.
-
-### How Does CPython Work?
-
-Let's understand the process:
-
-**1. Source Code**
-
-We write Python code:
-
-```
-print("Hello Python")
-```
-
-**2. Compilation**
-
-CPython processes the source code through parsing and compilation.
-
-It generates Python bytecode.
-
-**3. Bytecode Execution**
-
-CPython's evaluation engine executes the bytecode instructions.
-
-**4. Native Execution**
-
-The CPU executes the native machine code of the CPython runtime, which performs the required operations.
-
-**5. Output**
 
 ```
 Hello Python
