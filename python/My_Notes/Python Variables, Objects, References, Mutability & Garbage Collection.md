@@ -378,8 +378,6 @@ numbers ─────► [10, 20, 30, 40]
 The same list object was modified.
 # 7. Practical Example: Mutable vs Immutable
 
-Let's reproduce the examples from the lecture picture.
-
 ## 7.1 First Example: Two References to the Same List
 
 ```
@@ -407,11 +405,8 @@ Output:
 ```
 
 Why did both lists change?
-
 Because `l1` and `l2` refer to the same list object.
-
 Before modification:
-
 ```
 l1 ───────┐
           |
@@ -421,9 +416,7 @@ l1 ───────┐
           |
 l2 ───────┘
 ```
-
 After:
-
 ```
 l1 ───────┐
           |
@@ -433,13 +426,9 @@ l1 ───────┐
           |
 l2 ───────┘
 ```
-
 We modified the existing list object.
-
 We did not create a new list.
-
 ## 7.2 Second Example: Two Different Lists
-
 Now look at the second example from your picture.
 
 ```
@@ -454,9 +443,7 @@ p1[0] = 55
 print(p1)
 print(p2)
 ```
-
 Output:
-
 ```
 [55, 2, 3]
 [1, 2, 3]
