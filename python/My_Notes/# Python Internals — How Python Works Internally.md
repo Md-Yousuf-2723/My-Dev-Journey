@@ -97,6 +97,7 @@ For example:
 
 **Remember:** Bytecode is portable across compatible Python runtimes, but it is not universally compatible across all versions and implementations.
 
+
 ---
 
 ## 3. How Does Python Convert Source Code Into Bytecode?
