@@ -236,7 +236,6 @@ Python understands that:
 - `a + b` is an addition expression.
     
 - `=` assigns the expression's result to `result`.
-    
 
 If the code violates Python's syntax rules, Python reports a syntax error.
 
