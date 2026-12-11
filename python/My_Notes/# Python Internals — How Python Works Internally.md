@@ -968,7 +968,6 @@ Using C allows CPython to:
 - Integrate with C libraries.
     
 - Support native extensions written in C.
-    
 
 ### Other Python Implementations
 
@@ -984,7 +983,7 @@ Remember: Python is the programming language. CPython, PyPy and the others are d
 
 ---
 
-## 8. How Do Modules and `__pycache__` Fit Into This Process?
+## 7. How Do Modules and `__pycache__` Fit Into This Process?
 
 Let's understand what happens when we import a module.
 
