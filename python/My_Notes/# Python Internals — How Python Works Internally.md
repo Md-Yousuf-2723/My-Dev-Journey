@@ -414,48 +414,7 @@ The lexer breaks the source code into smaller tokens.
 |`print(result)`|NAME(`print`), LEFT_PAREN, NAME(`result`), RIGHT_PAREN|
 
 ### **3. Parsing (AST Generation)**
-
-The parser organizes these tokens into a tree representing the program's structure.
-
-**Abstract Syntax Tree (AST)**
-
-**Module**
-
-**Statements (4)**
-
-**1****.** **Assign**
-
-Target
-
-**a**
-
-Value
-
-**5**
-
-**2****.** **Assign**
-
-Target
-
-**b**
-
-Value
-
-**3**
-
-**3****.** **Assign**
-
-Target
-
-**result**
-
-Value
-
-**a + b**
-
-**4****.** **Expr**
-
-**print(result)**
+![[Pasted image 20261211105250.png]]
 
 ### **4. Actual Python AST Representation**
 
@@ -518,7 +477,6 @@ After AST generation:
 2. **Execution:** PVM executes the bytecode.
     
 3. **Output:** `8`
-    
 
 ```
 5 + 3 = 8
@@ -535,6 +493,7 @@ After AST generation:
 - Compilation → Converts AST into bytecode.
     
 - PVM → Executes bytecode.
+
 ### Important: Where Does Machine Code Come In?
 
 This is where we need to understand CPython.
