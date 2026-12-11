@@ -776,9 +776,7 @@ Output:
 [10, 30, 20]
 ```
 ### 5. `pop()`
-
 Removes and returns an element.
-
 ```
 numbers = [10, 20, 30]
 
@@ -787,18 +785,13 @@ result = numbers.pop()
 print(result)
 print(numbers)
 ```
-
 Output:
-
 ```
 30
 [10, 20]
 ```
-
 By default, `pop()` removes the last element.
-
 We can also specify an index:
-
 ```
 numbers = [10, 20, 30]
 
@@ -806,35 +799,24 @@ numbers.pop(0)
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [20, 30]
 ```
-
 ### 6. `len()`
-
 Returns the number of elements in a collection.
-
 Technically, `len()` is a built-in function, not a list method.
-
 ```
 numbers = [10, 20, 30, 40]
 
 print(len(numbers))
 ```
-
 Output:
-
 ```
 4
 ```
-
 ### 7. `sort()`
-
 Sorts the original list.
-
 ```
 numbers = [40, 10, 30, 20]
 
@@ -842,31 +824,22 @@ numbers.sort()
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [10, 20, 30, 40]
 ```
-
 For descending order:
-
 ```
 numbers.sort(reverse=True)
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [40, 30, 20, 10]
 ```
-
 ### 8. `reverse()`
-
 Reverses the order of elements in the original list.
-
 ```
 numbers = [10, 20, 30]
 
@@ -874,49 +847,34 @@ numbers.reverse()
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [30, 20, 10]
 ```
-
 ### 9. `count()`
-
 Counts how many times a value appears.
-
 ```
 numbers = [10, 20, 10, 30, 10]
 
 print(numbers.count(10))
 ```
-
 Output:
-
 ```
 3
 ```
-
 ### 10. `index()`
-
 Returns the index of the first matching element.
-
 ```
 numbers = [10, 20, 30, 40]
 
 print(numbers.index(30))
 ```
-
 Output:
-
 ```
 2
 ```
-
 ### 11. `clear()`
-
 Removes all elements from the list.
-
 ```
 numbers = [10, 20, 30]
 
@@ -924,27 +882,18 @@ numbers.clear()
 
 print(numbers)
 ```
-
 Output:
-
 ```
 []
 ```
-
 ### 12. `copy()`
-
 Creates a shallow copy of the list.
-
 We will understand shallow copying and deep copying later.
 
 ---
-
 # 9. Slicing in Python
-
 Slicing means extracting a portion of a sequence.
-
 We can use slicing with:
-
 - Lists
     
 - Tuples
@@ -952,22 +901,16 @@ We can use slicing with:
 - Strings
     
 - Ranges
-    
-
 Syntax:
-
 ```
 sequence[start:stop:step]
 ```
-
 Where:
-
 - `start`: Starting index (included).
     
 - `stop`: Ending index (excluded).
     
 - `step`: How many positions to move each time.
-    
 
 Example:
 
