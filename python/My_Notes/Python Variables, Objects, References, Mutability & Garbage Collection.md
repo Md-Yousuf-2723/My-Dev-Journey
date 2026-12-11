@@ -801,15 +801,11 @@ Python creates or obtains an integer object representing `23`.
 ```
 x ─────► [ Integer Object: 23 ]
 ```
-
 ### Step 2
-
 ```
 x = 32
 ```
-
 Python rebinds `x` to an integer object representing `32`.
-
 ```
 x ─────► [ Integer Object: 32 ]
 
@@ -817,21 +813,13 @@ x ─────► [ Integer Object: 32 ]
          [ Integer Object: 23 ]
          No longer referenced by x
 ```
-
 ### Does Python immediately delete 23?
-
 The answer depends on the object's other references and CPython's implementation.
-
 There are several possibilities:
-
 **Case 1: No other references exist.**
-
 If the reference count reaches zero, CPython can deallocate the object immediately.
-
 **Case 2: Other references exist.**
-
 The object remains alive.
-
 Example:
 
 ```
@@ -843,28 +831,18 @@ x = 32
 print(x)
 print(y)
 ```
-
 Output:
-
 ```
 32
 23
 ```
-
 Here, the integer object representing `23` remains alive because `y` still references it.
-
 **Case 3: Memory is retained for reuse.**
-
 Even when an object is deallocated, the memory allocator may keep its memory available for future Python allocations instead of immediately returning it to the operating system.
-
 **Case 4: Object reuse or caching.**
-
 CPython reuses certain integer and string objects in some situations.
-
 For example, CPython commonly caches small integers.
-
 ### Important: Garbage Collector vs Memory Allocator
-
 These are different things.
 
 |Component|Responsibility|
@@ -874,31 +852,20 @@ These are different things.
 |Memory allocator|Manages memory allocation and reuse|
 
 **Very important:** Ordinary integers and strings are not normally waiting for cyclic garbage collection. Their lifetime is generally managed by reference counting. Memory remaining allocated by Python does not necessarily mean the original object is still alive.
-
 # 12. What Is Object Count?
-
 Reference count and object count are different concepts.
-
 ### Reference Count
-
 The number of strong references to one particular object.
-
 Example:
-
 ```
 x = []
 y = x
 z = x
 ```
-
 Three variable names refer to the same list.
-
 ### Object Count
-
 The total number of objects currently existing in a Python process.
-
 There is no universal built-in function that gives an exact count of every object in memory.
-
 However:
 
 ```
@@ -908,11 +875,8 @@ objects = gc.get_objects()
 
 print(len(objects))
 ```
-
 This returns the number of objects tracked by the cyclic garbage collector.
-
 It does not return every object in memory.
-
 ### Summary
 
 |Concept|Meaning|
