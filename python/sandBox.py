@@ -1,3 +1,4 @@
 import sys
-
-text = sys.stdin
+print("Enter: ")
+text = sys.stdin.read()
+print(text)
