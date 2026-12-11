@@ -548,17 +548,12 @@ True
 Now let's understand memory management.
 CPython primarily uses reference counting to manage the lifetime of objects.
 A reference count represents the number of strong references keeping an object alive.
-
 Consider:
-
 ```
 x = [10, 20, 30]
 ```
-
 The list has a reference from `x`.
-
 Now:
-
 ```
 y = x
 ```
