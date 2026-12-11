@@ -35,7 +35,6 @@ a = 10
 b = -25
 c = 0
 d = 1000000
-
 print(a)
 print(b)
 print(type(a))
@@ -46,26 +45,16 @@ Output:
 -25
 <class 'int'>
 ```
-
 ### Capacity of Integer
-
 One important feature of Python is that integers can grow very large.
-
 In many programming languages, integers have fixed sizes, such as 32-bit or 64-bit.
-
 For example:
-
 - 32-bit signed integer: approximately -2.1 billion to +2.1 billion.
     
 - 64-bit signed integer: approximately -9.2 quintillion to +9.2 quintillion.
-    
-
 But Python integers have arbitrary precision.
-
 This means Python can automatically handle integers larger than the normal 32-bit or 64-bit limits.
-
 Example:
-
 ```
 a = 2 ** 100
 
