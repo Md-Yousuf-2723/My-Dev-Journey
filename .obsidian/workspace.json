@@ -35,8 +35,7 @@
               "title": "README"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,8 +204,9 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2302284beb2a4234",
+  "active": "05926b367bce728e",
   "lastOpenFiles": [
+    "Python/README.md",
     "Python/My_Notes/Python Data Types overveiw, Collections, Slicing & Basic Modules.md",
     "Python/code_with_Notes/some_built_in_modules.py",
     "Python/img/Pasted image 20261211105250.png",
@@ -216,7 +216,6 @@
     "Python/img/Pasted image 20261211164605.png",
     "Python/img/Pasted image 20261211164702.png",
     "Python/img/Pasted image 20261211164821.png",
-    "Python/README.md",
     "Python/Handwritten Note.md",
     "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes/Python Shell.md",
