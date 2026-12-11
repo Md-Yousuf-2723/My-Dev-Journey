@@ -1040,15 +1040,12 @@ False
 Python provides a built-in function called `dir()`.
 It helps us discover the attributes and methods available on an object.
 ### Example 1: String
-
 ```
 name = "Python"
 
 print(dir(name))
 ```
-
 Possible output (abridged):
-
 ```
 [
  '__add__',
@@ -1078,15 +1075,10 @@ Possible output (abridged):
  'upper'
 ]
 ```
-
 The actual output contains more attributes and is usually displayed as a list.
-
 What does this mean?
-
 The string object provides many methods.
-
 For example:
-
 ```
 name = "python programming"
 
@@ -1096,9 +1088,7 @@ print(name.capitalize())
 print(name.title())
 print(name.replace("python", "Java"))
 ```
-
 Output:
-
 ```
 PYTHON PROGRAMMING
 python programming
@@ -1106,17 +1096,13 @@ Python programming
 Python Programming
 Java programming
 ```
-
 ### Example 2: List
-
 ```
 numbers = [10, 20, 30]
 
 print(dir(numbers))
 ```
-
 Output (abridged):
-
 ```
 [
  '__add__',
@@ -1137,27 +1123,18 @@ Output (abridged):
  'sort'
 ]
 ```
-
 Notice the difference.
-
 Strings have methods such as `upper()`.
-
 Lists have methods such as `append()` and `remove()`.
-
 Why?
-
 Because they are different object types with different supported operations.
-
 ### Example 3: Integer
-
 ```
 x = 10
 
 print(dir(x))
 ```
-
 Output (abridged):
-
 ```
 [
  '__abs__',
@@ -1178,11 +1155,8 @@ Output (abridged):
  'real'
 ]
 ```
-
 An integer has methods such as `bit_length()`.
-
 Example:
-
 ```
 x = 10
 
