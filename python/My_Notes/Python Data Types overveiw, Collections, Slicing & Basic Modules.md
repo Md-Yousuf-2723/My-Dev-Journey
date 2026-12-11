@@ -31,7 +31,6 @@ Python has three main numeric types:
 3. `complex`
 
 ## 2.1 Integer (`int`)
-
 An integer represents a whole number without a decimal point.
 
 Examples:
