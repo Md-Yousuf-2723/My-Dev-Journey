@@ -44,7 +44,6 @@ Here:
 - `x` is the variable name.
     
 - `10` is the value.
-    
 
 But Python works differently.
 
@@ -71,7 +70,6 @@ Conceptually, the following happens:
 2. It creates or obtains an integer object representing `10`.
     
 3. It creates a name binding between `x` and that object.
-    
 
 The variable `x` is not the integer object itself.
 
