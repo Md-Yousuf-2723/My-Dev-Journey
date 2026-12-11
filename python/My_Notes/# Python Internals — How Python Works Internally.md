@@ -496,36 +496,25 @@ After AST generation:
 
 ### Important: Where Does Machine Code Come In?
 
-This is where we need to understand CPython.
+To understand where machine code comes in, we first need to understand **CPython**.
 
-The Python Virtual Machine does not normally translate every bytecode instruction into a new machine-code instruction.
+The CPU cannot directly understand Python bytecode. It understands native machine instructions specific to its CPU architecture.
 
-Instead:
+So, how does Python bytecode get executed?
 
-1. CPython itself is implemented primarily in C.
-    
-2. The CPython interpreter has already been compiled into native machine code for the target computer.
-    
-3. The CPU executes this native machine code.
-    
-4. The CPython interpreter processes Python bytecode and performs the corresponding operations.
-
-So, the CPU executes the native machine code of CPython, while CPython executes the Python bytecode.
-
-**Remember:**
-
-Bytecode → Executed by PVM → Native CPython runtime performs the operations → CPU executes native machine instructions.
+The answer is: **CPython's interpreter (PVM), which is already compiled into native machine code.**
 
 Let's understand it step by step.
 
-## **1. What does "CPython is already compiled into machine code" mean?**
+## 1. What Does "CPython Is Already Compiled Into Machine Code" Mean?
 
-CPython is software written primarily in the C programming language.
+CPython is the most commonly used implementation of Python. Its interpreter is written primarily in the C programming language.
 
-For example, imagine the developers of CPython write its interpreter using C:
+For example, imagine CPython developers write C code to implement operations such as addition, variable assignment, function calls, etc.
+
+Simplified C example:
 
 ```
-// Simplified example
 int add(int a, int b) {
     return a + b;
 }
@@ -533,34 +522,60 @@ int add(int a, int b) {
 
 This is C source code, not Python code.
 
-Before you download the official CPython installer from python.org, the CPython software has already been built for the target operating system and CPU architecture.
+Before we download the official CPython installer from python.org, its source code has generally already been compiled using a C compiler into native machine code for the target operating system and CPU architecture.
 
-The process looks like this:
-![[Pasted image 20261211110522.png]]
-So, when you download CPython, you are generally downloading an already-built Python interpreter, not its C source code that you must compile yourself.
-## **2. Does CPython come with PVM?**
+The process:
+
+```
+CPython Source Code (C)
+          |
+          v
+      C Compiler
+          |
+          v
+   Native Machine Code
+          |
+          v
+  CPython Interpreter
+  (Includes PVM)
+```
+
+So, when we download and install CPython, we generally get an already-built Python interpreter.
+
+We don't need to compile CPython's C source code ourselves.
+
+**Important:** CPython's PVM is not a separate program that we need to install. It is part of the CPython interpreter.
+
+## 2. Does CPython Come With PVM?
+
 **Yes!**
-The Python Virtual Machine is part of the CPython interpreter.
 
-You don't need to download or install PVM separately.
+The Python Virtual Machine (PVM) is the bytecode execution component inside CPython.
 
 Think of it this way:
 
-- CPython = The complete Python implementation.
+- **CPython:** The complete Python implementation.
     
-- PVM = The bytecode execution component inside CPython.
+- **PVM:** The component responsible for executing Python bytecode.
     
-- C = The primary programming language used to implement CPython.
+- **C:** The primary programming language used to implement CPython.
+    
+- **C Compiler:** Compiles CPython's C source code into native machine code.
+    
+- **CPU:** Executes the native machine instructions.
+    
 
-## **3. Does CPython convert bytecode into machine code line by line?**
+## 3. How Does CPython Execute Python Bytecode?
 
-This is where the main understanding needs a small correction.
+This is the most important part to understand.
 
-**No, not in the normal sense.**
+CPython does not normally convert every Python bytecode instruction into a new machine-code instruction.
 
-CPython does not normally translate every Python bytecode instruction into a new machine-code instruction.
+Instead, CPython already contains compiled native machine-code routines that implement the operations represented by Python bytecode instructions.
 
-Instead, consider your code:
+Let's take an example.
+
+### Our Python Code
 
 ```
 a = 5
@@ -569,45 +584,187 @@ result = a + b
 print(result)
 ```
 
-### **What actually happens?**
+### Step 1: Python Code Gets Converted Into Bytecode
 
-**Step 1: Your Python code gets compiled into bytecode.**
+After lexing, parsing and compilation, CPython generates bytecode instructions.
 
-For example, simplified bytecode instructions might look like:
+Simplified example:
 
 ```
-LOAD_CONST
-STORE_NAME
-LOAD_CONST
-STORE_NAME
-LOAD_NAME
-LOAD_NAME
-BINARY_OP
-STORE_NAME
-LOAD_NAME
-...
+LOAD_CONST 5
+STORE_NAME a
+
+LOAD_CONST 3
+STORE_NAME b
+
+LOAD_NAME a
+LOAD_NAME b
+BINARY_OP +
+STORE_NAME result
+
+LOAD_NAME print
+LOAD_NAME result
 CALL
 ```
 
-**Step 2: CPython's interpreter executes these instructions.**
+These are Python bytecode instructions, not machine-code instructions.
 
-CPython already contains native machine-code routines that know how to process these bytecode instructions.
+### Step 2: Where Does the Machine Code for These Instructions Come From?
+
+Remember, CPython itself has already been compiled into native machine code from its C source code.
+
+Its C implementation contains the logic for handling Python bytecode instructions.
 
 For example:
 
-- `LOAD_CONST` → Load a constant.
-    
-- `STORE_NAME` → Store a value in a variable namespace.
-    
-- `BINARY_OP` → Perform an operation such as addition.
-    
-- `CALL` → Call a function.
+|Python Bytecode|What CPython's Interpreter Does|
+|---|---|
+|`LOAD_CONST`|Loads a constant onto the evaluation stack|
+|`STORE_NAME`|Stores a value in a namespace|
+|`LOAD_NAME`|Looks up a variable or name|
+|`BINARY_OP`|Performs an operation such as addition|
+|`CALL`|Calls a function|
 
-**Step 3: The CPU executes CPython's native machine instructions.**
+Conceptually, each bytecode instruction has corresponding execution logic implemented in CPython.
+
+For example:
+
+- When PVM encounters `LOAD_CONST`, CPython executes native machine-code routines to load the constant.
+    
+- When PVM encounters `STORE_NAME`, CPython executes native machine-code routines to store the value.
+    
+- When PVM encounters `BINARY_OP`, CPython executes native machine-code routines to perform the operation.
+    
+
+**Important:** There isn't necessarily one fixed machine-code instruction for each Python bytecode instruction. One bytecode operation can involve multiple native machine instructions, helper functions and different execution paths.
+
+### Step 3: CPU Executes the Native Machine Instructions
 
 The CPU does not directly understand Python bytecode.
 
-It executes the native machine instructions belonging to CPython, which process the Python bytecode.
+Instead:
+
+1. PVM processes a Python bytecode instruction.
+    
+2. CPython's interpreter uses its already-compiled native machine-code routines to perform the corresponding operation.
+    
+3. The CPU executes those native machine instructions.
+    
+4. PVM moves to the next bytecode instruction and continues execution.
+    
+
+This process continues until the program finishes.
+
+## 4. Complete Internal Working
+
+Let's combine everything.
+
+There are actually two different compilation processes:
+
+### A. Building CPython (Happens Before We Download It)
+
+```
+CPython Source Code (C)
+          |
+          v
+      C Compiler
+          |
+          v
+   Native Machine Code
+          |
+          v
+     CPython Runtime
+          |
+          v
+   Includes PVM
+```
+
+### B. Executing Our Python Program
+
+```
+       Our Python Code (.py)
+                 |
+                 v
+          Lexing / Parsing
+                 |
+                 v
+        Abstract Syntax Tree
+                 |
+                 v
+          Python Compiler
+                 |
+                 v
+            Bytecode
+                 |
+                 v
+       CPython Interpreter / PVM
+                 |
+                 v
+  Executes Corresponding Native Routines
+                 |
+                 v
+        CPU Executes Machine Code
+                 |
+                 v
+              Output
+```
+
+### 5. One Important Clarification
+
+Do not imagine the following relationship:
+
+```
+LOAD_CONST  → One machine-code instruction
+STORE_NAME  → One machine-code instruction
+BINARY_OP   → One machine-code instruction
+```
+
+Instead, understand it like this:
+
+```
+Python Bytecode Instruction
+          |
+          v
+CPython's Interpreter Processes It
+          |
+          v
+Corresponding Native Machine-Code Routines
+          |
+          v
+       CPU Executes
+```
+
+The actual implementation can involve multiple machine instructions and shared routines.
+
+Also, CPython does not normally generate a separate native machine-code version of your entire Python program. It generally interprets the bytecode using its compiled interpreter.
+
+**Note:** Some Python implementations, such as PyPy, use a JIT (Just-In-Time) compiler to translate frequently executed code into native machine code while the program runs. This is different from the normal CPython execution model.
+
+## 6. Final Understanding
+
+Remember these points:
+
+1. CPython's source code is written primarily in C.
+    
+2. A C compiler compiles CPython into native machine code.
+    
+3. The CPython interpreter, including its PVM, comes with the Python installation.
+    
+4. Our `.py` source code is compiled into Python bytecode.
+    
+5. PVM processes the bytecode instructions.
+    
+6. CPython's already-compiled native routines perform the corresponding operations.
+    
+7. The CPU executes those native machine instructions.
+
+**The most important concept:**
+
+> CPython is already compiled into native machine code. Its built-in PVM processes our Python bytecode and uses the compiled native routines to perform the requested operations. The CPU executes those native machine instructions.
+
+In simple words:
+
+**C Compiler builds CPython → Python Compiler builds Bytecode → PVM processes Bytecode → CPU executes CPython's native machine code.**
 
 ## **4. Understand the complete picture**
 
