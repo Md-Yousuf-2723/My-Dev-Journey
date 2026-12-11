@@ -21,20 +21,15 @@ Let's understand them one by one.
 # 2. Numeric Data Types
 
 Numeric types are used to store numbers.
-
 Python has three main numeric types:
-
 1. `int`
     
 2. `float`
     
 3. `complex`
-
 ## 2.1 Integer (`int`)
 An integer represents a whole number without a decimal point.
-
 Examples:
-
 ```
 a = 10
 b = -25
@@ -45,9 +40,7 @@ print(a)
 print(b)
 print(type(a))
 ```
-
 Output:
-
 ```
 10
 -25
