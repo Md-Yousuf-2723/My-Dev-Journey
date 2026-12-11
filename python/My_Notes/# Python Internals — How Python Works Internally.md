@@ -944,7 +944,6 @@ Suppose:
 - Computer A uses CPython.
     
 - Computer B uses PyPy.
-    
 
 Even if they use the same Python language version, their bytecode implementations are not necessarily compatible.
 
