@@ -24,45 +24,31 @@
 ---
 
 # 1. How Does Variable Declaration Work in Python?
-
 Let's start with a simple example:
-
 ```
 x = 10
 ```
-
 In languages like C, we explicitly declare a variable's type:
-
 ```
 int x = 10;
 ```
-
 Here:
-
 - `int` represents the data type.
     
 - `x` is the variable name.
     
 - `10` is the value.
-
 But Python works differently.
-
 ```
 x = 10
 ```
-
 Python does not require us to declare the variable type.
-
 Why?
-
 Because Python is a **dynamically typed language**.
-
 When Python executes:
-
 ```
 x = 10
 ```
-
 Conceptually, the following happens:
 
 1. Python identifies `10` as an integer literal.
@@ -70,13 +56,9 @@ Conceptually, the following happens:
 2. It creates or obtains an integer object representing `10`.
     
 3. It creates a name binding between `x` and that object.
-
 The variable `x` is not the integer object itself.
-
 **A Python variable is a name that refers to an object.**
-
 Conceptual representation:
-
 ```
        Namespace
       ┌───────────┐
@@ -508,11 +490,8 @@ print(p2)
 > `p2 = [1, 2, 3]` creates a new list and rebinds `p2`.
 
 # 8. How Does Python Know Whether Something Is an Integer or String?
-
 Python is dynamically typed.
-
 This means variable names do not have permanently fixed types. Objects have types.
-
 Consider:
 
 ```
