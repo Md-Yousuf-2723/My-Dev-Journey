@@ -913,6 +913,127 @@ Example output:
 1407...
 ```
 The actual number depends on the execution.
+Yes, **in CPython,** `id()` **usually represents the object's memory address**, but there is an important distinction.
+## **1. What is** `id()`**?**
+Python's built-in `id()` function returns an object's **identity**.
+
+```
+x = 10
+
+print(id(x))
+```
+
+Possible output:
+
+```
+4301234568
+```
+
+This number uniquely identifies the object during its lifetime.
+
+## **2. Is it a memory address?**
+
+It depends on the Python implementation.
+
+|Python implementation|Meaning of `id()`|
+|---|---|
+|CPython|Usually the object's memory address|
+|PyPy|An identity value; not necessarily a memory address|
+|Jython|An implementation-specific identity value|
+|IronPython|An implementation-specific identity value|
+
+Since you're learning CPython internals, remember:
+
+**In CPython,** `id()` **is generally the memory address of the object, represented as an integer.**
+
+## **3. Practical example**
+
+```
+x = [10, 20, 30]
+
+print(id(x))
+
+y = x
+
+print(id(y))
+
+print(x is y)
+```
+
+Possible output:
+
+```
+4301234568
+4301234568
+True
+```
+
+Why are the IDs identical?
+
+Because `x` and `y` reference the same list object.
+
+Both names point to one object, so their `id()` values are equal.
+
+## **4. What happens when we create another object?**
+
+```
+x = [10, 20, 30]
+y = x
+
+z = [10, 20, 30]
+
+print(id(x))
+print(id(y))
+print(id(z))
+
+print(x is y)
+print(x is z)
+```
+
+Output conceptually:
+
+```
+Same ID
+Same ID
+Different ID
+
+True
+False
+```
+
+Although `x` and `z` contain identical values, they are two different list objects.
+
+## **5. Important:** `id()` **vs** `is` **vs** `==`
+
+|Expression|Meaning|
+|---|---|
+|`id(x)`|Returns object's identity|
+|`x is y`|Checks whether both refer to the same object|
+|`x == y`|Checks whether their values are equal|
+
+Example:
+
+```
+a = [1, 2, 3]
+b = [1, 2, 3]
+
+print(a == b)  # True
+print(a is b)  # False
+print(id(a) == id(b))  # False
+```
+
+**Remember this for your Python internals notes:**
+
+- `id()` → Object identity.
+    
+- CPython → Usually the object's memory address.
+    
+- `is` → Identity comparison.
+    
+- `==` → Value equality.
+    
+
+One more important point: an object's ID is guaranteed to be unique only during its lifetime. After the object is destroyed, Python may reuse that ID for another object.
 ## 13.3 isinstance()
 Checks whether an object belongs to a particular type or its subclasses.
 
