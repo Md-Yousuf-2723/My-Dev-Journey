@@ -2692,29 +2692,20 @@ Output:
 5/6
 1/6
 ```
-
 Python automatically simplifies fractions.
-
 For example:
-
 ```
 print(Fraction(2, 4))
 ```
-
 Output:
-
 ```
 1/2
 ```
-
 ---
 
 # 33. Set (`set`)
-
 A set is a collection of unique elements.
-
 Sets are:
-
 - Mutable
     
 - Unordered
@@ -2722,42 +2713,28 @@ Sets are:
 - Do not allow duplicate elements
     
 - Do not support indexing
-    
-
 We create sets using curly braces `{}`.
-
 Example:
-
 ```
 numbers = {1, 1, 2}
 
 print(numbers)
 ```
-
 Output:
-
 ```
 {1, 2}
 ```
-
 Duplicate values are automatically removed.
-
 ### 33.1 Set with Different Data Types
-
 ```
 numbers2 = {1, 2, 3, 4, "chai", 3.15}
 
 print(numbers2)
 ```
-
 A set can contain elements of different hashable data types.
-
 Note: Sets do not guarantee an element's display position. Do not depend on the order of printed elements.
-
 ### 33.2 Adding Elements
-
 We use `add()` to insert one element.
-
 ```
 numbers2 = {1, 2, 3, 4, "chai", 3.15}
 
@@ -2765,13 +2742,9 @@ numbers2.add(7)
 
 print(numbers2)
 ```
-
 The element `7` is added to the set.
-
 It is not necessarily added at the end because sets are unordered.
-
 ### 33.3 Removing Elements
-
 ```
 numbers = {1, 2, 3, 4}
 
@@ -2779,25 +2752,18 @@ numbers.remove(3)
 
 print(numbers)
 ```
-
 Output:
-
 ```
 {1, 2, 4}
 ```
-
 We can also use `discard()`.
-
 ```
 numbers.discard(10)
 ```
-
 Difference:
-
 - `remove()` raises a `KeyError` if the element does not exist.
     
 - `discard()` does not raise an error if the element does not exist.
-    
 
 ---
 
