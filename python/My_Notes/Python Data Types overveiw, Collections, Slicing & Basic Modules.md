@@ -465,7 +465,7 @@ data[0] = 74
 
 print(data)
 ```
-Output:
+Output :
 ```
 bytearray(b'Jello')
 ```
