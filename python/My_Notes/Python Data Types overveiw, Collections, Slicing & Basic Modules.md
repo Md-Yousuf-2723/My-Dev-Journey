@@ -1719,36 +1719,25 @@ print(a)
 print(b)
 ```
 Output:
-
 ```
 [[100, 20], [30, 40]]
 [[100, 20], [30, 40]]
 ```
-
 Why did the original list change?
-
 Because shallow copying only creates a new outer list.
-
 The inner lists are still shared.
-
 Conceptually:
-
 ```
 a ─────> [ inner_list_1, inner_list_2 ]
                    ↑
 b ─────> [ inner_list_1, inner_list_2 ]
 ```
-
 Both outer lists point to the same inner lists.
 
 ---
-
 ## 16.3 Deep Copy
-
 A deep copy creates a new outer object and recursively copies nested objects.
-
 Example:
-
 ```
 import copy
 
@@ -1761,66 +1750,49 @@ b[0][0] = 100
 print(a)
 print(b)
 ```
-
 Output:
-
 ```
 [[10, 20], [30, 40]]
 [[100, 20], [30, 40]]
 ```
-
 Why?
-
 Because the nested lists were copied too.
-
 Conceptually:
-
 ```
 a ─────> [ inner_list_1, inner_list_2 ]
 
 b ─────> [ copied_inner_1, copied_inner_2 ]
 ```
-
 Now the nested objects are independent.
-
 ### Shallow Copy vs Deep Copy
 
-|Feature|Shallow Copy|Deep Copy|
-|---|---|---|
-|Creates a new outer object|Yes|Yes|
-|Copies nested objects recursively|No|Yes|
-|Shares nested objects|Yes|Normally no|
-|Function|`copy.copy()`|`copy.deepcopy()`|
-|Speed|Usually faster|Usually slower|
-|Memory usage|Usually lower|Usually higher|
+| Feature                           | Shallow Copy   | Deep Copy         |
+| --------------------------------- | -------------- | ----------------- |
+| Creates a new outer object        | Yes            | Yes               |
+| Copies nested objects recursively | No             | Yes               |
+| Shares nested objects             | Yes            | Normally no       |
+| Function                          | `copy.copy()`  | `copy.deepcopy()` |
+| Speed                             | Usually faster | Usually slower    |
+| Memory usage                      | Usually lower  | Usually higher    |
 
 ### Another Way to Make a Shallow Copy
-
 For lists, we can use:
-
 ```
 a = [10, 20, 30]
 
 b = a.copy()
 ```
-
 Or:
-
 ```
 b = a[:]
 ```
-
 Both create shallow copies.
-
 **Remember:**
-
 - `b = a` → Same object.
     
 - `copy.copy(a)` → New outer object, nested objects shared.
     
 - `copy.deepcopy(a)` → Recursively copies nested objects.
-    
-
 ---
 
 # 17. Quick Revision: Important Python Concepts
@@ -1854,9 +1826,7 @@ Both create shallow copies.
 |`copy.deepcopy()`|Creates a deep copy|
 
 ## 18. Final Practice Code
-
 This small program combines several concepts from this note.
-
 ```
 import math
 import random
