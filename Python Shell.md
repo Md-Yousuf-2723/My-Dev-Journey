@@ -32,4 +32,5 @@ _sys_ is a built in module in python some of it's functionalities :
 # Importing a module written by myself in shell
 ### hello_python.py : 
 ![[Pasted image 20261019160903.png]]
-### 
+### chai.py
+![[Pasted image 20261211163202.png]]
