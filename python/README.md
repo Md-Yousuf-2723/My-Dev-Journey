@@ -6,7 +6,7 @@ All the notes are taken in obsidian.
 ## Topics that is covered : 
 ### Click to view my notes
 1) [[Python/My_Notes/# Python Internals — How Python Works Internally|# Python Internals — How Python Works Internally]]
-[[Modules, __pycaches__, venv, pip install]]
+2) [[Modules, __pycaches__, venv, pip install]]
 ## The playlist I followed : 
 ![[Pasted image 20261022193116.png]]
 ![[Pasted image 20261022194228.png]]
