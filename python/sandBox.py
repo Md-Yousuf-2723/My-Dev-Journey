@@ -1,8 +1,13 @@
-import dis
+import sys
 
-def fun(n):
-    print(n)
+x = []
 
-n = "Let's see the bytecode"
-fun(n)
-dis.dis(fun)
+print(sys.getrefcount(x))
+
+y = x
+
+print(sys.getrefcount(x))
+
+del y
+
+print(sys.getrefcount(x))
