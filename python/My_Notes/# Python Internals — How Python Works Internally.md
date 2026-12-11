@@ -888,7 +888,6 @@ It may depend on:
 - The Python standard library.
     
 - Other runtime dependencies.
-    
 
 Therefore, simply sharing a `.pyc` file does not guarantee that another computer can execute it.
 
