@@ -101,30 +101,21 @@ Output:
 ```
 
 ### Capacity and Precision of Float
-
 In standard CPython implementations, a Python `float` usually uses a 64-bit IEEE 754 double-precision floating-point representation.
-
 It provides approximately:
-
 - 15–17 significant decimal digits.
     
 - A maximum finite magnitude of approximately (1.7976931348623157 \times 10^{308}).
     
 - A very small positive normal value of approximately (2.2250738585072014 \times 10^{-308}).
-    
-
 Notice that this is about significant digits, not simply the number of digits after the decimal point.
-
 Example:
-
 ```
 a = 1.234567890123456789
 
 print(a)
 ```
-
 Output:
-
 ```
 1.2345678901234567
 ```
