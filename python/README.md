@@ -8,6 +8,7 @@ All the notes are taken in obsidian.
 2) [[Modules, __pycaches__, venv, pip install]]
 3) [[Python Shell]]
 4) [[Python Variables, Objects, References, Mutability & Garbage Collection]] 
+5) [[Python Data Types overveiw, Collections, Slicing & Basic Modules]]
 ## The playlist I followed : 
 ![[Pasted image 20261022193116.png]]
 ![[Pasted image 20261022194228.png]]
