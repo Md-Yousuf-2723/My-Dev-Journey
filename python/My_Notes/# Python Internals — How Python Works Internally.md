@@ -602,7 +602,6 @@ For example:
 - `BINARY_OP` → Perform an operation such as addition.
     
 - `CALL` → Call a function.
-    
 
 **Step 3: The CPU executes CPython's native machine instructions.**
 
