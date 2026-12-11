@@ -2712,46 +2712,73 @@ print(mult_complex)
 print(div_complex)
 ```
 
-### Complex Number Syntax: An Important Concept
+### Complex Numbers: Division and Operator Precedence
 
-Consider:
+In Python, `j` represents the imaginary unit when written as `1j`.
+
+**Example:**
 
 ```
-com_num = 5 + 3/2j
-
-print(com_num)
+print(5 + 3/2j)
 ```
 
 Output:
 
 ```
-5-1.5j
+(5-1.5j)
 ```
 
-Why?
+**Why does this happen?**
 
-Because Python interprets this expression as:
+Python interprets `3/2j` as:
 
-[  
-5+\frac{3}{2j}  
-]
+```
+3 / (2j)
+```
 
-Since:
+We know:
 
-[  
-\frac{1}{j}=-j  
-]
+```
+1 / j = -j
+```
 
 Therefore:
 
-[  
-5+\frac{3}{2j}=5-1.5j  
-]
+```
+5 + 3/(2j)
+= 5 - 1.5j
+```
 
-If we want to represent:
+**What if we want** `**5 + (3/2)j**` **instead?**
 
-[  
-5+\frac{3}{2}j  
+Write either:
+
+```
+print(5 + (3/2)*1j)
+```
+
+or:
+
+```
+print(5 + 3j/2)
+```
+
+Output:
+
+```
+(5+1.5j)
+```
+
+**Remember:**
+
+|Python expression|Meaning|
+|---|---|
+|`3/2j`|`3 / (2j)`|
+|`3j/2`|`(3j) / 2`|
+|`(3/2)*1j`|`(3/2) × j`|
+|`1j`|Imaginary unit|
+
+**Key point:** Python follows operator precedence. Use parentheses when you want to make the intended calculation clear.
 ]
 
 We should write:
