@@ -910,7 +910,7 @@ print(id(x))
 ```
 Example output:
 ```
-1407...
+4326716136
 ```
 The actual number depends on the execution.
 **in CPython,** `id()` **usually represents the object's memory address**, but there is an important distinction.
