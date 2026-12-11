@@ -1356,18 +1356,13 @@ student = {
 print(student)
 print(type(student))
 ```
-
 Output:
-
 ```
 {'name': 'Yousuf', 'age': 23, 'department': 'ECE', 'university': 'RUET'}
 <class 'dict'>
 ```
-
 ### 14.1 Accessing Dictionary Values
-
 We use keys to access values.
-
 ```
 student = {
     "name": "Yousuf",
@@ -1377,16 +1372,12 @@ student = {
 print(student["name"])
 print(student["age"])
 ```
-
 Output:
-
 ```
 Yousuf
 23
 ```
-
 ### 14.2 Adding New Values
-
 ```
 student = {
     "name": "Yousuf",
@@ -1397,15 +1388,11 @@ student["department"] = "ECE"
 
 print(student)
 ```
-
 Output:
-
 ```
 {'name': 'Yousuf', 'age': 23, 'department': 'ECE'}
 ```
-
 ### 14.3 Modifying Existing Values
-
 ```
 student = {
     "name": "Yousuf",
@@ -1416,15 +1403,11 @@ student["age"] = 24
 
 print(student)
 ```
-
 Output:
-
 ```
 {'name': 'Yousuf', 'age': 24}
 ```
-
 ### 14.4 Removing Values
-
 ```
 student = {
     "name": "Yousuf",
@@ -1435,15 +1418,11 @@ student.pop("age")
 
 print(student)
 ```
-
 Output:
-
 ```
 {'name': 'Yousuf'}
 ```
-
 ### 14.5 Important Dictionary Methods
-
 ```
 student = {
     "name": "Yousuf",
