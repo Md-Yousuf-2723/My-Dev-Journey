@@ -1282,17 +1282,11 @@ Output:
 | Can use in loops                             | Yes   | Yes             |
 
 ---
-
 # 13. Mutable vs Immutable Data Types
-
 This is one of the most important concepts in Python.
-
 ## 13.1 What Is Mutable?
-
 Mutable means an object can be modified after it has been created.
-
 Example:
-
 ```
 numbers = [10, 20, 30]
 
@@ -1300,76 +1294,57 @@ numbers[0] = 100
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [100, 20, 30]
 ```
-
 The original list object was modified.
-
 ## 13.2 What Is Immutable?
-
 Immutable means an object cannot be modified after it has been created.
-
 Example:
-
 ```
 name = "Python"
 
 name[0] = "J"
 ```
-
 Output:
-
 ```
 TypeError: 'str' object does not support item assignment
 ```
-
 We cannot directly change the contents of the original string.
-
 ## 13.3 Common Mutable and Immutable Types
 
-|Data Type|Mutable / Immutable|
-|---|---|
-|`int`|Immutable|
-|`float`|Immutable|
-|`complex`|Immutable|
-|`bool`|Immutable|
-|`str`|Immutable|
-|`bytes`|Immutable|
-|`bytearray`|Mutable|
-|`list`|Mutable|
-|`tuple`|Immutable|
-|`range`|Immutable|
-|`dict`|Mutable|
-|`set`|Mutable|
-|`frozenset`|Immutable|
-|`NoneType`|Immutable|
+| Data Type   | Mutable / Immutable |
+| ----------- | ------------------- |
+| `int`       | Immutable           |
+| `float`     | Immutable           |
+| `complex`   | Immutable           |
+| `bool`      | Immutable           |
+| `str`       | Immutable           |
+| `bytes`     | Immutable           |
+| `bytearray` | Mutable             |
+| `list`      | Mutable             |
+| `tuple`     | Immutable           |
+| `range`     | Immutable           |
+| `dict`      | Mutable             |
+| `set`       | Mutable             |
+| `frozenset` | Immutable           |
+| `NoneType`  | Immutable           |
 
 **Important:** Mutability belongs to objects, not variable names.
-
 A variable can be reassigned to another object, even if its previous object was immutable.
 
 ---
-
 # 14. Mapping Type: Dictionary (`dict`)
-
 A dictionary stores data in key-value pairs.
-
 It is created using curly braces `{}`.
-
 Syntax:
-
 ```
 dictionary = {
     key: value
 }
 ```
-
 Example:
-
 ```
 student = {
     "name": "Yousuf",
