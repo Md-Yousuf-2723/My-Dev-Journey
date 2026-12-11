@@ -593,24 +593,16 @@ numbers = [10, 20, 30]
 
 print(sys.getrefcount(numbers))
 ```
-
-Possible output:
-
+output:
 ```
 2
 ```
-
 Why 2?
-
 1. One reference comes from `numbers`.
     
 2. Another temporary reference is created when the object is passed to `getrefcount()`.
-    
-
 The exact number can vary depending on the execution and Python implementation.
-
 ### Another example
-
 ```
 import sys
 
@@ -626,49 +618,33 @@ del y
 
 print(sys.getrefcount(x))
 ```
-
 The reference count generally increases when `y` refers to the list and decreases when `y` is deleted.
-
 > [!note]  
 > Reference counts are an implementation detail of CPython. Other Python implementations may use different memory-management mechanisms.
 
 # 10. What Is Garbage Collection (GC)?
-
 Now we reach the most confusing part.
-
 You might think:
-
 "If reference counting can delete objects when their reference count reaches zero, why do we need garbage collection?"
-
 The answer is:
-
 **Circular references.**
-
 ## 10.1 What Is a Circular Reference?
-
 Let's understand this from the beginning.
-
 Consider:
-
 ```
 a = []
 b = []
 ```
-
 We create two separate lists.
-
 ```
 a ─────► List A: []
 
 b ─────► List B: []
 ```
-
 Now execute:
-
 ```
 a.append(b)
 ```
-
 List A now contains a reference to List B.
 
 ```
