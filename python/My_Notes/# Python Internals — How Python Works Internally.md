@@ -536,29 +536,10 @@ This is C source code, not Python code.
 Before you download the official CPython installer from python.org, the CPython software has already been built for the target operating system and CPU architecture.
 
 The process looks like this:
-
-**How CPython itself is built**
-
-**CPython source code (C)**
-
-Interpreter implementation
-
-C Compiler
-
-**Native Machine Code**
-
-Built for the target OS and CPU
-
-**Python Installation**
-
-CPython interpreter + standard library + supporting files
-
+![[Pasted image 20261211110522.png]]
 So, when you download CPython, you are generally downloading an already-built Python interpreter, not its C source code that you must compile yourself.
-
 ## **2. Does CPython come with PVM?**
-
 **Yes!**
-
 The Python Virtual Machine is part of the CPython interpreter.
 
 You don't need to download or install PVM separately.
