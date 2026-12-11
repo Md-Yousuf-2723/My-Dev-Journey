@@ -1709,19 +1709,28 @@ But what happens with nested lists?
 ```
 import copy
 
-a = [[10, 20], [30, 40]]
+a = [[10,20],30]
 
 b = copy.copy(a)
 
-b[0][0] = 100
+print(a)
+
+print(b)
+
+a[1] = 40
+
+a[0][0] = 100
 
 print(a)
+
 print(b)
 ```
 Output:
 ```
-[[100, 20], [30, 40]]
-[[100, 20], [30, 40]]
+[[10, 20], 30]
+[[10, 20], 30]
+[[100, 20], 40]
+[[100, 20], 30]
 ```
 Why did the original list change?
 Because shallow copying only creates a new outer list.
