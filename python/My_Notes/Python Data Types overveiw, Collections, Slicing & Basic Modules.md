@@ -911,36 +911,26 @@ Where:
 - `stop`: Ending index (excluded).
     
 - `step`: How many positions to move each time.
-
 Example:
-
 ```
 numbers = [10, 20, 30, 40, 50, 60]
 
 print(numbers[1:4])
 ```
-
 Output:
-
 ```
 [20, 30, 40]
 ```
-
 Why?
-
 Because:
-
 - Starting index = 1
     
 - Stopping index = 4
     
 - Python includes indexes 1, 2, and 3.
     
-- Index 4 is excluded.
-    
-
+- Index 4 is excluded
 ### 9.1 Basic Slicing Examples
-
 ```
 numbers = [10, 20, 30, 40, 50, 60]
 
@@ -948,51 +938,35 @@ print(numbers[0:3])
 print(numbers[2:5])
 print(numbers[1:4])
 ```
-
 Output:
-
 ```
 [10, 20, 30]
 [30, 40, 50]
 [20, 30, 40]
 ```
-
 ### 9.2 What Does `[:]` Mean?
-
 This is an important slicing concept.
-
 ```
 numbers = [10, 20, 30, 40]
 
 print(numbers[:])
 ```
-
 Output:
-
 ```
 [10, 20, 30, 40]
 ```
-
 When we leave the start and stop positions empty, Python uses the beginning and end of the sequence.
-
 So:
-
 ```
 numbers[:]
 ```
-
 Means:
-
 ```
 numbers[0:len(numbers)]
 ```
-
 For a list, this creates a shallow copy of the list.
-
 It is not the same list object.
-
 Example:
-
 ```
 a = [10, 20, 30]
 
@@ -1003,59 +977,41 @@ b[0] = 100
 print(a)
 print(b)
 ```
-
 Output:
-
 ```
 [10, 20, 30]
 [100, 20, 30]
 ```
-
 The original list was not changed.
-
 However, this is only a shallow copy. Nested objects are still shared.
-
 ### 9.3 Omitting Start or Stop
-
 ```
 numbers = [10, 20, 30, 40, 50]
 
 print(numbers[:3])
 print(numbers[2:])
 ```
-
 Output:
-
 ```
 [10, 20, 30]
 [30, 40, 50]
 ```
-
 - `numbers[:3]` means from the beginning up to index 3.
     
 - `numbers[2:]` means from index 2 to the end.
-    
-
 ### 9.4 Using Step
-
 ```
 numbers = [10, 20, 30, 40, 50, 60]
 
 print(numbers[::2])
 ```
-
 Output:
-
 ```
 [10, 30, 50]
 ```
-
 Here, step is 2.
-
 Python takes every second element.
-
 ### 9.5 Reversing a List Using Slicing
-
 ```
 numbers = [10, 20, 30, 40, 50]
 
