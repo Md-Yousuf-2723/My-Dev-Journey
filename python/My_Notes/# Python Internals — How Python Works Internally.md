@@ -1076,7 +1076,6 @@ With `__pycache__`:
 3. Otherwise, Python recompiles the source code.
     
 4. It may save the new bytecode for future imports.
-    
 
 **Important:** `__pycache__` is a performance optimization. It does not replace the original `.py` source file in normal Python development.
 
