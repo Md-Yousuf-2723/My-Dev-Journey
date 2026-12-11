@@ -1994,27 +1994,19 @@ Therefore:
 5 + 3/(2j)
 = 5 - 1.5j
 ```
-
 **What if we want** `**5 + (3/2)j**` **instead?**
-
 Write either:
-
 ```
 print(5 + (3/2)*1j)
 ```
-
 or:
-
 ```
 print(5 + 3j/2)
 ```
-
 Output:
-
 ```
 (5+1.5j)
 ```
-
 **Remember:**
 
 |Python expression|Meaning|
@@ -2025,55 +2017,36 @@ Output:
 |`1j`|Imaginary unit|
 
 **Key point:** Python follows operator precedence. Use parentheses when you want to make the intended calculation clear.
-]
-
 We should write:
-
 ```
 com_num = 5 + (3/2)*1j
 ```
-
 Or:
-
 ```
 com_num = 5 + 3j/2
 ```
-
 Output:
-
 ```
 (5+1.5j)
 ```
-
 **Important:** The `1` in `1j` is necessary when writing the first expression in that form. Python does not recognize `j` alone as a variable or imaginary unit.
 
 ---
-
 # 22. Floor Division and Rounding Functions
-
 Python provides different ways to handle decimal numbers.
-
 Three important mathematical functions are:
-
 1. `floor()`
     
 2. `trunc()`
     
 3. `ceil()`
-    
-
 First, import the math module:
-
 ```
 import math
 ```
-
 ## 22.1 Floor (`math.floor()`)
-
 Floor returns the greatest integer less than or equal to the given number.
-
 Example:
-
 ```
 import math
 
@@ -2083,18 +2056,13 @@ neg_floor_val = math.floor(-3.5)
 print(floor_val)
 print(neg_floor_val)
 ```
-
 Output:
-
 ```
 3
 -4
 ```
-
 Why does `-3.5` become `-4`?
-
 Because:
-
 [  
 -4 < -3.5 < -3  
 ]
