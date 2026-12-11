@@ -1146,12 +1146,8 @@ We cannot directly add or remove tuple elements.
 - Use a list when the collection needs to change.
     
 - Use a tuple when you want an immutable sequence of elements.
-    
-
 Important: A tuple is immutable, but if it contains a mutable object such as a list, that inner object can still be modified.
-
 Example:
-
 ```
 a = (10, 20, [30, 40])
 
@@ -1159,34 +1155,24 @@ a[2].append(50)
 
 print(a)
 ```
-
 Output:
-
 ```
 (10, 20, [30, 40, 50])
 ```
-
 The tuple structure remains unchanged, but the nested list changes.
 
 ---
-
 # 12. Range (`range`)
-
 The `range` type represents an immutable sequence of integers.
-
 It is commonly used in loops.
-
 Example:
-
 ```
 a = range(5)
 
 print(a)
 print(type(a))
 ```
-
 Output:
-
 ```
 range(0, 5)
 <class 'range'>
