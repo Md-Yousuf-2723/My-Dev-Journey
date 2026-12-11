@@ -393,6 +393,148 @@ The simplified process is:
                Program Output
 ```
 
+### **1. Original Python Code**
+
+```
+a = 5
+b = 3
+result = a + b
+print(result)
+```
+
+### **2. Lexing (Tokenization)**
+
+The lexer breaks the source code into smaller tokens.
+
+|Code|Tokens|
+|---|---|
+|`a = 5`|NAME(`a`), EQUAL(`=`), NUMBER(`5`)|
+|`b = 3`|NAME(`b`), EQUAL(`=`), NUMBER(`3`)|
+|`result = a + b`|NAME(`result`), EQUAL(`=`), NAME(`a`), PLUS(`+`), NAME(`b`)|
+|`print(result)`|NAME(`print`), LEFT_PAREN, NAME(`result`), RIGHT_PAREN|
+
+### **3. Parsing (AST Generation)**
+
+The parser organizes these tokens into a tree representing the program's structure.
+
+**Abstract Syntax Tree (AST)**
+
+**Module**
+
+**Statements (4)**
+
+**1****.** **Assign**
+
+Target
+
+**a**
+
+Value
+
+**5**
+
+**2****.** **Assign**
+
+Target
+
+**b**
+
+Value
+
+**3**
+
+**3****.** **Assign**
+
+Target
+
+**result**
+
+Value
+
+**a + b**
+
+**4****.** **Expr**
+
+**print(result)**
+
+### **4. Actual Python AST Representation**
+
+Python provides a built-in `ast` module to see the actual AST:
+
+```
+import ast
+
+code = """
+a = 5
+b = 3
+result = a + b
+print(result)
+"""
+
+tree = ast.parse(code)
+
+print(ast.dump(tree, indent=4))
+```
+
+The AST structure will look approximately like this:
+
+```
+Module(
+    body=[
+        Assign(
+            targets=[Name(id='a', ctx=Store())],
+            value=Constant(value=5)
+        ),
+        Assign(
+            targets=[Name(id='b', ctx=Store())],
+            value=Constant(value=3)
+        ),
+        Assign(
+            targets=[Name(id='result', ctx=Store())],
+            value=BinOp(
+                left=Name(id='a', ctx=Load()),
+                op=Add(),
+                right=Name(id='b', ctx=Load())
+            )
+        ),
+        Expr(
+            value=Call(
+                func=Name(id='print', ctx=Load()),
+                args=[Name(id='result', ctx=Load())],
+                keywords=[]
+            )
+        )
+    ],
+    type_ignores=[]
+)
+```
+
+### **5. What Happens Next?**
+
+After AST generation:
+
+1. **Compilation:** AST is compiled into Python bytecode.
+    
+2. **Execution:** PVM executes the bytecode.
+    
+3. **Output:** `8`
+    
+
+```
+5 + 3 = 8
+```
+
+**Remember:**
+
+- Lexing → Breaks code into tokens.
+    
+- Parsing → Understands the grammatical structure.
+    
+- AST → Represents the code as a structured tree.
+    
+- Compilation → Converts AST into bytecode.
+    
+- PVM → Executes bytecode.
 ### Important: Where Does Machine Code Come In?
 
 This is where we need to understand CPython.
