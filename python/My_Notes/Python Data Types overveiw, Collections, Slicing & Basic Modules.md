@@ -274,9 +274,7 @@ Even a single character is considered a string.
 ### 3.2 Multiple-Line Strings
 Sometimes we need to write text across multiple lines.
 For that, we can use triple quotes.
-
 Example:
-
 ```
 message = """Hello,
 Welcome to Python.
@@ -284,23 +282,16 @@ We are learning data types."""
 
 print(message)
 ```
-
 Output:
-
 ```
 Hello,
 Welcome to Python.
 We are learning data types.
 ```
-
 This is called a multiline string.
-
 ### 3.3 Taking Multiple Lines of Input
-
 The normal `input()` function reads one line at a time.
-
 Example:
-
 ```
 name = input("Enter your name: ")
 age = input("Enter your age: ")
@@ -308,9 +299,7 @@ age = input("Enter your age: ")
 print(name)
 print(age)
 ```
-
 For multiple lines of input, we can use `sys.stdin`.
-
 ```
 import sys
 
@@ -321,73 +310,49 @@ text = sys.stdin.read()
 print("Your input:")
 print(text)
 ```
-
 This reads input until the input stream ends.
-
 ### 3.4 String Length
-
 We can use `len()` to find the number of characters.
-
 ```
 name = "Python"
 
 print(len(name))
 ```
-
 Output:
-
 ```
 6
 ```
-
 ### 3.5 Strings Are Immutable
-
 Strings cannot be modified directly after creation.
-
 Example:
-
 ```
 name = "Python"
 
 name[0] = "J"
 ```
-
 Output:
-
 ```
 TypeError: 'str' object does not support item assignment
 ```
-
 However, we can create a new string:
-
 ```
 name = "Python"
 name = "J" + name[1:]
 
 print(name)
 ```
-
 Output:
-
 ```
 Jython
 ```
-
 ---
-
 # 4. Boolean (`bool`)
-
 Boolean represents logical values.
-
 It has only two possible values:
-
 - `True`
     
 - `False`
-    
-
 Example:
-
 ```
 a = True
 b = False
@@ -397,17 +362,13 @@ print(b)
 
 print(type(a))
 ```
-
 Output:
-
 ```
 True
 False
 <class 'bool'>
 ```
-
 ### Boolean Operations
-
 Python supports logical operators:
 
 |Operator|Meaning|
@@ -417,7 +378,6 @@ Python supports logical operators:
 |`not`|Reverses the Boolean value|
 
 Example:
-
 ```
 a = True
 b = False
@@ -426,17 +386,13 @@ print(a and b)
 print(a or b)
 print(not a)
 ```
-
 Output:
-
 ```
 False
 True
 False
 ```
-
 ### Comparison Produces Boolean Values
-
 ```
 a = 10
 b = 20
