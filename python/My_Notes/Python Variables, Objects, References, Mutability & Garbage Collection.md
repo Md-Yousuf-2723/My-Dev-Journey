@@ -707,7 +707,6 @@ It can detect that the objects are unreachable and reclaim the cycle.
 
 ## 10.3 Practical Garbage Collection Example
 Let's use Python's `gc` module.
-
 ```
 import gc
 
@@ -715,22 +714,16 @@ print(gc.isenabled())
 
 gc.collect()
 ```
-
-Possible output:
-
+output:
 ```
 True
 ```
-
 Explanation:
 
 - `gc.isenabled()` checks whether automatic cyclic garbage collection is enabled.
     
 - `gc.collect()` requests a garbage collection cycle.
-    
-
 ### Demonstrating a circular reference
-
 ```
 import gc
 import weakref
@@ -759,17 +752,13 @@ gc.collect()
 
 print(reference() is None)
 ```
-
 Output:
-
 ```
 True
 True
 True
 ```
-
 Explanation:
-
 1. We create two objects.
     
 2. Each object references the other.
@@ -781,19 +770,14 @@ Explanation:
 5. `gc.collect()` detects and collects the unreachable cycle.
     
 6. The weak reference now returns `None`.
-    
-
 This is a practical demonstration of cyclic garbage collection.
 
 > [!important] Remember  
 > `gc.collect()` does not mean Python must delete every unused object. It requests a collection cycle. Reference counting and other implementation details also determine object lifetimes.
 
 # 11. What Happens to Numbers and Strings?
-
 This section explains the second lecture picture.
-
 Consider:
-
 ```
 x = 23
 
@@ -803,24 +787,17 @@ x = 32
 
 print(x)
 ```
-
 Output:
-
 ```
 23
 32
 ```
-
 Let's understand what happens internally.
-
 ### Step 1
-
 ```
 x = 23
 ```
-
 Python creates or obtains an integer object representing `23`.
-
 ```
 x ─────► [ Integer Object: 23 ]
 ```
