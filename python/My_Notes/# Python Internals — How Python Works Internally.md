@@ -198,7 +198,6 @@ These tokens can include:
 - Literals
     
 - Punctuation
-    
 
 For example:
 
