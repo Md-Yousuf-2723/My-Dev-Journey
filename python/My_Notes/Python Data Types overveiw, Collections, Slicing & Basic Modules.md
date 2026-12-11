@@ -503,11 +503,8 @@ Output:
 None
 <class 'NoneType'>
 ```
-
 ### Important: None vs 0 vs False
-
 These are different values.
-
 ```
 a = None
 b = 0
@@ -517,81 +514,55 @@ print(a == b)
 print(b == c)
 print(a is None)
 ```
-
 Output:
-
 ```
 False
 True
 True
 ```
-
 Use `is None` when checking whether a value is `None`.
-
 Example:
-
 ```
 result = None
 
 if result is None:
     print("No result available")
 ```
-
 Output:
-
 ```
 No result available
 ```
-
 ---
-
 # 8. Sequence Data Types
-
 A sequence is an ordered collection of elements.
-
 Python has three important sequence types:
-
 1. `list`
     
 2. `tuple`
     
 3. `range`
-    
-
 Strings and bytes are also sequences.
-
 Let's understand the three main collection types.
 
 ---
-
 ## 8.1 List (`list`)
-
 A list is an ordered collection of elements.
-
 We create lists using square brackets `[]`.
-
 Example:
-
 ```
 numbers = [10, 20, 30, 40]
 
 print(numbers)
 print(type(numbers))
 ```
-
 Output:
-
 ```
 [10, 20, 30, 40]
 <class 'list'>
 ```
-
 ### Lists Can Store Different Data Types
-
 One important feature of Python lists is that they can contain different types of objects.
-
 Example:
-
 ```
 my_list = [
     10,
@@ -604,15 +575,11 @@ my_list = [
 
 print(my_list)
 ```
-
 Output:
-
 ```
 [10, 3.14, 'Python', True, (5+2j), None]
 ```
-
 We can even store:
-
 - Numbers
     
 - Strings
@@ -626,10 +593,7 @@ We can even store:
 - Dictionaries
     
 - Objects of custom classes
-    
-
 Example:
-
 ```
 data = [
     "Python",
@@ -641,15 +605,10 @@ data = [
 
 print(data)
 ```
-
 A list can contain another list. This is called a nested list.
-
 ### Lists Are Mutable
-
 Mutable means we can modify an object after creating it.
-
 Example:
-
 ```
 numbers = [10, 20, 30]
 
@@ -657,9 +616,7 @@ numbers[0] = 100
 
 print(numbers)
 ```
-
 Output:
-
 ```
 [100, 20, 30]
 ```
@@ -667,13 +624,9 @@ Output:
 The original list was modified.
 
 ---
-
 ## 8.2 Accessing List Elements Using Indexing
-
 Every element in a list has an index.
-
 Python uses zero-based indexing.
-
 Example:
 
 ```
