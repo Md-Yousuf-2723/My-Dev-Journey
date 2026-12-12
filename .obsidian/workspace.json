@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python/My_Notes/Note.md",
+                "file": "Python/My_Notes/Numbers and Mathematical Operations in Python.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Note"
+              "title": "Numbers and Mathematical Operations in Python"
             }
           }
         ],
@@ -207,10 +207,10 @@
   },
   "active": "c5658975754d1a61",
   "lastOpenFiles": [
-    "Python/My_Notes/Python Variables actual working, Objects, References, Mutability & Garbage Collection.md",
-    "Python/My_Notes/Note.md",
-    "Python/My_Notes/Python Data Types overveiw, Collections, Slicing & Basic Modules.md",
     "Python/README.md",
+    "Python/My_Notes/Numbers and Mathematical Operations in Python.md",
+    "Python/My_Notes/Python Variables actual working, Objects, References, Mutability & Garbage Collection.md",
+    "Python/My_Notes/Python Data Types overveiw, Collections, Slicing & Basic Modules.md",
     "Python/My_Notes/README.md",
     "Python/img/README.md",
     "README.md",

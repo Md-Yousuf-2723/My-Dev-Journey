@@ -1,6 +1,3 @@
-
-# Numbers and Mathematical Operations in Python
-
 > [!abstract] What will we learn?
 >
 > 1. Python's numerical capabilities
@@ -24,7 +21,6 @@
 > 19. Difference between lists, tuples, sets and dictionaries
 
 ---
-
 # 1. Python and Numerical Capabilities
 
 Python is a general-purpose programming language with powerful numerical and mathematical capabilities.

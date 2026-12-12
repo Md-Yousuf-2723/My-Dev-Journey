@@ -9,6 +9,7 @@ All the notes are taken in obsidian.
 3) [[Python Shell]]
 4) [[Python Variables actual working, Objects, References, Mutability & Garbage Collection]] 
 5) [[Python Data Types overveiw, Collections, Slicing & Basic Modules]]
+6) [[Numbers and Mathematical Operations in Python]]
 ## The playlist I followed : 
 ![[Pasted image 20261022193116.png]]
 ![[Pasted image 20261022194228.png]]
