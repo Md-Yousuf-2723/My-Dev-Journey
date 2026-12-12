@@ -50,5 +50,4 @@ sqrt() and pow() use
 >>> 0.1 + 0.1 + 0.1 - 0.3
 5.551115123125783e-17
 How and why and how to solve by from decimal import Decimal
-some import and use of _Decimal_
-
+some import and use of _Decimal_. What is decimalcontextmaneger 
