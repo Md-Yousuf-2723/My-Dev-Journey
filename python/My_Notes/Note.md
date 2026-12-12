@@ -42,3 +42,5 @@ then math.tranc() --> math.tranc(-2.8) and tranc(2.8)
 Conceptually python as infinite number precision but it has limit 
 Precion handleing -- python 
 Complex num in python and it's sum, sub, multi, div
+also 2 - 1j but 2 - j5 --> error
+Then O
