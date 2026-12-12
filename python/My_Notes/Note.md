@@ -60,4 +60,6 @@ also union(|) of sets, intersection of set(&), power of set and sub sets of set
 null set and what is set() 
 also + and - in set
 type of set type({}) gives - dict, why ?
+also in bool type : True is 1 --> false why ?
+
 
