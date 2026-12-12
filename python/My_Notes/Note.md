@@ -46,3 +46,4 @@ also 2 - 1j but 2 - j5 --> error
 Then Octal, hexa, binary handling in python
 and also convertion in python oct(), hex(), bin(), int('55',2) or int('45',8) or int('34',16)
 Bitwise operation --> In details left shift, right shift and what is this and what's it use 
+sqrt() and pow() use
