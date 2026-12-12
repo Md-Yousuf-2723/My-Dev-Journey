@@ -39,7 +39,10 @@ so this error happend
 ![[Pasted image 20261212120425.png]]After  _for c in "chai":_ the next line must have 4 spaces. Without this, it will cause **indentation** error. 
 ![[Pasted image 20261212120644.png]]
 Syntax of for-loop in python : 
-
+```python
+for <variable> in <value>
+	#code 
+```
 # Importing modules in shell
 In python many ==modules== can be imported
 ## Using _os_ module 
