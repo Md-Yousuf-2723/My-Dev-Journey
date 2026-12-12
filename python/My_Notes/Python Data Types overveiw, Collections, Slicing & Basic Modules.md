@@ -1,3 +1,22 @@
+> [!abstract]
+> This note covers:
+> 1. Introduction to Python's built-in data types and their categories.
+> 2. Numeric types: `int`, `float`, and `complex`.
+> 3. String (`str`) operations, properties, and immutability.
+> 4. Boolean (`bool`) values and logical operations.
+> 5. Differences between `float` and `double`.
+> 6. Binary types: `bytes`, `bytearray`, and `memoryview`.
+> 7. `NoneType` and the meaning of `None`.
+> 8. Sequence types: `list`, `tuple`, and `range`.
+> 9. List indexing, negative indexing, methods, and slicing.
+> 10. Differences between mutable and immutable data types.
+> 11. Dictionary (`dict`) and key-value operations.
+> 12. Basic Python modules: `math` and `random`.
+> 13. Reference assignment, shallow copying, and deep copying.
+> 14. Arithmetic, complex number, and comparison operations.
+> 15. Floor division, truncation, ceiling, and rounding concepts.
+> 16. Type conversion and handling multiple values in `print()`.
+> 17. Practical Python code examples with outputs.
 ## 1. Introduction to Python Data Types
 A data type tells Python what kind of value an object represents and what operations can be performed on it.
 Python has several built-in data types.
