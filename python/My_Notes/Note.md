@@ -10,4 +10,6 @@ double divide - //
 In real world : x + y * z is not work in production. Can be rejected in code reviewTheir is a precedence table but in real for understandibility (x + y) * z or if I x + (y * z) then
 In real world - always uses () for which one comes first
 In python 
-40 + 2.23 --> python can handle
+40 + 2.23 --> python can handle. 
+Giives = 42.23 
+But in actual codebase this type of work is not done. if two data types is different then type cast or explici
