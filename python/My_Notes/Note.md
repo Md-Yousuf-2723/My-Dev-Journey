@@ -5,3 +5,5 @@ Specially - _numpy_ module of python open the door of huge number handling and m
 In python - int, fload, decimal, fraction, complex numbers and booleans are also included in python 
 Operators - +, -, /, %, x
 Power raise - **
+single divide - / 
+double divide - //
