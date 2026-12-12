@@ -30,4 +30,5 @@ print() -- in python
 what's the diff between repr, str, print()
 Comparisson in python -- <, >, <=, >=, == , != ,=, is -- details note with example
 Boolean is treared as number in python how and why ?
-also logical operators --> 
+also logical operators --> and, or, NOT 
+also x < y < z is not good for codebase rather than x < y and y < z is good code for code
