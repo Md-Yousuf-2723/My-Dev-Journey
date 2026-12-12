@@ -37,6 +37,8 @@ Variables can be declared and when it is called it will be printed
 after _for c in "chai"_ their must be ==:== present 
 so this error happend
 ![[Pasted image 20261212120425.png]]After  _for c in "chai":_ the next line must have 4 spaces. Without this, it will cause **indentation** error. 
+![[Pasted image 20261212120644.png]]
+Syntax of for-loop in python : 
 
 # Importing modules in shell
 In python many ==modules== can be imported
