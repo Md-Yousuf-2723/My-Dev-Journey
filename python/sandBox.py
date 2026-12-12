@@ -1,3 +1,3 @@
-num = 10 ** 100
-print(num)
-print(len(str(num)))
+import sys
+
+print(sys.get_int_max_str_digits())
