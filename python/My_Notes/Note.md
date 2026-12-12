@@ -44,4 +44,4 @@ Precion handleing -- python
 Complex num in python and it's sum, sub, multi, div
 also 2 - 1j but 2 - j5 --> error
 Then Octal, hexa, binary handling in python
-and also convertion in python oct(), hex(), bin(), 
+and also convertion in python oct(), hex(), bin(), int('55',2) or int
