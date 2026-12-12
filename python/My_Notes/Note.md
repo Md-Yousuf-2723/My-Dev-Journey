@@ -47,3 +47,6 @@ Then Octal, hexa, binary handling in python
 and also convertion in python oct(), hex(), bin(), int('55',2) or int('45',8) or int('34',16)
 Bitwise operation --> In details left shift, right shift and what is this and what's it use 
 sqrt() and pow() use
+>>> 0.1 + 0.1 + 0.1 - 0.3
+5.551115123125783e-17
+How and why and how to solve by from decimal import Decimal
