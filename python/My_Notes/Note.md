@@ -39,3 +39,5 @@ floor concept and ceil concept
 floor(3.5) = 3, floor(3.5) = 4
 same example for ceil and how works
 then math.tranc() --> math.tranc(-2.8) and tranc(2.8)
+Conceptually python as infinite number precision but it has limit 
+Precion handleing -- python 
