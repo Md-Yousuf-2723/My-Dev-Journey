@@ -1,2 +1,2 @@
-var1 = "This is a text"
-memoryview(var1)
+num1 = 1_00_000
+print(num1)
