@@ -56,5 +56,6 @@ Then - from fractions import Fractions
 Set in python 
 setone = {1,2,3,4}
 what is keys in set and diff of list and tuples
-also union of sets, intersection of set, power of set and 
+also union(|) of sets, intersection of set(&), power of set and sub sets of set
+
 
