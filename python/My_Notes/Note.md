@@ -17,3 +17,8 @@ Like : (float)40 + 2.23 = 42.23 or 40 + (int) = 42 if I want int
 In python 
 'chai' + 'code' --> In python the operator overloading automatically happens
 => Note in what is operator overloading 
+x = 2
+y = 3
+z = 4
+print(x,y,z) the output comes in Tuples - always. 
+also print()
