@@ -14,3 +14,6 @@ In python
 Giives = 42.23 
 But in actual codebase this type of work is not done. if two data types is different then type cast or explicilty declaration in more prefarabe
 Like : (float)40 + 2.23 = 42.23 or 40 + (int) = 42 if I want int
+In python 
+'chai' + 'code' --> In python the operator overloading automatically happens
+=> Note in what is operator overloading 
