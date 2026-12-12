@@ -25,3 +25,7 @@ also print(x + 1, y - 1, z / 2) --> Tuples
 Python can handle huge numbers like : 2^100, 2^1000 or 2^10000 can handle
 Why and how and what is limit in python -- in details note
 repr -- in python 
+str -- in python
+print() -- in python 
+what's the diff between repr, str, print()
+Comparisson in python -- < > <=, >=
