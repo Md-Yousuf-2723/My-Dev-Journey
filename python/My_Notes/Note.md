@@ -7,6 +7,6 @@ Operators - +, -, /, %, x
 Power raise - **
 single divide - / 
 double divide - //
-In real world : x + y * z is not work in production. 
+In real world : x + y * z is not work in production. Their is a precedence table but in real for understandibility (x + y) * z or if I 
 Can be rejected in code review
-In real world - always uses 
+In real world - always uses () for which one comes first
