@@ -4,7 +4,7 @@ All the notes are taken in obsidian.
 2. Clone the repo. 
 3. Open the folder with obsidian
 ## Topics that is covered : 
-1) [[Python/My_Notes/# Python Internals — How Python Works Internally|# Python Internals — How Python Works Internally]]
+1) [[]]
 2) [[Modules, __pycaches__, venv, pip install]]
 3) [[Python Shell]]
 4) [[Python Variables, Objects, References, Mutability & Garbage Collection]] 
