@@ -34,4 +34,7 @@ also logical operators --> and, or, NOT
 also x < y < z is not good for codebase rather than x < y and y < z is good code for codebase
 also 1 == 2 < 3 is False why and how ? 1 == 2 < 3 --> 1 == 2 and 2 < 3 --> False and True --> False
 Module - import math 
-math.floor, math
+math.floor, math.ceil 
+floor concept and ceil concept 
+floor(3.5) = 3, floor(3.5) = 4
+same example fr
