@@ -28,4 +28,5 @@ repr -- in python
 str -- in python
 print() -- in python 
 what's the diff between repr, str, print()
-Comparisson in python -- < > <=, >=
+Comparisson in python -- < > <=, >=, == , != ,=, is 
+Boolean is treared as number in python how and why ?
