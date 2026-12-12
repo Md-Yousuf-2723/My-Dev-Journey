@@ -1,2 +1,3 @@
-num1 = 1_00_000
-print(num1)
+a = 256 
+b = 256 
+print(a is b)
