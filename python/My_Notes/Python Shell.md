@@ -32,6 +32,8 @@ Variables can be declared and when it is called it will be printed
 ![[Pasted image 20261019153333.png]]The variable _Tea_ is defined. So the warning shows
 ## Cleaning the shell : 
 ![[Pasted image 20261019154440.png]]_clear_ command
+# Loop in shell
+
 # Importing modules in shell
 In python many ==modules== can be imported
 ## Using _os_ module 

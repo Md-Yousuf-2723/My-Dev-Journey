@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
+                "file": "Python/My_Notes/Python Shell.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Modules, __pycaches__, venv, pip install"
+              "title": "Python Shell"
             }
           }
         ]
@@ -193,6 +193,7 @@
   "active": "2302284beb2a4234",
   "lastOpenFiles": [
     "Python/README.md",
+    "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
     "Python/My_Notes/Python Internals — How Python Works Internally.md",
     "Python/My_Notes 1.md",
     "Python/My_Notes.md",
@@ -208,7 +209,6 @@
     "Python/Handwritten Note.md",
     "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes/Python Shell.md",
-    "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
     "Pasted image 20261211164821.png",
     "Pasted image 20261211164702.png",
     "Pasted image 20261211164605.png",
