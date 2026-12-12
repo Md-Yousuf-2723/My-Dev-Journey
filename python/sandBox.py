@@ -1,3 +1,3 @@
-
-#num = 2**10000
+num = 10**10000
 print(num)
+print(len(str(num)))
