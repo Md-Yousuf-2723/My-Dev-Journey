@@ -1,3 +1,3 @@
-num = 10**10000
+num = 10 ** 100
 print(num)
 print(len(str(num)))
