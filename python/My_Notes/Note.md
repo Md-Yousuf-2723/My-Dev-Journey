@@ -53,5 +53,8 @@ How and why and how to solve by from decimal import Decimal
 some import and use of _Decimal_. What is decimalcontextmaneger() and how to use
 
 Then - from fractions import Fractions
-
+Set in python 
+setone = {1,2,3,4}
+what is keys in set and diff of list and tuples
+also union of sets, intersection of set, power of set and 
 
