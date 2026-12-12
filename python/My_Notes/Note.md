@@ -21,4 +21,5 @@ x = 2
 y = 3
 z = 4
 print(x,y,z) the output comes in Tuples - always. 
-also print()
+also print(x + 1, y - 1, z / 2) --> Tuples
+Python can handle huge 
