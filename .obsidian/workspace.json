@@ -11,10 +11,14 @@
             "id": "4214f1ad5e3a130b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Python/README.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "README"
             }
           }
         ]
@@ -188,12 +192,17 @@
   },
   "active": "4214f1ad5e3a130b",
   "lastOpenFiles": [
+    "README.md",
+    "Python/README.md",
+    "Python/img/Pasted image 20261212120255.png",
+    "Python/img/Pasted image 20261212120308.png",
+    "Python/img/Pasted image 20261212120425.png",
+    "Python/img/Pasted image 20261212120644.png",
     "Python/My_Notes/Python Shell.md",
     "Pasted image 20261212120644.png",
     "Pasted image 20261212120425.png",
     "Pasted image 20261212120308.png",
     "Pasted image 20261212120255.png",
-    "Python/README.md",
     "Python/My_Notes/Modules, __pycaches__, venv, pip install.md",
     "Python/My_Notes/Python Internals — How Python Works Internally.md",
     "Python/My_Notes 1.md",
@@ -202,10 +211,6 @@
     "Python/code_with_Notes/some_built_in_modules.py",
     "Python/img/Pasted image 20261211105250.png",
     "Python/img/Pasted image 20261211110522.png",
-    "Python/img/Pasted image 20261211114701.png",
-    "Python/img/Pasted image 20261211163202.png",
-    "Python/img/Pasted image 20261211164605.png",
-    "Python/img/Pasted image 20261211164702.png",
     "Python/Handwritten Note.md",
     "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes",
@@ -219,7 +224,6 @@
     "Python/code_with_Notes/__pycache__",
     "Python/notes.md",
     "IOS dev - Swift/README.md",
-    "README.md",
     "IOS dev - Swift/01_Swift Basics Bootcamp.md",
     "Swift/Prompt I used.md",
     "Plans/Python OOP + DSA.md"
