@@ -32,3 +32,4 @@ Comparisson in python -- <, >, <=, >=, == , != ,=, is -- details note with examp
 Boolean is treared as number in python how and why ?
 also logical operators --> and, or, NOT 
 also x < y < z is not good for codebase rather than x < y and y < z is good code for codebase
+also 1 == 2 < 3 is False why and how ?
