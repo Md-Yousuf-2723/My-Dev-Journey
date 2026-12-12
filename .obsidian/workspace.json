@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -219,12 +219,12 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "4f10f16dfcc8e955",
+  "active": "c5658975754d1a61",
   "lastOpenFiles": [
+    "Python/My_Notes/Python Variables actual working, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes/Note.md",
     "Python/My_Notes/Python Data Types overveiw, Collections, Slicing & Basic Modules.md",
     "Python/README.md",
-    "Python/My_Notes/Python Variables actual working, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes/README.md",
     "Python/img/README.md",
     "README.md",
