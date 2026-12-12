@@ -1,4 +1,4 @@
 Python is heavily number focused and can handle a a large type of numbers
 In scientific community, 
 Python is popular for it mathematical capability and number handling. 
-Specially - _numpy_ module of python helps scien
+Specially - _numpy_ module of python open the door of huge number handling and mathematical functionalities. 
