@@ -37,4 +37,5 @@ Module - import math
 math.floor, math.ceil 
 floor concept and ceil concept 
 floor(3.5) = 3, floor(3.5) = 4
-same example fr
+same example for ceil and how works
+then math.tranc() --> math.tranc(-2.8) and tranc(2.8)
