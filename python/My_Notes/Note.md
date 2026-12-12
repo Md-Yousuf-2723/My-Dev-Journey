@@ -57,5 +57,7 @@ Set in python
 setone = {1,2,3,4}
 what is keys in set and diff of list and tuples
 also union(|) of sets, intersection of set(&), power of set and sub sets of set
-
+null set and what is set() 
+also + and - in set
+type of set type({}) gives - dict, why ?
 
