@@ -52,6 +52,5 @@ sqrt() and pow() use
 How and why and how to solve by from decimal import Decimal
 some import and use of _Decimal_. What is decimalcontextmaneger() and how to use
 
-Then - import Fractions 
+Then - from fractions import Fractions 
 
-al
