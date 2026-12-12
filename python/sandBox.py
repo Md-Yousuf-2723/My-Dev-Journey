@@ -1,2 +1,4 @@
-num = 2**100000
+import math
+num = math.pi
+#num = 2**10000
 print(num)
