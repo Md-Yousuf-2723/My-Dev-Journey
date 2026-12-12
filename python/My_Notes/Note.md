@@ -22,4 +22,5 @@ y = 3
 z = 4
 print(x,y,z) the output comes in Tuples - always. 
 also print(x + 1, y - 1, z / 2) --> Tuples
-Python can handle huge 
+Python can handle huge numbers like : 2^100, 2^1000 or 2^10000 can handle
+Why and how and what is limit in python -- 
