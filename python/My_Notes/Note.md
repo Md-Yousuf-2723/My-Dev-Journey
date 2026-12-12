@@ -7,3 +7,6 @@ Operators - +, -, /, %, x
 Power raise - **
 single divide - / 
 double divide - //
+In real world : x + y * z is not work in production. 
+Can be rejected in code review
+In real world - always uses 
