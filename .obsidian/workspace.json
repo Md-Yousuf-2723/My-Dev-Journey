@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "c83e83a79d041b3a",
+        "id": "0b8229f7734f3f5f",
         "type": "tabs",
         "children": [
           {
-            "id": "4214f1ad5e3a130b",
+            "id": "54107c31a73efa1c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python/README.md",
+                "file": "Python/My_Notes/README.md",
                 "mode": "source",
                 "source": false
               },
@@ -190,10 +190,12 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "4214f1ad5e3a130b",
+  "active": "54107c31a73efa1c",
   "lastOpenFiles": [
-    "README.md",
+    "Python/My_Notes/README.md",
+    "Python/img/README.md",
     "Python/README.md",
+    "README.md",
     "Python/img/Pasted image 20261212120255.png",
     "Python/img/Pasted image 20261212120308.png",
     "Python/img/Pasted image 20261212120425.png",
