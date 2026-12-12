@@ -12,4 +12,5 @@ In real world - always uses () for which one comes first
 In python 
 40 + 2.23 --> python can handle. 
 Giives = 42.23 
-But in actual codebase this type of work is not done. if two data types is different then type cast or explici
+But in actual codebase this type of work is not done. if two data types is different then type cast or explicilty declaration in more prefarabe
+Like : (float)40 + 2.23 = 42.23 or 40 + (int) = 42 if I want int
