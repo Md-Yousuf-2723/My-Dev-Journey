@@ -33,6 +33,9 @@ Variables can be declared and when it is called it will be printed
 ## Cleaning the shell : 
 ![[Pasted image 20261019154440.png]]_clear_ command
 # Loop in shell
+![[Pasted image 20261212120308.png]]
+after _for c in "chai"_ their must be ==:== present 
+so this error happend
 
 # Importing modules in shell
 In python many ==modules== can be imported
