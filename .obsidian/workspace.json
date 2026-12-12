@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "0b8229f7734f3f5f",
+        "id": "574fc47c9d7fb245",
         "type": "tabs",
         "children": [
           {
-            "id": "54107c31a73efa1c",
+            "id": "a104b73083adb6d5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python/My_Notes/README.md",
+                "file": "Python/README.md",
                 "mode": "source",
                 "source": false
               },
@@ -190,11 +190,12 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "54107c31a73efa1c",
+  "active": "a104b73083adb6d5",
   "lastOpenFiles": [
+    "Python/My_Notes/Python Variables actual working, Objects, References, Mutability & Garbage Collection.md",
+    "Python/README.md",
     "Python/My_Notes/README.md",
     "Python/img/README.md",
-    "Python/README.md",
     "README.md",
     "Python/img/Pasted image 20261212120255.png",
     "Python/img/Pasted image 20261212120308.png",
@@ -214,7 +215,6 @@
     "Python/img/Pasted image 20261211105250.png",
     "Python/img/Pasted image 20261211110522.png",
     "Python/Handwritten Note.md",
-    "Python/My_Notes/Python Variables, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes",
     "Python/code_with_Notes/numbers.py",
     "Python/code_with_Notes/__pycache__/hello_python.cpython-315.pyc",
