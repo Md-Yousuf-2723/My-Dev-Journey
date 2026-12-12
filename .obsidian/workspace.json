@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python/README.md",
+                "file": "Python/My_Notes/Python Data Types overveiw, Collections, Slicing & Basic Modules.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Python Data Types overveiw, Collections, Slicing & Basic Modules"
             }
           }
         ]
@@ -192,8 +192,8 @@
   },
   "active": "a104b73083adb6d5",
   "lastOpenFiles": [
-    "Python/My_Notes/Python Variables actual working, Objects, References, Mutability & Garbage Collection.md",
     "Python/README.md",
+    "Python/My_Notes/Python Variables actual working, Objects, References, Mutability & Garbage Collection.md",
     "Python/My_Notes/README.md",
     "Python/img/README.md",
     "README.md",
